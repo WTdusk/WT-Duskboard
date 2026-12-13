@@ -5,7 +5,7 @@
 ## 收录范围
 
 - **原厂原创与工具单块（11 款）**：`Chromatic Tuner`、`Noise Gate`、`IR Loader`、`NAM Loader`、`Contour EQ Pack`、`Crestfall Compressor Pack`、`Glasswake Flanger Pack`、`Interval Phaser Pack`、`Shoreveil Reverb Pack`、`Stillspan Chorus Pack`、`Tidelight Delay`。
-- **独立建模单块（29 款已放行）**：覆盖 Overdrive、Distortion / Fuzz、Boost / Compressor、Modulation、Delay / Reverb / Pitch 等类别，均为独立电路物理建模（SPICE 校准）或纯 C++17 数字算法实现，配备原创矢量面板丝印。
+- **独立建模单块（27 款已放行）**：覆盖 Overdrive、Distortion / Fuzz、Boost / Compressor、Modulation、Delay / Reverb / Pitch 等类别，均为独立电路物理建模（SPICE 校准）或纯 C++17 数字算法实现，配备原创矢量面板丝印。
 
 > 说明：本开源库不包含任何第三方 `.nam` 神经采样模型或 `.wav` 脉冲响应文件。如需加载您自备的 `.nam` 或 `.wav` IR 文件，请使用内建的 **NAM Loader** 与 **IR Loader** 单块。
 

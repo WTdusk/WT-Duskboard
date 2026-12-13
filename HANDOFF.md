@@ -2,6 +2,17 @@
 
 更新日期为 2026-12-13。当前正式交付为 **WT Duskboard 0.85**，VST3 与 Standalone 在 [release/WT-Duskboard-0.85](release/WT-Duskboard-0.85)。版本与发布哈希验证后已按规则清理 0.84、保留 0.79。0.85 将项目对外品牌名由 `Pedal Lab` 正式更名为 **`WT Duskboard`**（开发者署名 **`WTdusk`**，保留既有插件 ID / XML 预设标签 / 全局 Library 配置目录以 100% 兼容旧工程），并将 `CMakeLists.txt` 中 4 项旧采样单块 `*_visual` CTest 切换为现役开源单块 `--panel` 回归。此前 0.84 接入原生单块固定延迟，合流按节点延迟对齐，宿主按采样率换算并上报。
 
+### 数字类单块算法与开源协议核查整改（2026-12-13）
+
+- 按用户要求对全部数字/混合/工具类单块完成源码、二进制、许可证与引用出处核查（插件版本仍为 `0.85`，`version.json` 未改；用户自研的 `Shoreveil Reverb Pack` 与 `Tidelight Delay` 保持不动）：
+  - **从公开仓库下架风险单块（2 款，本地保留自用）**：因参考了非开源/仅限非商用的 Audiofab FV-1 `.spn` 文件或未明示协议的社区 `choir-saw.spn` 且仓库缺失 C++ 源码，已通过 `git rm -r --cached` 与 `.gitignore` 将 **`Orbit-87 Delay`**（`walrus-arp87-dsp`）与 **`Mashumaro Chan`**（`eqd-rainbow-machine-dsp`）及其开发/维护目录从 Git 公开仓库下架，本地 `Pedal Pack/` 目录保留供个人使用。同时将 `docs/maintenance/` 下残留的 12 个 `*.log` 文件从 Git 追踪移除并加入 `.gitignore` 屏蔽 `*.log`。
+  - **补全宽松开源协议 `LICENSE` 与署名（4 款）**：
+    - `Deepsea Reverb`（`0.1.3 → 0.1.4`）：补全 `LicenseRef-STK-4.3` 与 `MIT` 全文，并将 `pack.json` / `Description.txt` / `LICENSE` 中 Faust `dattorro_rev` 作者由 `Julius O. Smith III` 修正为 `Jakob Zerbian`；
+    - `Singularity Reverb`（`0.1.2 → 0.1.3`）：补全 `MIT` 全文并清理 `LICENSE` 中残留的旧硬件照原型说明；
+    - `Luna Reverb`（`0.1.4 → 0.1.5`）：补全 `MIT` 全文；
+    - `NAM Loader`（`0.1.1 → 0.1.2`）：在 `LICENSE` 中补全 `NeuralAmpModelerCore`（Copyright (c) 2023 Steven Atkinson）的 `MIT` 全文。
+  - 已刷新上述 4 款包的 `checksums.json`，通过 `pack_tool.py validate`、32 项 `test_pack_tool.py` 单测与 `PedalHostCheck --runtime "Pedal Pack"` 全库 40 包运行时回归，并同步更新 [开源发布清单.md](docs/开源发布清单.md)。
+
 ### GitHub 开源推送准备与本地不可推送包清理（2026-12-13）
 
 - 按用户要求清理本地不可推送单块包：已从 `Pedal Pack/` 删除全部 11 个 NAM/IR 采样单块包及已移出清单的 `Roland Dimension D (Preview)`（共删除 12 个，`Pedal Pack/` 剩余 42 个包）。

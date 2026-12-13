@@ -41,6 +41,18 @@ __pycache__/
 /pack-development/obcidian-driver/
 /pack-development/sirena-vibrato/
 
+# Excluded from public repository due to unlicensed / non-commercial FV-1 .spn topology references
+# (Kept locally for personal use; see docs/开源发布清单.md)
+/Pedal Pack/Orbit-87 Delay/
+/Pedal Pack/Mashumaro Chan/
+/pack-development/orbit-87-delay/
+/pack-development/mashumaro-chan/
+/docs/maintenance/Walrus-Audio-ARP-87-DSP-0.1.0/
+/docs/maintenance/EQD-Rainbow-Machine-DSP-0.1.0/
+
+# Local test / benchmark / build logs
+*.log
+
 # Development intermediate artwork rasters and duplicate local runtime builds
 /pack-development/**/*.jpg
 /pack-development/*/runtime/

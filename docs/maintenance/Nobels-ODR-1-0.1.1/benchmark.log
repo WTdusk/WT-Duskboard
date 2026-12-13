@@ -1,2 +1,0 @@
-Target: median_us=1274.200 p95_us=1652.400 budget_pct_48k_128=47.78% mxcsr_before=0x00009fc0 mxcsr_after=0x00009fe0
-Baseline: median_us=62.800 p95_us=67.400 budget_pct_48k_128=2.35% mxcsr_before=0x00009fc0 mxcsr_after=0x00009fe0

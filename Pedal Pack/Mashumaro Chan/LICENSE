@@ -1,8 +1,0 @@
-Independent C++17 DSP and original panel implementation by Pedal Lab Factory for use with Pedal Lab.
-EarthQuaker Devices Rainbow Machine is referenced solely to describe the circuit/algorithm topology and sonic inspiration.
-All third-party product names and trademarks belong to their respective owners.
-
-Third-Party Notices:
-Topology reference: SpinCAD Designer community reference `choir-saw.spn`
-(fv1-programs archive, https://github.com/mstratman/fv1-programs).
-All DSP code in RainbowMachineDSP.cpp is independently implemented from scratch in C++17.
