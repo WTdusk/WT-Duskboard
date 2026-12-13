@@ -1,0 +1,172 @@
+{
+  "jobs": [
+    [
+      "train012-tr-0",
+      "tr",
+      {
+        "voice": 1,
+        "band": 1,
+        "gain": 0.35,
+        "channel": 1,
+        "tone": 0.29,
+        "volume": 0.65,
+        "bright": 0,
+        "buffer": 0,
+        "boost": 0,
+        "boost_knob": 0.5,
+        "frequency": 281,
+        "amp": 0.025,
+        "step": 1e-06,
+        "sensitivity": 0,
+        "recovery_ohms": 100
+      }
+    ],
+    [
+      "train012-tr-1",
+      "tr",
+      {
+        "voice": 1,
+        "band": 3,
+        "gain": 0.45,
+        "channel": 1,
+        "tone": 0.345,
+        "volume": 0.65,
+        "bright": 0,
+        "buffer": 0,
+        "boost": 1,
+        "boost_knob": 0.5,
+        "frequency": 451,
+        "amp": 0.058,
+        "step": 1e-06,
+        "sensitivity": 0,
+        "recovery_ohms": 100
+      }
+    ],
+    [
+      "train012-tr-2",
+      "tr",
+      {
+        "voice": 1,
+        "band": 4,
+        "gain": 0.27,
+        "channel": 1,
+        "tone": 0.39999999999999997,
+        "volume": 0.65,
+        "bright": 0,
+        "buffer": 0,
+        "boost": 0,
+        "boost_knob": 0.5,
+        "frequency": 709,
+        "amp": 0.085,
+        "step": 1e-06,
+        "sensitivity": 0,
+        "recovery_ohms": 100
+      }
+    ],
+    [
+      "train012-tr-3",
+      "tr",
+      {
+        "voice": 1,
+        "band": 5,
+        "gain": 0.68,
+        "channel": 1,
+        "tone": 0.45499999999999996,
+        "volume": 0.65,
+        "bright": 0,
+        "buffer": 0,
+        "boost": 1,
+        "boost_knob": 0.5,
+        "frequency": 839,
+        "amp": 0.13,
+        "step": 1e-06,
+        "sensitivity": 0,
+        "recovery_ohms": 100
+      }
+    ],
+    [
+      "train012-tr-4",
+      "tr",
+      {
+        "voice": 1,
+        "band": 2,
+        "gain": 0.82,
+        "channel": 1,
+        "tone": 0.51,
+        "volume": 0.65,
+        "bright": 0,
+        "buffer": 0,
+        "boost": 0,
+        "boost_knob": 0.5,
+        "frequency": 1031,
+        "amp": 0.072,
+        "step": 1e-06,
+        "sensitivity": 0,
+        "recovery_ohms": 100
+      }
+    ],
+    [
+      "train012-tr-5",
+      "tr",
+      {
+        "voice": 1,
+        "band": 4,
+        "gain": 0.44,
+        "channel": 1,
+        "tone": 0.565,
+        "volume": 0.65,
+        "bright": 0,
+        "buffer": 0,
+        "boost": 1,
+        "boost_knob": 0.5,
+        "frequency": 541,
+        "amp": 0.24,
+        "step": 1e-06,
+        "sensitivity": 0,
+        "recovery_ohms": 100
+      }
+    ],
+    [
+      "train012-tr-6",
+      "tr",
+      {
+        "voice": 1,
+        "band": 5,
+        "gain": 0.56,
+        "channel": 1,
+        "tone": 0.62,
+        "volume": 0.65,
+        "bright": 0,
+        "buffer": 0,
+        "boost": 0,
+        "boost_knob": 0.5,
+        "frequency": 367,
+        "amp": 0.12,
+        "step": 1e-06,
+        "sensitivity": 0,
+        "recovery_ohms": 100
+      }
+    ],
+    [
+      "train012-tr-7",
+      "tr",
+      {
+        "voice": 1,
+        "band": 1,
+        "gain": 0.95,
+        "channel": 0,
+        "tone": 0.675,
+        "volume": 0.65,
+        "bright": 0,
+        "buffer": 0,
+        "boost": 1,
+        "boost_knob": 0.5,
+        "frequency": 619,
+        "amp": 0.17,
+        "step": 1e-06,
+        "sensitivity": 0,
+        "recovery_ohms": 100
+      }
+    ]
+  ]
+}

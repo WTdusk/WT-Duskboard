@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.4",
+  "id": "xotic-ep-booster-circuit",
+  "name": "Tape Clean Boost",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Boost"
+  ],
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "asset_rights": {
+    "engine": "Independent circuit-derived DSP by WTdusk.",
+    "panel": "Original Tape Clean Boost path artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/EPBoosterDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Boost",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 2
+      },
+      {
+        "id": "mode",
+        "name": "Bass",
+        "type": "switch",
+        "choices": [
+          "Flat",
+          "Bass"
+        ],
+        "default": 0
+      }
+    ]
+  }
+}

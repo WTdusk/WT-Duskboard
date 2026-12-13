@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.3",
+  "id": "boss-bd2-circuit",
+  "name": "IRIS Blue OD",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Overdrive"
+  ],
+  "visual": "visual/visual.json",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent circuit-derived DSP by Pedal Lab Factory.",
+    "panel": "Original IRIS series standardized artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/BluesDriverDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Gain",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "tone",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "aux1",
+        "name": "Level",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      }
+    ]
+  },
+  "image": "thumbnail.png"
+}

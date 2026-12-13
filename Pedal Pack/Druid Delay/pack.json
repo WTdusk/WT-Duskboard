@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.1",
+  "id": "walrus-fable-dsp",
+  "name": "Druid Delay",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Delay",
+    "Granular"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent C++17 DSP implementation by WTdusk; dual-stage granular delay architecture informed by bkshepherd DaisySeedProjects granulardelay_module.cpp & delayline_revoct.h (MIT License) and Mutable Instruments clouds/beads granular concepts (MIT License).",
+    "panel": "Original three-spot-ink forest and water artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/FableDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Feedback",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "aux1",
+        "name": "Regen",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "aux2",
+        "name": "Mod",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 35,
+        "unit": "%"
+      },
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "param1",
+        "name": "X",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 40,
+        "unit": "%"
+      },
+      {
+        "id": "param2",
+        "name": "Time",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "tone",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 60,
+        "unit": "%"
+      },
+      {
+        "id": "param3",
+        "name": "Program",
+        "type": "switch",
+        "choices": [
+          "I: Reverse",
+          "II: Octave Up",
+          "III: Octave Down",
+          "IV: Multi-Tap",
+          "V: Random Pitch"
+        ],
+        "default": 0
+      }
+    ]
+  }
+}

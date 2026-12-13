@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.22)
+project(NoiseGateDSP LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_library(NoiseGateDSP SHARED NoiseGateDSP.cpp)
+set_target_properties(NoiseGateDSP PROPERTIES PREFIX "" OUTPUT_NAME "NoiseGateDSP")
+if(MSVC)
+    target_compile_options(NoiseGateDSP PRIVATE /utf-8 /O2 /W4)
+endif()

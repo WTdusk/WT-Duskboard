@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300.0" height="516.6666666666666" viewBox="0 0 300.0 516.6666666666666">
+<defs>
+<radialGradient id="bezel-shadow">
+<stop offset="0" stop-color="#0c1118" stop-opacity="0.72"/>
+<stop offset="0.68" stop-color="#0c1118" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#0c1118" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="bezel-metal" cx="31%" cy="23%" r="79%">
+<stop offset="0" stop-color="#c8d2da" stop-opacity="1"/>
+<stop offset="0.35" stop-color="#818c97" stop-opacity="1"/>
+<stop offset="0.72" stop-color="#485460" stop-opacity="1"/>
+<stop offset="1" stop-color="#202832" stop-opacity="1"/>
+</radialGradient>
+<radialGradient id="bezel-recess" cx="62%" cy="78%" r="71%">
+<stop offset="0" stop-color="#788692" stop-opacity="1"/>
+<stop offset="0.52" stop-color="#35424d" stop-opacity="1"/>
+<stop offset="1" stop-color="#111820" stop-opacity="1"/>
+</radialGradient>
+</defs>
+<path fill="url(#bezel-shadow)" d="M 68.2000 377.3833 A 11.1 11.1 0 1 1 90.4000 377.3833 A 11.1 11.1 0 1 1 68.2000 377.3833 Z M 72.8500 374.5833 A 5.15 5.15 0 1 0 83.1500 374.5833 A 5.15 5.15 0 1 0 72.8500 374.5833 Z"/>
+<path fill="url(#bezel-metal)" d="M 69.2000 374.5833 A 8.8 8.8 0 1 1 86.8000 374.5833 A 8.8 8.8 0 1 1 69.2000 374.5833 Z M 72.1500 374.5833 A 5.85 5.85 0 1 0 83.8500 374.5833 A 5.85 5.85 0 1 0 72.1500 374.5833 Z"/>
+<path fill="url(#bezel-recess)" d="M 72.0500 374.5833 A 5.95 5.95 0 1 1 83.9500 374.5833 A 5.95 5.95 0 1 1 72.0500 374.5833 Z M 73.2000 374.5833 A 4.8 4.8 0 1 0 82.8000 374.5833 A 4.8 4.8 0 1 0 73.2000 374.5833 Z"/>
+<path fill="url(#bezel-shadow)" d="M 212.2000 377.3833 A 11.1 11.1 0 1 1 234.4000 377.3833 A 11.1 11.1 0 1 1 212.2000 377.3833 Z M 216.8500 374.5833 A 5.15 5.15 0 1 0 227.1500 374.5833 A 5.15 5.15 0 1 0 216.8500 374.5833 Z"/>
+<path fill="url(#bezel-metal)" d="M 213.2000 374.5833 A 8.8 8.8 0 1 1 230.8000 374.5833 A 8.8 8.8 0 1 1 213.2000 374.5833 Z M 216.1500 374.5833 A 5.85 5.85 0 1 0 227.8500 374.5833 A 5.85 5.85 0 1 0 216.1500 374.5833 Z"/>
+<path fill="url(#bezel-recess)" d="M 216.0500 374.5833 A 5.95 5.95 0 1 1 227.9500 374.5833 A 5.95 5.95 0 1 1 216.0500 374.5833 Z M 217.2000 374.5833 A 4.8 4.8 0 1 0 226.8000 374.5833 A 4.8 4.8 0 1 0 217.2000 374.5833 Z"/>
+</svg>

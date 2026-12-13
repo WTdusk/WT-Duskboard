@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.2",
+  "id": "boss-tr2-circuit",
+  "name": "IRIS Green TR",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Tremolo"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent circuit-derived DSP by Pedal Lab Factory.",
+    "panel": "Original IRIS series standardized artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/Tr2DSP.dll",
+    "controls": [
+      {
+        "id": "aux1",
+        "name": "Rate",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "tone",
+        "name": "Wave",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "gain",
+        "name": "Depth",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      }
+    ]
+  }
+}

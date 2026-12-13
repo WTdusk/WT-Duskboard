@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.4",
+  "id": "nobels-odr1-circuit",
+  "name": "MORI DRIVE",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Overdrive"
+  ],
+  "visual": "visual/visual.json",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent SPICE-calibrated C++17 circuit-level real-time DSP by Pedal Lab Factory.",
+    "panel": "Original MORI DRIVE (3color) Japanese woodland vector silkscreen panel artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/OdrDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Drive",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "tone",
+        "name": "Spectrum",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "aux1",
+        "name": "Level",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "sw1",
+        "name": "Bass Cut",
+        "type": "switch",
+        "choices": [
+          "Normal",
+          "Bass Cut"
+        ],
+        "default": 0
+      }
+    ]
+  },
+  "image": "thumbnail.png"
+}

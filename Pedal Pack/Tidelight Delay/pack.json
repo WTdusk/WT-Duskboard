@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.2.2",
+  "id": "wtdusk-tidelight-delay",
+  "name": "Tidelight Delay",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Delay"
+  ],
+  "visual": "visual/visual.json",
+  "license": "LICENSE",
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/TidelightDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Time",
+        "type": "knob",
+        "min": 50,
+        "max": 1000,
+        "default": 375,
+        "unit": "ms"
+      },
+      {
+        "id": "aux1",
+        "name": "Feedback",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 34,
+        "unit": "%"
+      },
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 28,
+        "unit": "%"
+      },
+      {
+        "id": "aux2",
+        "name": "Width",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 20,
+        "unit": "%"
+      },
+      {
+        "id": "mode",
+        "name": "Mode",
+        "type": "switch",
+        "choices": [
+          "Tape",
+          "Analog",
+          "Digital"
+        ],
+        "default": 0
+      }
+    ]
+  },
+  "asset_rights": {
+    "engine": "Tidelight Delay by WTdusk, MIT; see LICENSE",
+    "panel": "Original Pedal Lab artwork: two-ink silkscreen sun-and-tide ornament, tide-dot knob gauges, sun echoes; type outlined from Poppins (SIL OFL)"
+  },
+  "image": "thumbnail.png"
+}

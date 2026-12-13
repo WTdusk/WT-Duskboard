@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.2",
+  "id": "wtdusk-glasswake-flanger",
+  "name": "Glasswake Flanger",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Flanger",
+    "Modulation"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "asset_rights": {
+    "engine": "Original WTdusk DSP implementation",
+    "panel": "Original WTdusk virtual enclosure and vector printing"
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/GlasswakeDSP.dll",
+    "controls": [
+      {
+        "id": "aux1",
+        "name": "Manual",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50
+      },
+      {
+        "id": "aux2",
+        "name": "Depth",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 55
+      },
+      {
+        "id": "tone",
+        "name": "Rate",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 42
+      },
+      {
+        "id": "gain",
+        "name": "Resonance",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 28
+      }
+    ]
+  }
+}

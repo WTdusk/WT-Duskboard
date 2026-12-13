@@ -1,0 +1,72 @@
+{
+  "dll_sha256": "b9f1764fe7ad8728fcc61e9f36834493bd2dedb4296c532549e39f00cbb202ca",
+  "rate_block_pairs": 180,
+  "rates": [
+    8000,
+    11025,
+    16000,
+    22050,
+    32000,
+    44100,
+    48000,
+    88200,
+    96000,
+    176400,
+    192000,
+    352800,
+    384000,
+    705600,
+    768000
+  ],
+  "blocks": [
+    1,
+    2,
+    7,
+    31,
+    64,
+    127,
+    128,
+    257,
+    511,
+    1024,
+    2047,
+    2048
+  ],
+  "benchmark": {
+    "median_us": 205.8,
+    "p95_us": 246.71999999999997,
+    "period_us": 2666.6666666666665,
+    "callbacks": 1200,
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+  },
+  "alias": [
+    {
+      "rate": 48000,
+      "fifth_hz": 17500.0,
+      "fifth_folded": true,
+      "fifth_dbc": -59.57108457024782,
+      "first_folded_order": 4,
+      "first_folded_hz": 23600.0,
+      "first_folded_dbc": -86.26473875299162
+    },
+    {
+      "rate": 96000,
+      "fifth_hz": 30500.0,
+      "fifth_folded": false,
+      "fifth_dbc": -31.49139028652882,
+      "first_folded_order": 8,
+      "first_folded_hz": 47200.0,
+      "first_folded_dbc": -88.93632106289235
+    },
+    {
+      "rate": 192000,
+      "fifth_hz": 30500.0,
+      "fifth_folded": false,
+      "fifth_dbc": -31.25649546574435,
+      "first_folded_order": 16,
+      "first_folded_hz": 94400.0,
+      "first_folded_dbc": -99.9041123216573
+    }
+  ],
+  "passed": true
+}

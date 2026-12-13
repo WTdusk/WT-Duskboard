@@ -1,0 +1,513 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pedal Lab runtime pack v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "pack_version",
+    "id",
+    "name",
+    "visual"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "pack_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "visual": {
+      "type": "string",
+      "minLength": 1
+    },
+    "image": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "asset_rights": {
+      "type": [
+        "object",
+        "string"
+      ]
+    },
+    "parametric": {
+      "type": "object",
+      "required": [
+        "lite",
+        "full",
+        "controls"
+      ],
+      "properties": {
+        "lite": {
+          "type": "string",
+          "minLength": 1
+        },
+        "full": {
+          "type": "string",
+          "minLength": 1
+        },
+        "controls": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "type",
+              "default"
+            ],
+            "properties": {
+              "id": {
+                "enum": [
+                  "gain",
+                  "tone",
+                  "aux1",
+                  "aux2",
+                  "level",
+                  "mode",
+                  "sw1",
+                  "sw2"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "type": {
+                "enum": [
+                  "knob",
+                  "switch",
+                  "post_level_db"
+                ]
+              },
+              "min": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "default": {
+                "type": "number"
+              },
+              "choices": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "switch"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "choices"
+                  ]
+                },
+                "else": {
+                  "required": [
+                    "min",
+                    "max"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "id": {
+                      "const": "level"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "type": {
+                      "const": "post_level_db"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "id": {
+                      "enum": [
+                        "mode",
+                        "sw1",
+                        "sw2"
+                      ]
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "type": {
+                      "const": "switch"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "manufacturer": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "effect_types": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      }
+    },
+    "ir": {
+      "type": "object",
+      "required": [
+        "version",
+        "sample_rate",
+        "bank",
+        "controls"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "sample_rate": {
+          "const": 48000
+        },
+        "bank": {
+          "type": "string",
+          "minLength": 1
+        },
+        "controls": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "type",
+              "default"
+            ],
+            "properties": {
+              "id": {
+                "enum": [
+                  "gain",
+                  "tone",
+                  "aux1",
+                  "aux2",
+                  "level",
+                  "ir_type",
+                  "mix"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "type": {
+                "enum": [
+                  "knob",
+                  "switch",
+                  "post_level_db"
+                ]
+              },
+              "min": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "default": {
+                "type": "number"
+              },
+              "choices": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 12,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "switch"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "choices"
+                  ]
+                },
+                "else": {
+                  "required": [
+                    "min",
+                    "max"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "id": {
+                      "const": "level"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "type": {
+                      "const": "post_level_db"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "id": {
+                      "enum": [
+                        "mode",
+                        "sw1",
+                        "sw2"
+                      ]
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "type": {
+                      "const": "switch"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "native": {
+      "type": "object",
+      "required": [
+        "version",
+        "platform",
+        "module",
+        "controls"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "platform": {
+          "const": "windows-x64"
+        },
+        "module": {
+          "type": "string",
+          "minLength": 1
+        },
+        "controls": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "type",
+              "default"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "min": {
+                "type": "number",
+                "minimum": -1000000,
+                "maximum": 1000000
+              },
+              "max": {
+                "type": "number",
+                "minimum": -1000000,
+                "maximum": 1000000
+              },
+              "unit": {
+                "type": "string",
+                "maxLength": 16
+              },
+              "default": {
+                "type": "number"
+              },
+              "choices": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "oneOf": [
+              {
+                "properties": {
+                  "id": {
+                    "enum": [
+                      "gain",
+                      "tone",
+                      "aux1",
+                      "aux2",
+                      "mix",
+                      "param1",
+                      "param2",
+                      "param3",
+                      "param4",
+                      "param5",
+                      "param6",
+                      "param7",
+                      "param8"
+                    ]
+                  },
+                  "type": {
+                    "const": "knob"
+                  }
+                },
+                "required": [
+                  "min",
+                  "max"
+                ]
+              },
+              {
+                "properties": {
+                  "id": {
+                    "enum": [
+                      "mode",
+                      "sw1",
+                      "sw2"
+                    ]
+                  },
+                  "type": {
+                    "const": "switch"
+                  },
+                  "default": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "choices"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "required": [
+        "parametric"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "ir"
+            ]
+          },
+          {
+            "required": [
+              "native"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "required": [
+        "ir"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "parametric"
+            ]
+          },
+          {
+            "required": [
+              "native"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "required": [
+        "native",
+        "license"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "parametric"
+            ]
+          },
+          {
+            "required": [
+              "ir"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

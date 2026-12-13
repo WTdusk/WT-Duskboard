@@ -1,0 +1,3 @@
+Stillspan Chorus by WTdusk
+Four-mode stereo chorus with complementary modulation and cross-channel mixing.
+Pedal Lab 0.76 on Windows x64.

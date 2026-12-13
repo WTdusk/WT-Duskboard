@@ -1,0 +1,17 @@
+{
+  "finish": "powder",
+  "edge": "rounded",
+  "labels": "artwork",
+  "body_top": "#199ed3",
+  "body_bottom": "#086ca0",
+  "silk": "#f0d968",
+  "knob_style": "boss",
+  "knob_cap": "#e6c879",
+  "knob_skirt": "#131c18",
+  "pointer": "#f1f0df",
+  "led_color": "#ff3529",
+  "footswitch_style": "rubber",
+  "footswitch_size": 0.2,
+  "grain": 0.55,
+  "seed": 5191
+}

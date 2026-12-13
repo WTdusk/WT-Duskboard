@@ -1,0 +1,23 @@
+{
+  "objective_initial": 68.13045539335789,
+  "objective_final": 42.672975865341584,
+  "coefficients": {
+    "inputGain": 1.9379144,
+    "sustainFloor": 0.1486237,
+    "sustainTaper": -0.85,
+    "sustainLowHz": 873.6068201,
+    "sustainHighHz": 10850.4417708,
+    "q2Gain": 8.0,
+    "q3Gain": 8.0,
+    "q2Knee": 0.35,
+    "q3Knee": 0.35,
+    "q2WeakHz": 2128.5036909,
+    "q3WeakHz": 550.0,
+    "q2Opening": 0.5,
+    "q3Opening": 3.0,
+    "clipFeedbackHz": 199.4259462,
+    "outputScale": 0.3531215,
+    "asymmetry": 0.3394685,
+    "q4Headroom": 0.65
+  }
+}

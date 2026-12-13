@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.5",
+  "id": "eqd-dispatch-master-circuit",
+  "name": "Blue Phone",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Delay",
+    "Reverb"
+  ],
+  "visual": "visual/visual.json",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent circuit-informed real-time delay & reverb DSP by Pedal Lab Factory; no factory firmware.",
+    "panel": "Original Blue Phone sky-blue white silkscreen panel artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/DispatchMasterDSP.dll",
+    "controls": [
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 35
+      },
+      {
+        "id": "gain",
+        "name": "Time",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 25
+      },
+      {
+        "id": "aux1",
+        "name": "Repeats",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 30
+      },
+      {
+        "id": "aux2",
+        "name": "Reverb",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 32
+      }
+    ]
+  },
+  "image": "thumbnail.png"
+}

@@ -1,0 +1,22 @@
+{
+  "dimension": {
+    "capacitors": [
+      "C108",
+      "C120",
+      "C135",
+      "C148"
+    ],
+    "joint_minus_10pct_max_db": 0.44874259539839023,
+    "joint_plus_10pct_max_db": 0.43329948660243195
+  },
+  "juno": {
+    "capacitors": [
+      "C39",
+      "C7",
+      "C10",
+      "C11"
+    ],
+    "joint_minus_10pct_max_db": 0.05351635881891092,
+    "joint_plus_10pct_max_db": 0.04829000164171185
+  }
+}

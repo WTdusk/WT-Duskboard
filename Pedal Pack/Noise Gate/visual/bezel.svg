@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300.0" height="553.125" viewBox="0 0 300.0 553.125">
+<defs>
+<radialGradient id="bezel-shadow" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#10161d" stop-opacity="0.42"/>
+<stop offset="0.64" stop-color="#10161d" stop-opacity="0.24"/>
+<stop offset="1" stop-color="#10161d" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="bezel-metal" x1="15%" y1="9%" x2="86%" y2="92%">
+<stop offset="0" stop-color="#eef3f7" stop-opacity="1"/>
+<stop offset="0.28" stop-color="#b2bcc4" stop-opacity="1"/>
+<stop offset="0.46" stop-color="#88939d" stop-opacity="1"/>
+<stop offset="0.56" stop-color="#76818b" stop-opacity="1"/>
+<stop offset="1" stop-color="#39424b" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="bezel-recess" x1="16%" y1="8%" x2="75%" y2="93%">
+<stop offset="0" stop-color="#182028" stop-opacity="1"/>
+<stop offset="0.58" stop-color="#4c5864" stop-opacity="1"/>
+<stop offset="1" stop-color="#9aa6b0" stop-opacity="1"/>
+</linearGradient>
+</defs>
+<path d="M 139.120 64.519 A 11.300 11.300 0 1 0 161.720 64.519 A 11.300 11.300 0 1 0 139.120 64.519 Z M 145.100 63.609 A 4.900 4.900 0 1 1 154.900 63.609 A 4.900 4.900 0 1 1 145.100 63.609 Z" fill="bezel-shadow" fill-rule="evenodd"/>
+<path d="M 141.150 63.609 A 8.850 8.850 0 1 0 158.850 63.609 A 8.850 8.850 0 1 0 141.150 63.609 Z M 144.000 63.609 A 6.000 6.000 0 1 1 156.000 63.609 A 6.000 6.000 0 1 1 144.000 63.609 Z" fill="bezel-metal" fill-rule="evenodd"/>
+<path d="M 143.900 63.609 A 6.100 6.100 0 1 0 156.100 63.609 A 6.100 6.100 0 1 0 143.900 63.609 Z M 145.100 63.609 A 4.900 4.900 0 1 1 154.900 63.609 A 4.900 4.900 0 1 1 145.100 63.609 Z" fill="bezel-recess" fill-rule="evenodd"/>
+</svg>

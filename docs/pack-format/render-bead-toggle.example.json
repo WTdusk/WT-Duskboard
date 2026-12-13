@@ -1,0 +1,17 @@
+{
+  "finish": "bead",
+  "edge": "rounded",
+  "labels": "artwork",
+  "body_top": "#c4c4be",
+  "body_bottom": "#999c95",
+  "silk": "#191d18",
+  "knob_style": "smooth",
+  "knob_cap": "#20251f",
+  "knob_skirt": "#111811",
+  "pointer": "#ececdf",
+  "led_color": "#28dfed",
+  "footswitch_style": "chrome",
+  "footswitch_size": 0.22,
+  "grain": 0.85,
+  "seed": 6251
+}

@@ -1,0 +1,16 @@
+Pedal Lab ngspice smoke test - 1 ms RC low-pass
+Vin in 0 DC 0 AC 1 PULSE(0 1 1m 1n 1n 5m 12m)
+R1 in out 1k
+C1 out 0 1u
+.control
+set wr_singlescale
+set wr_vecnames
+ac lin 1 159.154943 159.154943
+let cutoff_gain = mag(v(out))
+print cutoff_gain
+tran 10u 8m 0 10u
+meas tran step_1tau FIND v(out) AT=2m
+wrdata smoke-tran.tsv v(in) v(out)
+quit
+.endc
+.end

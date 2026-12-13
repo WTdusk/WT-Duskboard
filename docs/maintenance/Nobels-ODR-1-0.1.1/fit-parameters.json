@@ -1,0 +1,11 @@
+{
+  "initial_loss": 1.9871725909211881,
+  "fitted_loss": 0.4896215007865269,
+  "parameters": {
+    "inputScale": 0.99375,
+    "outputScale": 1.0,
+    "feedbackIsScale": 1.0225,
+    "shuntIsScale": 0.9775,
+    "jfetCurveScale": 1.875
+  }
+}

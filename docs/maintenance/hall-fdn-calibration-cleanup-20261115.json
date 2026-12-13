@@ -1,0 +1,90 @@
+{
+  "scope": "Hall experiment audio only; archived original matrices and production runtime untouched",
+  "deleted": [
+    {
+      "file": "build\\hall-fdn-prototype\\impulse-0.f32",
+      "bytes": 23040000,
+      "sha256": "2280098ad20b523dac466a3718fdb494a1ab13a2cf3e9ef4a8d202947b37410c"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\impulse-4.f32",
+      "bytes": 23040000,
+      "sha256": "2280098ad20b523dac466a3718fdb494a1ab13a2cf3e9ef4a8d202947b37410c"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\impulse-8.f32",
+      "bytes": 23040000,
+      "sha256": "2280098ad20b523dac466a3718fdb494a1ab13a2cf3e9ef4a8d202947b37410c"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\calibrated-20261115\\validation\\dry.wav",
+      "bytes": 18432044,
+      "sha256": "783565854eb5a6e9c8100ce170831baa63a0c27598cf21c68c6b11ee18adc139"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\calibrated-20261115\\validation\\hall_d1_t1-full.wav",
+      "bytes": 18432044,
+      "sha256": "f003357b9fc6b7cde69abe05f31001bb0a834a48bb135ee5fe1bf7a914d89213"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\calibrated-20261115\\validation\\hall_d1_t1-hybrid.wav",
+      "bytes": 18432044,
+      "sha256": "9d8b3a4d40ed0781087b6e8042a2d3d736c9da50f1d1eaa2f41a6fe1916b480b"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\calibrated-20261115\\validation\\hall_d2_t2-full.wav",
+      "bytes": 18432044,
+      "sha256": "07e3dbeda9b6d0e3552bff67c3d5ef0f2b552a9f83e5e06450dae61b6224b2ad"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\calibrated-20261115\\validation\\hall_d2_t2-hybrid.wav",
+      "bytes": 18432044,
+      "sha256": "e78dac55661cd3ed0cb53e1572b090886126f879c63bdc9ad8aeb428e41fd421"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\calibrated-20261115\\validation\\hall_sweep-full.wav",
+      "bytes": 18432044,
+      "sha256": "8ef76b92d5d06b2e4c39592fd9f58e53d588ce36c9c45edc0356816de7353cb2"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\calibrated-20261115\\validation\\hall_sweep-hybrid.wav",
+      "bytes": 18432044,
+      "sha256": "35a316f83a436ff9436bfc2befcc0e5040a7ae848d4e505593a9d718451d815e"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\shelves-20261115\\validation\\hall_sweep-full.wav",
+      "bytes": 18432044,
+      "sha256": "8ef76b92d5d06b2e4c39592fd9f58e53d588ce36c9c45edc0356816de7353cb2"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\shelves-20261115\\validation\\hall_sweep-hybrid.wav",
+      "bytes": 18432044,
+      "sha256": "b7439ec13689ba3983539fd6c3c8417daa10ae46957ae68243206f841e72fa73"
+    }
+  ],
+  "trimmed": [
+    {
+      "file": "build\\hall-fdn-prototype\\shelves-20261115\\validation\\dry.wav",
+      "old_bytes": 18432044,
+      "new_bytes": 2304044,
+      "audition_seconds": 12,
+      "method": "PCM frames preserved, trailing time removed; complete 96-second measurements remain in report"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\shelves-20261115\\validation\\hall_d1_t1-full.wav",
+      "old_bytes": 18432044,
+      "new_bytes": 6912044,
+      "audition_seconds": 36,
+      "method": "PCM frames preserved, trailing time removed; complete 96-second measurements remain in report"
+    },
+    {
+      "file": "build\\hall-fdn-prototype\\shelves-20261115\\validation\\hall_d1_t1-hybrid.wav",
+      "old_bytes": 18432044,
+      "new_bytes": 6912044,
+      "audition_seconds": 36,
+      "method": "PCM frames preserved, trailing time removed; complete 96-second measurements remain in report"
+    }
+  ],
+  "freed_bytes": 274176396,
+  "remaining_experiment_bytes": 70192155
+}

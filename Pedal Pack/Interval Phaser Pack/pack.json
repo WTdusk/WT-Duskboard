@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.3",
+  "id": "wtdusk-interval-phaser",
+  "name": "Interval Phaser",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Phaser",
+    "Modulation"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "asset_rights": {
+    "engine": "Original WTdusk DSP implementation",
+    "panel": "Original WTdusk virtual enclosure and vector printing"
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/IntervalDSP.dll",
+    "controls": [
+      {
+        "id": "aux1",
+        "name": "Speed",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 40
+      },
+      {
+        "id": "mode",
+        "name": "Stages",
+        "type": "switch",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "default": 1
+      },
+      {
+        "id": "sw2",
+        "name": "Feedback",
+        "type": "switch",
+        "choices": [
+          "Off",
+          "On"
+        ],
+        "default": 0
+      }
+    ]
+  }
+}

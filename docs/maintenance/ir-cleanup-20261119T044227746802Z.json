@@ -1,0 +1,393 @@
+{
+  "created_utc": "20261119T044227746802Z",
+  "purpose": "Superseded BigSky generated audio; reports retained",
+  "planned_bytes": 196608000,
+  "files": [
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t0_static.f32",
+      "bytes": 3072000,
+      "sha256": "f0b3c44ded145a66bb968a8c4b1afd8a432e3c278dfc60464cd754409fc6979d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t0_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "b066e22a3fb279acd184fe065b30ef0a181fd491967a48029d881a876ef00955",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t10_static.f32",
+      "bytes": 3072000,
+      "sha256": "d78baf44aa3e3152285b8bab11c4ac17a7f77b2749ef5ccd7d268ddd16397693",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t10_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "6bc7faac596f9640b09f8810aecd480ed967050dbad57f69f1c6ce0956645e01",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t11_static.f32",
+      "bytes": 3072000,
+      "sha256": "7a3a1cd605347dfc3fe3f6057048d86741d3a85ce8165561308087f444b010cb",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t11_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "7c98b278fe1d2d029b7696a110cee37f83fe2ccd9a265b7ea2b78a5dca5c8ae2",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t1_static.f32",
+      "bytes": 3072000,
+      "sha256": "26bbfe5aec49b1fa2e975375c14e2e9ace02895dc44ab781ed661e1315e1b965",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t1_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "d5b7a0234d0fac8d753267d960d64e868c755955163b8bb215123ff7dedd3604",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t2_static.f32",
+      "bytes": 3072000,
+      "sha256": "1405ae5988551c6c29157974da684a58d34bdecca4bf173bc9e5e0655d0882fe",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t2_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "8d8b539525ef51b5c2a8471c83ee310379379dfdd1598915e30c52e19d785c54",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t3_static.f32",
+      "bytes": 3072000,
+      "sha256": "71cdbc6235864e109ed44b97d481421f418a533e81687ad6917b19eea6e6a4a0",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t3_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "410a53a5ab753e1edad3c08585e91bc54141e5c241de1adc298cb0e71f758369",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t4_static.f32",
+      "bytes": 3072000,
+      "sha256": "004bb85a0eb687588b25b9c6d3a2655b71193c076875c9555ce7367a3564fa12",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t4_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "6d815eb1bc843c65dee042234df6526e3185f0bfb50cbb98f591e67fcc4e90c6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t5_static.f32",
+      "bytes": 3072000,
+      "sha256": "533be585feee2d0e0bcc4be33d0885f258e49e4f9a1c8aaff3f136164d9de455",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t5_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "e39ff4bfecb93446d48e5a2ea8a2f9a70086623c552465b918e4f936ecfeb752",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t6_static.f32",
+      "bytes": 3072000,
+      "sha256": "b2fbbf13b6982757626f3fbc41d9b25a5f4d9047478c7851b46b3dc5097b00f9",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t6_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "5bd805256a4f3e44c0fb7a65349db2357f7c205a099eda04a0bba59c6f811faf",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t7_static.f32",
+      "bytes": 3072000,
+      "sha256": "b48d351ce95007d80ed1f6c177ebe1594ec0c87037784947119e023856b45067",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t7_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "3394158d5aa6ab3bb5e8e5672ca30437d990e0832adc21ffbf2811a539af23aa",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t8_static.f32",
+      "bytes": 3072000,
+      "sha256": "66396937239bab1c781674081a9d3511952f8923ee587c6ec4afb66dde856c83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t8_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "0642646f00554ffe4bfbdfe773fd1c5ca13f629bf9a8b7c7f8089863e87cf123",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t9_static.f32",
+      "bytes": 3072000,
+      "sha256": "b111929f0e7b7d4c0128b74838c7e482795046bf3b3c965eaf0913f33b49318b",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-0/t9_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "b0790af8343e580af6f72d1609d56d77f1ee943943b1144ef8d394124077e9f8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t0_static.f32",
+      "bytes": 3072000,
+      "sha256": "f0b3c44ded145a66bb968a8c4b1afd8a432e3c278dfc60464cd754409fc6979d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t0_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "b066e22a3fb279acd184fe065b30ef0a181fd491967a48029d881a876ef00955",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t10_static.f32",
+      "bytes": 3072000,
+      "sha256": "d78baf44aa3e3152285b8bab11c4ac17a7f77b2749ef5ccd7d268ddd16397693",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t10_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "6bc7faac596f9640b09f8810aecd480ed967050dbad57f69f1c6ce0956645e01",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t11_static.f32",
+      "bytes": 3072000,
+      "sha256": "7a3a1cd605347dfc3fe3f6057048d86741d3a85ce8165561308087f444b010cb",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t11_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "7c98b278fe1d2d029b7696a110cee37f83fe2ccd9a265b7ea2b78a5dca5c8ae2",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t1_static.f32",
+      "bytes": 3072000,
+      "sha256": "26bbfe5aec49b1fa2e975375c14e2e9ace02895dc44ab781ed661e1315e1b965",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t1_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "d5b7a0234d0fac8d753267d960d64e868c755955163b8bb215123ff7dedd3604",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t2_static.f32",
+      "bytes": 3072000,
+      "sha256": "1405ae5988551c6c29157974da684a58d34bdecca4bf173bc9e5e0655d0882fe",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t2_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "8d8b539525ef51b5c2a8471c83ee310379379dfdd1598915e30c52e19d785c54",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t3_static.f32",
+      "bytes": 3072000,
+      "sha256": "71cdbc6235864e109ed44b97d481421f418a533e81687ad6917b19eea6e6a4a0",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t3_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "410a53a5ab753e1edad3c08585e91bc54141e5c241de1adc298cb0e71f758369",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t4_static.f32",
+      "bytes": 3072000,
+      "sha256": "004bb85a0eb687588b25b9c6d3a2655b71193c076875c9555ce7367a3564fa12",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t4_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "6d815eb1bc843c65dee042234df6526e3185f0bfb50cbb98f591e67fcc4e90c6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t5_static.f32",
+      "bytes": 3072000,
+      "sha256": "533be585feee2d0e0bcc4be33d0885f258e49e4f9a1c8aaff3f136164d9de455",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t5_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "e39ff4bfecb93446d48e5a2ea8a2f9a70086623c552465b918e4f936ecfeb752",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t6_static.f32",
+      "bytes": 3072000,
+      "sha256": "b2fbbf13b6982757626f3fbc41d9b25a5f4d9047478c7851b46b3dc5097b00f9",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t6_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "5bd805256a4f3e44c0fb7a65349db2357f7c205a099eda04a0bba59c6f811faf",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t7_static.f32",
+      "bytes": 3072000,
+      "sha256": "b48d351ce95007d80ed1f6c177ebe1594ec0c87037784947119e023856b45067",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t7_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "3394158d5aa6ab3bb5e8e5672ca30437d990e0832adc21ffbf2811a539af23aa",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t8_static.f32",
+      "bytes": 3072000,
+      "sha256": "66396937239bab1c781674081a9d3511952f8923ee587c6ec4afb66dde856c83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t8_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "0642646f00554ffe4bfbdfe773fd1c5ca13f629bf9a8b7c7f8089863e87cf123",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t9_static.f32",
+      "bytes": 3072000,
+      "sha256": "b111929f0e7b7d4c0128b74838c7e482795046bf3b3c965eaf0913f33b49318b",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair0-1/t9_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "b0790af8343e580af6f72d1609d56d77f1ee943943b1144ef8d394124077e9f8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-0/t1_static.f32",
+      "bytes": 3072000,
+      "sha256": "26bbfe5aec49b1fa2e975375c14e2e9ace02895dc44ab781ed661e1315e1b965",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-0/t1_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "d5b7a0234d0fac8d753267d960d64e868c755955163b8bb215123ff7dedd3604",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-0/t4_static.f32",
+      "bytes": 3072000,
+      "sha256": "004bb85a0eb687588b25b9c6d3a2655b71193c076875c9555ce7367a3564fa12",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-0/t4_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "6d815eb1bc843c65dee042234df6526e3185f0bfb50cbb98f591e67fcc4e90c6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-0/t5_static.f32",
+      "bytes": 3072000,
+      "sha256": "533be585feee2d0e0bcc4be33d0885f258e49e4f9a1c8aaff3f136164d9de455",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-0/t5_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "e39ff4bfecb93446d48e5a2ea8a2f9a70086623c552465b918e4f936ecfeb752",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-0/t8_static.f32",
+      "bytes": 3072000,
+      "sha256": "66396937239bab1c781674081a9d3511952f8923ee587c6ec4afb66dde856c83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-0/t8_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "0642646f00554ffe4bfbdfe773fd1c5ca13f629bf9a8b7c7f8089863e87cf123",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-1/t1_static.f32",
+      "bytes": 3072000,
+      "sha256": "26bbfe5aec49b1fa2e975375c14e2e9ace02895dc44ab781ed661e1315e1b965",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-1/t1_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "d5b7a0234d0fac8d753267d960d64e868c755955163b8bb215123ff7dedd3604",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-1/t4_static.f32",
+      "bytes": 3072000,
+      "sha256": "004bb85a0eb687588b25b9c6d3a2655b71193c076875c9555ce7367a3564fa12",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-1/t4_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "6d815eb1bc843c65dee042234df6526e3185f0bfb50cbb98f591e67fcc4e90c6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-1/t5_static.f32",
+      "bytes": 3072000,
+      "sha256": "533be585feee2d0e0bcc4be33d0885f258e49e4f9a1c8aaff3f136164d9de455",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-1/t5_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "e39ff4bfecb93446d48e5a2ea8a2f9a70086623c552465b918e4f936ecfeb752",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-1/t8_static.f32",
+      "bytes": 3072000,
+      "sha256": "66396937239bab1c781674081a9d3511952f8923ee587c6ec4afb66dde856c83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-review-performance/pair1-1/t8_sweep.f32",
+      "bytes": 3072000,
+      "sha256": "0642646f00554ffe4bfbdfe773fd1c5ca13f629bf9a8b7c7f8089863e87cf123",
+      "deleted": true
+    }
+  ],
+  "deleted_bytes": 196608000,
+  "deleted_files": 64
+}

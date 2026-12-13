@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.1",
+  "id": "eqd-dunes-circuit",
+  "name": "Snow Pile OD",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Overdrive"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent circuit DSP by Pedal Lab Factory.",
+    "panel": "Original two-spot-color vector screenprint artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/DunesDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Gain",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "tone",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "aux1",
+        "name": "Volume",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "mode",
+        "name": "Voice",
+        "type": "switch",
+        "choices": [
+          "MOSFET",
+          "None",
+          "Silicon"
+        ],
+        "default": 0
+      },
+      {
+        "id": "sw1",
+        "name": "Normal / Bright",
+        "type": "switch",
+        "choices": [
+          "Normal",
+          "Bright"
+        ],
+        "default": 0
+      },
+      {
+        "id": "sw2",
+        "name": "Bandwidth",
+        "type": "switch",
+        "choices": [
+          "Stock",
+          "Full Range"
+        ],
+        "default": 0
+      }
+    ]
+  }
+}

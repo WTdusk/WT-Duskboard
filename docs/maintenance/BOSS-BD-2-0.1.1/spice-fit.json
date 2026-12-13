@@ -1,0 +1,8 @@
+{
+  "inputGainScale": 1.0000000145944814,
+  "stage1CapScale": 0.999999506869578,
+  "stage2CapScale": 0.9999966071658968,
+  "diodeIsScale": 0.9665352607265834,
+  "ic1bGbwScale": 1.0000002930265979,
+  "outputTrim": 0.9957974129085834
+}

@@ -1,0 +1,19 @@
+Deepsea Reverb — Independent DSP Model by Pedal Lab Factory (0.1.3)
+
+Modeled after / inspired by the reverb topology and sonic character of the Walrus Audio Fathom.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+Stereo figure-8 modulated reverb with four programs:
+- Hall (H): Large open hall with X controlling pre-delay (0–120 ms).
+- Plate (P): Dense studio plate with X controlling pre-delay (0–120 ms).
+- Lo-Fi (L): Vintage filtered reverb with X sweeping the bandpass bandwidth.
+- Sonar (S): Dual-octave shimmer (-1 and +1 octave) with X blending the octave voices.
+Decay, Dampen, Mix, 3-way Mod (Hi / Med / Lo), momentary Sustain, and bypass trails are available.
+Supports 8–768 kHz. The momentary front-panel footswitch uses the Pedal Lab 0.83 visual capability.
+
+Independent C++17 DSP by WTdusk. The stereo tank topology was informed by Jon Dattorro
+(JAES, 1997) and Faust reverbs.lib: dattorro_rev (STK-4.3, Julius O. Smith III)
+and jpverb (MIT, Julian Parker and Till Bovermann).
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Walrus Audio Fathom，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。

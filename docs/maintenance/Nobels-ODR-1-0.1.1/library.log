@@ -1,0 +1,46 @@
+PASS real models: pre-split, unequal A/B branches, hard pan, dry blend, post-merge mono reference
+PASS host library: animals-push-pull continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: eqd-arrows continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: boss-bd2-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: boss-bd2w continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: boss-ds1-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: boss-od3-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: boss-sd1-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: boss-tr2-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: behringer-centaur-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: strymon-bigsky-ir continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wtdusk-contour-eq continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wtdusk-crestfall-compressor continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: roland-sdd320-dimension-d-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: ehx-big-muff-pi continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: ehx-big-muff-pi-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: eqd-dispatch-master-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: eqd-dunes-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: eqd-hizumitas-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: eqd-hizumitas continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: eqd-palisades-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: eqd-plumes-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: eqd-the-warden-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: fulltone-ocd-v2-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wtdusk-glasswake-flanger continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: ibanez-ts808-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wtdusk-interval-phaser continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: jhs-wanderer continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: walrus-julia continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: roland-juno60-chorus-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: mxr-timmy continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: marshall-blues-breaker-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: nobels-odr1-bc continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: nobels-odr1-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: paul-cochrane-timmy-v2-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: proco-rat2-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: proco-rat2 continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wtdusk-shoreveil-reverb continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wtdusk-stillspan-chorus continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wtdusk-tidelight-delay continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: vemuram-jan-ray-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wampler-tcd continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: wampler-tumnus-deluxe continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS host library: xotic-ep-booster-circuit continuous model restore, moved path, continuous parameter identity, failed-load retention, preview
+PASS legacy 0.1.x recovery and rapid-request cancellation
+PASS multi-pedal chain: add, duplicate independence, reorder automation identity, safe slot allocation, state restore, and skeuomorphic board preview

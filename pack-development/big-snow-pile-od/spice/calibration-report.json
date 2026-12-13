@@ -1,0 +1,629 @@
+{
+  "status": "Independent rebuilt-reference HOLD passed; historic 0.1.2 reproduction remains partial",
+  "overall_accepted": false,
+  "simulator": "ngspice 47",
+  "smoke": {
+    "cutoff_gain": 0.7071068,
+    "step_1tau": 0.63212
+  },
+  "freeze": {
+    "PalisadesDSP.dll": "b9f1764fe7ad8728fcc61e9f36834493bd2dedb4296c532549e39f00cbb202ca",
+    "plan.json": "69db5c0b12406ed7f2c6c37fcec4abd9a00238ef9da6a9cf690bfc25f8be237f",
+    "palisades.cir.in": "f6ffb64d9789a4e4e1999793923030c35006968549077a599f37c1da9cf977f4",
+    "simulate.py": "b7cd7d2d6046cfb6b114304ae7216a566cdd3d8b661d6a3f5ac8f2ff359fbede",
+    "calibrate.py": "7581e803e393f0081e339f2f7dee817bc2bc174b278dd4767d50444c2958bcce",
+    "PalisadesDSP.cpp": "86a81fec6fda981ee85f734f8abac21308d687c2511d7588f30ffec3e36a0b5a",
+    "DeviceTables.inc": "aac0b6408548e8a6559f029a92746b805fc86cabea3b8a4459d97ff64ce0c36f"
+  },
+  "locked_plan": "plan.json",
+  "fit_rows": "fit.csv",
+  "hold_rows": "hold.csv",
+  "control_coverage_normalized": {
+    "fit": {
+      "param1": [
+        0.16,
+        0.29,
+        0.3,
+        0.31,
+        0.32,
+        0.33,
+        0.47,
+        0.48,
+        0.49,
+        0.5,
+        0.64,
+        0.65,
+        0.66,
+        0.67,
+        0.81,
+        0.82,
+        0.83,
+        0.84
+      ],
+      "param2": [
+        0.13,
+        0.14,
+        0.15,
+        0.25,
+        0.26,
+        0.36,
+        0.37,
+        0.38,
+        0.48,
+        0.49,
+        0.59,
+        0.6,
+        0.61,
+        0.71,
+        0.72,
+        0.82,
+        0.83,
+        0.84
+      ],
+      "param3": [
+        0.06,
+        0.12,
+        0.13,
+        0.2,
+        0.27,
+        0.28,
+        0.35,
+        0.42,
+        0.43,
+        0.5,
+        0.57,
+        0.64,
+        0.65,
+        0.72,
+        0.79,
+        0.8,
+        0.87,
+        0.94
+      ],
+      "param4": [
+        0.18,
+        0.33,
+        0.34,
+        0.35,
+        0.36,
+        0.37,
+        0.53,
+        0.54,
+        0.55,
+        0.56,
+        0.72,
+        0.73,
+        0.74,
+        0.75,
+        0.91,
+        0.92,
+        0.93,
+        0.94
+      ],
+      "param5": [
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ],
+      "param6": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "sw1": [
+        0,
+        1
+      ],
+      "sw2": [
+        0,
+        1
+      ],
+      "param7": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "param8": [
+        0,
+        1
+      ],
+      "param9": [
+        0,
+        1
+      ]
+    },
+    "hold": {
+      "param1": [
+        0.227,
+        0.237,
+        0.247,
+        0.257,
+        0.267,
+        0.397,
+        0.407,
+        0.417,
+        0.427,
+        0.437,
+        0.577,
+        0.587,
+        0.597,
+        0.607,
+        0.747,
+        0.757,
+        0.767,
+        0.777
+      ],
+      "param2": [
+        0.207,
+        0.217,
+        0.227,
+        0.327,
+        0.337,
+        0.437,
+        0.447,
+        0.457,
+        0.557,
+        0.567,
+        0.667,
+        0.677,
+        0.687,
+        0.787,
+        0.797,
+        0.897,
+        0.907,
+        0.917
+      ],
+      "param3": [
+        0.097,
+        0.167,
+        0.177,
+        0.237,
+        0.247,
+        0.317,
+        0.387,
+        0.397,
+        0.467,
+        0.537,
+        0.547,
+        0.617,
+        0.687,
+        0.757,
+        0.767,
+        0.837,
+        0.907,
+        0.917
+      ],
+      "param4": [
+        0.237,
+        0.247,
+        0.257,
+        0.267,
+        0.277,
+        0.427,
+        0.437,
+        0.447,
+        0.457,
+        0.467,
+        0.627,
+        0.637,
+        0.647,
+        0.657,
+        0.817,
+        0.827,
+        0.837,
+        0.847
+      ],
+      "param5": [
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ],
+      "param6": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "sw1": [
+        0,
+        1
+      ],
+      "sw2": [
+        0,
+        1
+      ],
+      "param7": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "param8": [
+        0,
+        1
+      ],
+      "param9": [
+        0,
+        1
+      ]
+    }
+  },
+  "reference": "Local EQD-Palisades.pdf page 1, combined with assignment supply filter, VREF bandwidth return and secondary boost decoupling.",
+  "device_assumptions": "Estimated devices, 7.8 mA dual-opamp quiescent current chosen to recover the documented 8.04 V operating rail, green LED junction parameters fitted to historical AC and Voice 6 transient. Diode I-V and loaded Darlington table swept offline; no recovered original element model files.",
+  "differences_from_assignment": [
+    "Drawing shows 22k in A, 10k in B; B100k Volume fed via 1k, 100n coupling into Q4; 100 ohm/10u Q4 output with 1M pulldown; 100k boost input and 4.7k below the boost pot.",
+    "Voice 6 uses antiparallel green LEDs. The IR diode is in the Voice 5 MOSFET branch. simulate.py also renders the assignment output-stage variant."
+  ],
+  "device_sensitivity": [
+    {
+      "fit_case": 3,
+      "factor": 0.5,
+      "rms_delta_db": 0.07723280513531672,
+      "wave_pct": 8.580654986898875
+    },
+    {
+      "fit_case": 3,
+      "factor": 2.0,
+      "rms_delta_db": -0.2782334331013598,
+      "wave_pct": 4.327692570783758
+    },
+    {
+      "fit_case": 4,
+      "factor": 0.5,
+      "rms_delta_db": 0.1191661740289553,
+      "wave_pct": 9.285869025788983
+    },
+    {
+      "fit_case": 4,
+      "factor": 2.0,
+      "rms_delta_db": -0.10627360625617512,
+      "wave_pct": 2.9743022364136973
+    },
+    {
+      "fit_case": 5,
+      "factor": 0.5,
+      "rms_delta_db": 0.1549586450195227,
+      "wave_pct": 1.887799522845722
+    },
+    {
+      "fit_case": 5,
+      "factor": 2.0,
+      "rms_delta_db": -0.1767776803871662,
+      "wave_pct": 2.061377706877377
+    }
+  ],
+  "dc_volts": {
+    "VCC": 8.05714797967825,
+    "VREF": 4.0327076956346,
+    "drive_plus": 4.02170769563181,
+    "drive_out": 4.05721622457047,
+    "tone_out": 4.05503332253128,
+    "output_emitter": 3.1275038239173,
+    "boost_collector": 1.98269243308004
+  },
+  "build_script": "../build_dsp.cmd",
+  "msvc_command": "cl /nologo /std:c++17 /O2 /MT /EHsc /DNDEBUG /LD PalisadesDSP.cpp /Fo\"..\\..\\build\\palisades-cal\\PalisadesDSP.obj\" /link /Brepro /MACHINE:X64 /OUT:runtime\\windows-x64\\PalisadesDSP.dll /IMPLIB:..\\..\\build\\palisades-cal\\PalisadesDSP.lib",
+  "runtime": {
+    "dll_sha256": "b9f1764fe7ad8728fcc61e9f36834493bd2dedb4296c532549e39f00cbb202ca",
+    "rate_block_pairs": 180,
+    "rates": [
+      8000,
+      11025,
+      16000,
+      22050,
+      32000,
+      44100,
+      48000,
+      88200,
+      96000,
+      176400,
+      192000,
+      352800,
+      384000,
+      705600,
+      768000
+    ],
+    "blocks": [
+      1,
+      2,
+      7,
+      31,
+      64,
+      127,
+      128,
+      257,
+      511,
+      1024,
+      2047,
+      2048
+    ],
+    "benchmark": {
+      "median_us": 205.8,
+      "p95_us": 246.71999999999997,
+      "period_us": 2666.6666666666665,
+      "callbacks": 1200,
+      "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+    },
+    "alias": [
+      {
+        "rate": 48000,
+        "fifth_hz": 17500.0,
+        "fifth_folded": true,
+        "fifth_dbc": -59.57108457024782,
+        "first_folded_order": 4,
+        "first_folded_hz": 23600.0,
+        "first_folded_dbc": -86.26473875299162
+      },
+      {
+        "rate": 96000,
+        "fifth_hz": 30500.0,
+        "fifth_folded": false,
+        "fifth_dbc": -31.49139028652882,
+        "first_folded_order": 8,
+        "first_folded_hz": 47200.0,
+        "first_folded_dbc": -88.93632106289235
+      },
+      {
+        "rate": 192000,
+        "fifth_hz": 30500.0,
+        "fifth_folded": false,
+        "fifth_dbc": -31.25649546574435,
+        "first_folded_order": 16,
+        "first_folded_hz": 94400.0,
+        "first_folded_dbc": -99.9041123216573
+      }
+    ],
+    "passed": true
+  },
+  "fit": {
+    "gain_db": {
+      "median": 0.03952398751724977,
+      "worst": 0.18230469333373378,
+      "case": 8,
+      "hz": 3701,
+      "count": 108,
+      "limit": 2,
+      "passed": true
+    },
+    "phase_deg": {
+      "median": 0.9247614463629587,
+      "worst": 7.00082995956901,
+      "case": 13,
+      "hz": 3701,
+      "count": 108,
+      "limit": 18,
+      "passed": true
+    },
+    "rms_db": {
+      "median": 0.03530819048948692,
+      "worst": 0.17039953902740684,
+      "case": 15,
+      "hz": 1637,
+      "count": 18,
+      "limit": 2,
+      "passed": true
+    },
+    "fund_db": {
+      "median": 0.03331104996752306,
+      "worst": 0.2096357729375101,
+      "case": 16,
+      "hz": 137,
+      "count": 18,
+      "limit": 2,
+      "passed": true
+    },
+    "h2_db": {
+      "median": 0.1399047749624372,
+      "worst": 1.1432483633458839,
+      "case": 12,
+      "hz": 541,
+      "count": 14,
+      "limit": 6,
+      "passed": true
+    },
+    "h3_db": {
+      "median": 0.06698958587563228,
+      "worst": 0.2909407380938235,
+      "case": 15,
+      "hz": 1637,
+      "count": 17,
+      "limit": 6,
+      "passed": true
+    },
+    "h4_db": {
+      "median": 0.1875422120451621,
+      "worst": 1.1646156946094242,
+      "case": 6,
+      "hz": 293,
+      "count": 12,
+      "limit": 6,
+      "passed": true
+    },
+    "h5_db": {
+      "median": 0.19993640786703643,
+      "worst": 0.8456170911461179,
+      "case": 5,
+      "hz": 1637,
+      "count": 17,
+      "limit": 6,
+      "passed": true
+    },
+    "wave_pct": {
+      "median": 2.6166959663378115,
+      "worst": 6.082932169804677,
+      "case": 15,
+      "hz": 1637,
+      "count": 18,
+      "limit": 18,
+      "passed": true
+    }
+  },
+  "hold": {
+    "gain_db": {
+      "median": 0.04415378717048623,
+      "worst": 0.3051295571011339,
+      "case": 1,
+      "hz": 4000,
+      "count": 108,
+      "limit": 2,
+      "passed": true
+    },
+    "phase_deg": {
+      "median": 0.986313534193427,
+      "worst": 7.778071513818864,
+      "case": 1,
+      "hz": 4000,
+      "count": 108,
+      "limit": 18,
+      "passed": true
+    },
+    "rms_db": {
+      "median": 0.05687909590155514,
+      "worst": 0.1766284023513055,
+      "case": 6,
+      "hz": 363,
+      "count": 18,
+      "limit": 2,
+      "passed": true
+    },
+    "fund_db": {
+      "median": 0.06943495723340544,
+      "worst": 0.2010978000738119,
+      "case": 6,
+      "hz": 363,
+      "count": 18,
+      "limit": 2,
+      "passed": true
+    },
+    "h2_db": {
+      "median": 0.24744474413882395,
+      "worst": 0.8617958560364707,
+      "case": 6,
+      "hz": 363,
+      "count": 13,
+      "limit": 6,
+      "passed": true
+    },
+    "h3_db": {
+      "median": 0.06429151673507012,
+      "worst": 0.4134319341460906,
+      "case": 5,
+      "hz": 1827,
+      "count": 18,
+      "limit": 6,
+      "passed": true
+    },
+    "h4_db": {
+      "median": 0.43023078990260466,
+      "worst": 1.726374217730252,
+      "case": 1,
+      "hz": 363,
+      "count": 12,
+      "limit": 6,
+      "passed": true
+    },
+    "h5_db": {
+      "median": 0.18888565992736775,
+      "worst": 0.5511658046457736,
+      "case": 0,
+      "hz": 189,
+      "count": 16,
+      "limit": 6,
+      "passed": true
+    },
+    "wave_pct": {
+      "median": 2.555561479027327,
+      "worst": 5.922287610775604,
+      "case": 10,
+      "hz": 1827,
+      "count": 18,
+      "limit": 18,
+      "passed": true
+    }
+  },
+  "hold_passed": true,
+  "fit_changes": "Replaced independent high-pass approximations with a coupled volume/follower network, modeled the VREF return currents, solved the bounded tone amplifier, and included junction capacitance from the FIT circuit models. fit-initial.csv retains the preliminary results.",
+  "transient_method": "48 kHz. From DC operating point, source sine at t=0. Last complete cycles in 25 ms ending at 79 ms, sampled at 2048 comparison instants. Fixed 8-sample compensation. No gain or phase fitting. Raw waveform residual includes DC. Harmonics relative to fundamental, reference > -40 dBc.",
+  "ac_method": "SPICE small-signal OP. DLL coherent multisine, 1 uV per frequency, discard first second, evaluate second second.",
+  "step_sensitivity": {
+    "nominal_us": 1,
+    "tight_us": 0.25,
+    "highest_hold_cases": [
+      {
+        "case": 5,
+        "frequency": 1827,
+        "rms_db": -8.688786989114337e-05,
+        "fund_db": -6.10456929053293e-05,
+        "wave_pct": 0.004212935069305549,
+        "h3_db": -0.002547816152387251
+      },
+      {
+        "case": 10,
+        "frequency": 1827,
+        "rms_db": -0.0003110110769255937,
+        "fund_db": -0.00027631010412701267,
+        "wave_pct": 0.012991949700032578,
+        "h2_db": 0.00029315518071720283,
+        "h3_db": -0.0051024313786417735,
+        "h4_db": -0.004612872442573461
+      },
+      {
+        "case": 15,
+        "frequency": 1827,
+        "rms_db": -0.0005092512445341712,
+        "fund_db": -0.00039913991633416747,
+        "wave_pct": 0.015820285547559893,
+        "h2_db": -0.0010639419523145082,
+        "h3_db": -0.003969956998708227,
+        "h4_db": -0.007745330860014578,
+        "h5_db": -0.005714016183596843
+      }
+    ]
+  },
+  "archive": {
+    "ac": {
+      "mag_1000": {
+        "median": 0.09898169567439877,
+        "worst": 1.226579811329572
+      },
+      "phase_1000": {
+        "median": 0.4110579786098174,
+        "worst": 17.20612023300842
+      },
+      "mag_4700": {
+        "median": 11.21265416672635,
+        "worst": 13.188965058624092
+      },
+      "phase_4700": {
+        "median": 15.341920148894555,
+        "worst": 40.39239158695851
+      }
+    },
+    "transient": {
+      "rebuilt_minus_inferred_h4_db": 2.709155167063587,
+      "rebuilt_minus_inferred_h2_db": 2.76608653898139,
+      "rebuilt_minus_inferred_rms_db": 1.7706416580916742,
+      "rebuilt_minus_inferred_h5_db": 5.433653243744423,
+      "rebuilt_minus_inferred_fund_db": 1.3829773330841308,
+      "rebuilt_minus_inferred_h3_db": 1.1558339219185563
+    },
+    "ac_rows": "archive-ac.csv",
+    "transient_rows": "archive-tran.csv",
+    "old_dll_sha256": "701bb1e89ad0b8052d7ab50818d6467729b9104a9db1212815d84355ec90c50b",
+    "reproduced": false,
+    "interpretation": "Signed candidate-minus-SPICE errors combined with exact archived DLL output. Uses reconstructed stimulus/window conventions. Archived waveform phases and samples were not retained. Old-DLL waveform nRMS against each reference is reported separately."
+  },
+  "compatibility": "ABI v1. PedalNativeAbi.h, PackControlRoles.h, PackLibrary.cpp and pack_tool.py allow 32 slots. NativePedal.cpp requires exact control count and role order. Eleven-control manifest needed when packaging; original 8-slot manifest rejects this DLL."
+}

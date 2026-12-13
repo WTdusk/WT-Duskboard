@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.4",
+  "id": "eqd-palisades-circuit",
+  "name": "Big Snow Pile OD",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Overdrive"
+  ],
+  "visual": "visual/visual.json",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/PalisadesDSP.dll",
+    "controls": [
+      {
+        "id": "param1",
+        "name": "Gain A",
+        "type": "knob",
+        "default": 5.0,
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "param2",
+        "name": "Gain B",
+        "type": "knob",
+        "default": 3.5,
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "param3",
+        "name": "Tone",
+        "type": "knob",
+        "default": 5.0,
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "param4",
+        "name": "Volume",
+        "type": "knob",
+        "default": 5.8,
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "param5",
+        "name": "Voice",
+        "type": "switch",
+        "default": 2,
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "id": "param6",
+        "name": "Bandwidth",
+        "type": "switch",
+        "default": 2,
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "id": "sw1",
+        "name": "Gain B",
+        "type": "switch",
+        "default": 0,
+        "choices": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "id": "sw2",
+        "name": "Boost",
+        "type": "switch",
+        "default": 0,
+        "choices": [
+          "Off",
+          "On"
+        ]
+      },
+      {
+        "id": "param7",
+        "name": "Boost Level",
+        "type": "knob",
+        "default": 5.0,
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "param8",
+        "name": "Normal / Bright",
+        "type": "switch",
+        "default": 0,
+        "choices": [
+          "Normal",
+          "Bright"
+        ]
+      },
+      {
+        "id": "param9",
+        "name": "Buffer",
+        "type": "switch",
+        "default": 0,
+        "choices": [
+          "Off",
+          "On"
+        ]
+      }
+    ]
+  },
+  "asset_rights": {
+    "engine": "Independent circuit DSP by Pedal Lab Factory.",
+    "panel": "Original two-spot-color vector screenprint artwork by Pedal Lab Factory."
+  },
+  "image": "thumbnail.png"
+}

@@ -1,0 +1,96 @@
+{
+  "dimension": {
+    "analog_transient": {
+      "pre": {
+        "ac_to_spice_transient_nrmse": 0.0008163305506335241,
+        "step_halving_nrmse": 0.00029372705604209607
+      },
+      "post": {
+        "ac_to_spice_transient_nrmse": 0.007460477820245558,
+        "step_halving_nrmse": 9.353547502197879e-05
+      }
+    },
+    "abi": {
+      "sample_rates_hz": [
+        8000,
+        32000,
+        44100,
+        48000,
+        96000,
+        192000,
+        768000
+      ],
+      "ctypes_plus_dsp_us_per_128_frames": 28.03591111054023
+    },
+    "dynamic_holdout": [
+      {
+        "mode": 1,
+        "baseline_wet_nrmse": 1.314036571596805,
+        "fitted_wet_nrmse": 0.002026809456938141,
+        "sideband_error_db": 0.0010256395209199852
+      },
+      {
+        "mode": 2,
+        "baseline_wet_nrmse": 1.323081808934035,
+        "fitted_wet_nrmse": 0.002159520176534123,
+        "sideband_error_db": 0.001195469381838852
+      },
+      {
+        "mode": 3,
+        "baseline_wet_nrmse": 1.3062943624745291,
+        "fitted_wet_nrmse": 0.0020540418433297237,
+        "sideband_error_db": 0.00119068894150532
+      },
+      {
+        "mode": 4,
+        "baseline_wet_nrmse": 1.306294362474529,
+        "fitted_wet_nrmse": 0.002054041852962549,
+        "sideband_error_db": 0.0011906848429965745
+      }
+    ]
+  },
+  "juno": {
+    "analog_transient": {
+      "pre": {
+        "ac_to_spice_transient_nrmse": 0.002252346366184977,
+        "step_halving_nrmse": 0.00025982139615722267
+      },
+      "sum": {
+        "ac_to_spice_transient_nrmse": 0.0019055369601487693,
+        "step_halving_nrmse": 0.00023340392080049884
+      }
+    },
+    "abi": {
+      "sample_rates_hz": [
+        8000,
+        32000,
+        44100,
+        48000,
+        96000,
+        192000,
+        768000
+      ],
+      "ctypes_plus_dsp_us_per_128_frames": 56.747555564571584
+    },
+    "dynamic_holdout": [
+      {
+        "mode": 1,
+        "baseline_wet_nrmse": 1.3119408191260526,
+        "fitted_wet_nrmse": 0.0025567104075584768,
+        "sideband_error_db": 0.00262745498188558
+      },
+      {
+        "mode": 2,
+        "baseline_wet_nrmse": 1.3145483921704033,
+        "fitted_wet_nrmse": 0.0025638523206198485,
+        "sideband_error_db": 0.0026292678965640684
+      },
+      {
+        "mode": 3,
+        "baseline_wet_nrmse": 0.7487061613926123,
+        "fitted_wet_nrmse": 0.003649849878974669,
+        "sideband_error_db": 0.002867749578236037
+      }
+    ]
+  }
+}

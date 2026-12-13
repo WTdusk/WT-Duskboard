@@ -1,0 +1,6 @@
+Tidelight Delay — Original Stereo Delay by Pedal Lab Factory
+
+Tidelight Delay is an original native DSP stereo delay pedal featuring
+Tape, Analog, and Digital modes with Time, Feedback, Mix, and stereo Width controls.
+
+说明：本单块为 Pedal Lab Factory 原创立体声延迟单块，提供 Tape / Analog / Digital 三种模式及时间、反馈、干湿比与声场宽度控制。

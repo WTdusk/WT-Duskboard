@@ -1,0 +1,7 @@
+HIKARI CHAN — Independent DSP Model by Pedal Lab Factory
+
+Modeled after / inspired by the circuit topology and sonic character of the Vemuram Jan Ray.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Vemuram Jan Ray，采用原创名称与日系 2 专色丝印剪影面板设计，与原硬件厂商无任何官方关联或授权关系。

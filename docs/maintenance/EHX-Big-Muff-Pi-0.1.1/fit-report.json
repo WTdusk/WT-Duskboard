@@ -1,0 +1,10 @@
+{
+  "initial_loss": 6.631632470726267,
+  "fitted_loss": 5.59276739742948,
+  "parameters": {
+    "inputScale": 0.98875,
+    "outputScale": 0.99625,
+    "diodeIsScale": 1.0,
+    "bjtBfScale": 1.1375
+  }
+}

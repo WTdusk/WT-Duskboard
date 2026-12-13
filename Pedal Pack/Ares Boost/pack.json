@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.7",
+  "id": "eqd-arrows",
+  "name": "Ares Boost",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Boost",
+    "Preamp"
+  ],
+  "image": "thumbnail.png",
+  "visual": "visual/visual.json",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "asset_rights": {
+    "engine": "Independent DSP implementation by WTdusk",
+    "panel": "Ares Boost spot-color design with engraving traced from a user-supplied local reference. Public redistribution rights for the reference artwork have not been verified."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/ArrowsDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Level",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 20,
+        "unit": "%"
+      }
+    ]
+  }
+}

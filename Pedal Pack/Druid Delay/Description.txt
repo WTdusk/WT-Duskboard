@@ -1,0 +1,18 @@
+Druid Delay — Independent DSP Model by Pedal Lab Factory
+
+Modeled after / inspired by the circuit topology and sonic character of the Walrus Audio Fable.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Walrus Audio Fable，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。
+
+Druid Delay 0.1.1 uses original three-spot-ink artwork depicting a forest grove and reflected light.
+
+Two delay/granular stages with nested feedback and five programs: I Reverse,
+II Octave Up, III Octave Down, IV Multi-Tap, and V Random Pitch. Native controls:
+Feedback, Regen, Mod, Mix, X, Time, Tone, and Program. Supports bypass trails.
+Requires Pedal Lab 0.80+ on Windows x64. DSP sample rates: 8–768 kHz.
+
+Architecture references: bkshepherd's DaisySeedProjects granulardelay_module.cpp
+and delayline_revoct.h (MIT), and Emilie Gillet's Mutable Instruments clouds/beads
+(MIT). See LICENSE for third-party notices.

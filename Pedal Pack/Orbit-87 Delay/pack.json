@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.3",
+  "id": "walrus-arp87-dsp",
+  "name": "Orbit-87 Delay",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Delay"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent C++17 DSP implementation; stereo modulated multi-algorithm delay topology informed by Audiofab FV-1 SpinASM Modulated_Eight_Tap_Delay.spn and bkshepherd DaisySeedProjects multi_delay_module.cpp (MIT License).",
+    "panel": "Original cast-enclosure Orbital Ephemeris screenprint vector panel by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/Arp87DSP.dll",
+    "controls": [
+      {
+        "id": "mix",
+        "name": "Level",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "tone",
+        "name": "Dampen",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 55,
+        "unit": "%"
+      },
+      {
+        "id": "gain",
+        "name": "Repeats",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "aux1",
+        "name": "X",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 35,
+        "unit": "%"
+      },
+      {
+        "id": "param1",
+        "name": "Ratio",
+        "type": "switch",
+        "choices": [
+          "1/4",
+          "Dotted 1/8",
+          "1/8",
+          "Triplet"
+        ],
+        "default": 0
+      },
+      {
+        "id": "mode",
+        "name": "Program",
+        "type": "switch",
+        "choices": [
+          "Digital",
+          "Analog",
+          "Lo-Fi",
+          "Slap"
+        ],
+        "default": 0
+      },
+      {
+        "id": "param2",
+        "name": "Tap",
+        "type": "switch",
+        "choices": [
+          "Tap A",
+          "Tap B"
+        ],
+        "default": 0
+      },
+      {
+        "id": "param3",
+        "name": "Tempo",
+        "type": "knob",
+        "min": 40,
+        "max": 240,
+        "default": 120,
+        "unit": "BPM"
+      }
+    ]
+  }
+}

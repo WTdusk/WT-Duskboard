@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.1",
+  "id": "pedallab-ir-loader",
+  "name": "IR Loader",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "IR Loader",
+    "Cabinet",
+    "Utility"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "asset_rights": {
+    "engine": "Built-in Pedal Lab Factory zero-latency partitioned convolution IR engine",
+    "panel": "Original Pedal Lab Factory enclosure and outlined vector silkscreen"
+  },
+  "loader": {
+    "version": 1,
+    "kind": "ir",
+    "controls": [
+      {
+        "id": "aux1",
+        "name": "Low Cut",
+        "type": "knob",
+        "min": 20,
+        "max": 500,
+        "default": 20,
+        "unit": "Hz"
+      },
+      {
+        "id": "aux2",
+        "name": "High Cut",
+        "type": "knob",
+        "min": 1500,
+        "max": 20000,
+        "default": 20000,
+        "unit": "Hz"
+      },
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 100,
+        "unit": "%"
+      },
+      {
+        "id": "level",
+        "name": "Level",
+        "type": "post_level_db",
+        "min": -24,
+        "max": 12,
+        "default": 0
+      },
+      {
+        "id": "sw1",
+        "name": "Phase",
+        "type": "switch",
+        "choices": [
+          "0°",
+          "180°"
+        ],
+        "default": 0
+      }
+    ]
+  }
+}

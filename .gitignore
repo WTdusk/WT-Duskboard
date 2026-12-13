@@ -1,0 +1,46 @@
+# Build outputs, Python cache, and IDE artifacts
+build/
+/out/
+/release/
+/third_party/
+/.vs/
+__pycache__/
+*.pyc
+*.pyo
+*.user
+*.suo
+*.obj
+*.pdb
+*.tlog
+*.lastbuildstate
+*.recipe
+
+# Local agent / editor workspace metadata
+/.gemini/
+
+# External frameworks (fetch separately per README.md)
+/JUCE-9.0.2/
+
+# Non-publishable local references, commercial assets, and archives
+# (See docs/开源发布清单.md)
+/本地参考图纸/
+/临时参考素材/
+/UI参考/
+/DSP_Pedal_Algorithms/
+/archives/
+/pack-development/circuit-references/sources/
+
+# Never commit third-party neural captures or IR audio files
+*.nam
+/Pedal Pack/**/*.wav
+
+# Temporarily excluded until user-supplied panel artwork redistribution rights are verified
+# (See docs/开源发布清单.md)
+/Pedal Pack/Obcidian Driver/
+/Pedal Pack/Sirena Vibrato/
+/pack-development/obcidian-driver/
+/pack-development/sirena-vibrato/
+
+# Development intermediate artwork rasters and duplicate local runtime builds
+/pack-development/**/*.jpg
+/pack-development/*/runtime/

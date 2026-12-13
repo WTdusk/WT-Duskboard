@@ -1,0 +1,629 @@
+{
+  "dll": "E:\\Coding\\Work\\VST Plugin Coding\\Pedal VST\\Pedal Pack\\EHX Big Muff Pi (Circuit Model)\\runtime\\windows-x64\\MuffDSP.dll",
+  "group_delay_samples": 0.0,
+  "ac_fit": [
+    {
+      "name": "ac-fit-0",
+      "sustain": 0.0,
+      "tone": 0.5,
+      "volume": 0.5,
+      "max_mag_err_db": 30.55910588433858,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 4327.1484375,
+      "max_phase_err_deg": 198.62518925672657
+    },
+    {
+      "name": "ac-fit-1",
+      "sustain": 0.5,
+      "tone": 0.5,
+      "volume": 0.5,
+      "max_mag_err_db": 49.54266954789731,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 3808.59375,
+      "max_phase_err_deg": 205.61731993281845
+    },
+    {
+      "name": "ac-fit-2",
+      "sustain": 1.0,
+      "tone": 0.5,
+      "volume": 0.5,
+      "max_mag_err_db": 36.56949670093691,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 4327.1484375,
+      "max_phase_err_deg": 194.79506377274407
+    },
+    {
+      "name": "ac-fit-3",
+      "sustain": 0.5,
+      "tone": 0.0,
+      "volume": 0.5,
+      "max_mag_err_db": 45.77279256718241,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 4916.015625,
+      "max_phase_err_deg": 176.24889712043742
+    },
+    {
+      "name": "ac-fit-4",
+      "sustain": 0.5,
+      "tone": 1.0,
+      "volume": 0.5,
+      "max_mag_err_db": 49.3017297658039,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 3808.59375,
+      "max_phase_err_deg": 201.88624361184608
+    },
+    {
+      "name": "ac-fit-5",
+      "sustain": 0.5,
+      "tone": 0.5,
+      "volume": 0.2,
+      "max_mag_err_db": 46.90845712404725,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 3808.59375,
+      "max_phase_err_deg": 205.61740501936066
+    },
+    {
+      "name": "ac-fit-6",
+      "sustain": 0.5,
+      "tone": 0.5,
+      "volume": 1.0,
+      "max_mag_err_db": 45.072256215153914,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 3808.59375,
+      "max_phase_err_deg": 205.61342886946505
+    }
+  ],
+  "ac_holdout": [
+    {
+      "name": "ac-holdout-0",
+      "sustain": 0.25,
+      "tone": 0.25,
+      "volume": 0.6,
+      "max_mag_err_db": 41.9947411133867,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 4916.015625,
+      "max_phase_err_deg": 190.81315043105616
+    },
+    {
+      "name": "ac-holdout-1",
+      "sustain": 0.75,
+      "tone": 0.75,
+      "volume": 0.5,
+      "max_mag_err_db": 51.902008164130756,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 3808.59375,
+      "max_phase_err_deg": 207.71878763350205
+    },
+    {
+      "name": "ac-holdout-2",
+      "sustain": 0.35,
+      "tone": 0.85,
+      "volume": 0.7,
+      "max_mag_err_db": 46.80541183041192,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 3808.59375,
+      "max_phase_err_deg": 202.86409597428548
+    },
+    {
+      "name": "ac-holdout-3",
+      "sustain": 0.85,
+      "tone": 0.15,
+      "volume": 0.4,
+      "max_mag_err_db": 45.00872802735123,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 6342.7734375,
+      "max_phase_err_deg": 178.7026776614702
+    },
+    {
+      "name": "ac-holdout-4",
+      "sustain": 0.6,
+      "tone": 0.5,
+      "volume": 0.9,
+      "max_mag_err_db": 47.58965926436139,
+      "peak_mag_hz": 12000.0,
+      "peak_phase_hz": 3808.59375,
+      "max_phase_err_deg": 206.5993338713448
+    }
+  ],
+  "tran_fit": [
+    {
+      "name": "tran-fit-0",
+      "sustain": 0.0,
+      "tone": 0.5,
+      "volume": 0.8,
+      "freq_hz": 1000.0,
+      "amp_vpk": 0.05,
+      "ref_f0_dbv": -14.090686593345419,
+      "dsp_f0_dbv": -29.810368692280548,
+      "f0_err_db": 15.71968209893513,
+      "max_eff_harm_err_db": 36.98032723151309,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -61.31137949490306,
+          "dsp_dbc": -100.1339831327671,
+          "abs_err_db": 54.54228573679917
+        },
+        "H3": {
+          "ref_dbc": -14.502143617050878,
+          "dsp_dbc": -35.76278874962884,
+          "abs_err_db": 36.98032723151309
+        }
+      },
+      "wave_nrms_pct": 91.47275105930707
+    },
+    {
+      "name": "tran-fit-1",
+      "sustain": 0.25,
+      "tone": 0.5,
+      "volume": 0.75,
+      "freq_hz": 1000.0,
+      "amp_vpk": 0.08,
+      "ref_f0_dbv": -12.738876519899122,
+      "dsp_f0_dbv": -18.105294259189282,
+      "f0_err_db": 5.36641773929016,
+      "max_eff_harm_err_db": 61.08849367183216,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -49.436041562596394,
+          "dsp_dbc": -105.1581174951384,
+          "abs_err_db": 61.08849367183216
+        },
+        "H3": {
+          "ref_dbc": -10.018707247539439,
+          "dsp_dbc": -6.178129337544139,
+          "abs_err_db": 1.5258398292948598
+        }
+      },
+      "wave_nrms_pct": 82.21792417992671
+    },
+    {
+      "name": "tran-fit-2",
+      "sustain": 0.5,
+      "tone": 0.5,
+      "volume": 0.65,
+      "freq_hz": 1000.0,
+      "amp_vpk": 0.12,
+      "ref_f0_dbv": -15.377502706842787,
+      "dsp_f0_dbv": -20.541519687904113,
+      "f0_err_db": 5.164016981061327,
+      "max_eff_harm_err_db": 2.0055184771600807,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -59.468869170401106,
+          "dsp_dbc": -94.46606606659284,
+          "abs_err_db": 40.16121387725306
+        },
+        "H3": {
+          "ref_dbc": -8.988115688386593,
+          "dsp_dbc": -5.829617184485347,
+          "abs_err_db": 2.0055184771600807
+        }
+      },
+      "wave_nrms_pct": 84.40526416701006
+    },
+    {
+      "name": "tran-fit-3",
+      "sustain": 0.85,
+      "tone": 0.5,
+      "volume": 0.55,
+      "freq_hz": 1000.0,
+      "amp_vpk": 0.2,
+      "ref_f0_dbv": -18.495472554009226,
+      "dsp_f0_dbv": -23.43966772163244,
+      "f0_err_db": 4.944195167623214,
+      "max_eff_harm_err_db": 2.397310401290177,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -52.19712069760537,
+          "dsp_dbc": -98.11513625781839,
+          "abs_err_db": 50.86221072783624
+        },
+        "H3": {
+          "ref_dbc": -8.362188003230017,
+          "dsp_dbc": -5.81530323689698,
+          "abs_err_db": 2.397310401290177
+        }
+      },
+      "wave_nrms_pct": 84.91047503858125
+    },
+    {
+      "name": "tran-fit-4",
+      "sustain": 1.0,
+      "tone": 0.5,
+      "volume": 0.5,
+      "freq_hz": 1000.0,
+      "amp_vpk": 0.3,
+      "ref_f0_dbv": -20.52058657222918,
+      "dsp_f0_dbv": -25.095359232505547,
+      "f0_err_db": 4.574772660276366,
+      "max_eff_harm_err_db": 68.91367425217734,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -33.53890307033234,
+          "dsp_dbc": -97.87780466223332,
+          "abs_err_db": 68.91367425217734
+        },
+        "H3": {
+          "ref_dbc": -7.83446129428599,
+          "dsp_dbc": -5.815286138767608,
+          "abs_err_db": 2.5555975047579835
+        }
+      },
+      "wave_nrms_pct": 91.71146801034314
+    },
+    {
+      "name": "tran-fit-5",
+      "sustain": 0.5,
+      "tone": 0.5,
+      "volume": 0.7,
+      "freq_hz": 330.0,
+      "amp_vpk": 0.1,
+      "ref_f0_dbv": -12.439598028997569,
+      "dsp_f0_dbv": -10.022550786868326,
+      "f0_err_db": 2.417047242129243,
+      "max_eff_harm_err_db": 38.4694784907545,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -50.681939143056965,
+          "dsp_dbc": -91.5684648759407,
+          "abs_err_db": 38.4694784907545
+        },
+        "H3": {
+          "ref_dbc": -11.367071125300747,
+          "dsp_dbc": -18.793755861073834,
+          "abs_err_db": 5.009637493643844
+        }
+      },
+      "wave_nrms_pct": 77.96620345542524
+    },
+    {
+      "name": "tran-fit-6",
+      "sustain": 0.6,
+      "tone": 0.5,
+      "volume": 0.65,
+      "freq_hz": 2200.0,
+      "amp_vpk": 0.12,
+      "ref_f0_dbv": -14.505443106550127,
+      "dsp_f0_dbv": -19.446985136088852,
+      "f0_err_db": 4.941542029538725,
+      "max_eff_harm_err_db": 1.875384924842379,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -64.62882945945417,
+          "dsp_dbc": -93.68413021391477,
+          "abs_err_db": 33.99684278399933
+        },
+        "H3": {
+          "ref_dbc": -11.12148049651906,
+          "dsp_dbc": -4.304553542137956,
+          "abs_err_db": 1.875384924842379
+        }
+      },
+      "wave_nrms_pct": 143.22029108536273
+    },
+    {
+      "name": "tran-fit-7",
+      "sustain": 0.8,
+      "tone": 0.2,
+      "volume": 0.6,
+      "freq_hz": 440.0,
+      "amp_vpk": 0.25,
+      "ref_f0_dbv": -13.74265773147098,
+      "dsp_f0_dbv": -10.469297818922154,
+      "f0_err_db": 3.273359912548825,
+      "max_eff_harm_err_db": 32.77480807315523,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -44.62743292438234,
+          "dsp_dbc": -80.67560091008639,
+          "abs_err_db": 32.77480807315523
+        },
+        "H3": {
+          "ref_dbc": -13.676792495022434,
+          "dsp_dbc": -17.943658555500317,
+          "abs_err_db": 0.9935061479290574
+        }
+      },
+      "wave_nrms_pct": 88.56101411925582
+    },
+    {
+      "name": "tran-fit-8",
+      "sustain": 0.4,
+      "tone": 0.8,
+      "volume": 0.75,
+      "freq_hz": 880.0,
+      "amp_vpk": 0.06,
+      "ref_f0_dbv": -10.57717700217717,
+      "dsp_f0_dbv": -18.914371841048187,
+      "f0_err_db": 8.337194838871017,
+      "max_eff_harm_err_db": 49.398077137832104,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -49.00258273835891,
+          "dsp_dbc": -90.06346503731999,
+          "abs_err_db": 49.398077137832104
+        },
+        "H3": {
+          "ref_dbc": -7.175606176198052,
+          "dsp_dbc": 0.5089630117397164,
+          "abs_err_db": 0.6526256509332491
+        }
+      },
+      "wave_nrms_pct": 119.98893537277007
+    },
+    {
+      "name": "tran-fit-9",
+      "sustain": 0.95,
+      "tone": 0.6,
+      "volume": 0.45,
+      "freq_hz": 220.0,
+      "amp_vpk": 0.35,
+      "ref_f0_dbv": -19.069912935080684,
+      "dsp_f0_dbv": -18.191855301115766,
+      "f0_err_db": 0.878057633964918,
+      "max_eff_harm_err_db": 39.47682762348086,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -32.06849580839844,
+          "dsp_dbc": -72.42338106584421,
+          "abs_err_db": 39.47682762348086
+        },
+        "H3": {
+          "ref_dbc": -12.383768581730752,
+          "dsp_dbc": -16.103386594681602,
+          "abs_err_db": 2.841560378985932
+        }
+      },
+      "wave_nrms_pct": 124.1246952797985
+    }
+  ],
+  "tran_holdout": [
+    {
+      "name": "tran-holdout-0",
+      "sustain": 0.15,
+      "tone": 0.4,
+      "volume": 0.8,
+      "freq_hz": 750.0,
+      "amp_vpk": 0.1,
+      "ref_f0_dbv": -11.235673345403647,
+      "dsp_f0_dbv": -11.66025659790471,
+      "f0_err_db": 0.424583252501062,
+      "max_eff_harm_err_db": 55.40527700824066,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -48.26611170514051,
+          "dsp_dbc": -103.24680546088011,
+          "abs_err_db": 55.40527700824066
+        },
+        "H3": {
+          "ref_dbc": -11.48263538011184,
+          "dsp_dbc": -17.989497605200278,
+          "abs_err_db": 6.931445477589499
+        }
+      },
+      "wave_nrms_pct": 61.684505318487524
+    },
+    {
+      "name": "tran-holdout-1",
+      "sustain": 0.35,
+      "tone": 0.7,
+      "volume": 0.7,
+      "freq_hz": 1250.0,
+      "amp_vpk": 0.1,
+      "ref_f0_dbv": -11.565032721377532,
+      "dsp_f0_dbv": -18.79674109611233,
+      "f0_err_db": 7.231708374734799,
+      "max_eff_harm_err_db": 26.72910610873066,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -51.921277523040786,
+          "dsp_dbc": -71.41867525703665,
+          "abs_err_db": 26.72910610873066
+        },
+        "H3": {
+          "ref_dbc": -9.059580773604795,
+          "dsp_dbc": -0.8401478255312753,
+          "abs_err_db": 0.9877245733387205
+        }
+      },
+      "wave_nrms_pct": 125.82009926246181
+    },
+    {
+      "name": "tran-holdout-2",
+      "sustain": 0.65,
+      "tone": 0.3,
+      "volume": 0.6,
+      "freq_hz": 520.0,
+      "amp_vpk": 0.2,
+      "ref_f0_dbv": -15.243472317973945,
+      "dsp_f0_dbv": -12.325221441781476,
+      "f0_err_db": 2.9182508761924684,
+      "max_eff_harm_err_db": 4.572358206768136,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -57.204795625608675,
+          "dsp_dbc": -80.36275751820159,
+          "abs_err_db": 20.23971101640045
+        },
+        "H3": {
+          "ref_dbc": -12.705210860733489,
+          "dsp_dbc": -20.195819943694094,
+          "abs_err_db": 4.572358206768136
+        }
+      },
+      "wave_nrms_pct": 77.53304357525434
+    },
+    {
+      "name": "tran-holdout-3",
+      "sustain": 0.45,
+      "tone": 0.8,
+      "volume": 0.65,
+      "freq_hz": 220.0,
+      "amp_vpk": 0.25,
+      "ref_f0_dbv": -14.937065914907112,
+      "dsp_f0_dbv": -17.716425488613808,
+      "f0_err_db": 2.779359573706696,
+      "max_eff_harm_err_db": 35.21487140131519,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -50.68724108558983,
+          "dsp_dbc": -83.12275291319833,
+          "abs_err_db": 35.21487140131519
+        },
+        "H3": {
+          "ref_dbc": -9.48899242533236,
+          "dsp_dbc": -15.380315668065641,
+          "abs_err_db": 8.670682816439978
+        }
+      },
+      "wave_nrms_pct": 92.6905023806334
+    },
+    {
+      "name": "tran-holdout-4",
+      "sustain": 0.7,
+      "tone": 0.6,
+      "volume": 0.55,
+      "freq_hz": 2600.0,
+      "amp_vpk": 0.08,
+      "ref_f0_dbv": -16.64743286922456,
+      "dsp_f0_dbv": -18.2458286664014,
+      "f0_err_db": 1.5983957971768419,
+      "max_eff_harm_err_db": 3.9816992886334717,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -62.533071899862705,
+          "dsp_dbc": -97.2603919247382,
+          "abs_err_db": 36.32571582205233
+        },
+        "H3": {
+          "ref_dbc": -12.024496364156775,
+          "dsp_dbc": -6.4444012783464615,
+          "abs_err_db": 3.9816992886334717
+        }
+      },
+      "wave_nrms_pct": 176.9712334046772
+    },
+    {
+      "name": "tran-holdout-5",
+      "sustain": 0.9,
+      "tone": 0.5,
+      "volume": 0.45,
+      "freq_hz": 330.0,
+      "amp_vpk": 0.18,
+      "ref_f0_dbv": -20.91672793404209,
+      "dsp_f0_dbv": -17.696595058068716,
+      "f0_err_db": 3.2201328759733734,
+      "max_eff_harm_err_db": 26.64968141205665,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -43.98882968785176,
+          "dsp_dbc": -73.85864397588179,
+          "abs_err_db": 26.64968141205665
+        },
+        "H3": {
+          "ref_dbc": -10.869040454134332,
+          "dsp_dbc": -18.7861409269972,
+          "abs_err_db": 4.696967596889493
+        }
+      },
+      "wave_nrms_pct": 92.61431831669823
+    },
+    {
+      "name": "tran-holdout-6",
+      "sustain": 0.3,
+      "tone": 0.15,
+      "volume": 0.85,
+      "freq_hz": 1600.0,
+      "amp_vpk": 0.06,
+      "ref_f0_dbv": -11.897920816794693,
+      "dsp_f0_dbv": -13.676520872358749,
+      "f0_err_db": 1.7786000555640555,
+      "max_eff_harm_err_db": 3.6546614323286732,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -57.077285094087514,
+          "dsp_dbc": -110.84237319398099,
+          "abs_err_db": 55.54368815545753
+        },
+        "H3": {
+          "ref_dbc": -17.167424261085365,
+          "dsp_dbc": -19.043485637849983,
+          "abs_err_db": 3.6546614323286732
+        }
+      },
+      "wave_nrms_pct": 116.3628618980903
+    },
+    {
+      "name": "tran-holdout-7",
+      "sustain": 0.85,
+      "tone": 0.85,
+      "volume": 0.5,
+      "freq_hz": 650.0,
+      "amp_vpk": 0.3,
+      "ref_f0_dbv": -19.686024785692,
+      "dsp_f0_dbv": -27.871004425515675,
+      "f0_err_db": 8.184979639823677,
+      "max_eff_harm_err_db": 26.07780752050249,
+      "harmonics": {
+        "H2": {
+          "ref_dbc": -38.23381805921002,
+          "dsp_dbc": -56.12664593988883,
+          "abs_err_db": 26.07780752050249
+        },
+        "H3": {
+          "ref_dbc": -4.19686636841498,
+          "dsp_dbc": 1.2755276225375418,
+          "abs_err_db": 2.712585648871155
+        }
+      },
+      "wave_nrms_pct": 123.3839190450983
+    }
+  ],
+  "chord_holdout": [
+    {
+      "name": "chord-holdout-0",
+      "sustain": 0.35,
+      "tone": 0.55,
+      "volume": 0.7,
+      "amp_vpk": 0.15,
+      "wave_nrms_pct": 85.77373007437916
+    },
+    {
+      "name": "chord-holdout-1",
+      "sustain": 0.75,
+      "tone": 0.45,
+      "volume": 0.55,
+      "amp_vpk": 0.25,
+      "wave_nrms_pct": 108.00882588775538
+    }
+  ],
+  "spur_probes_dbc": {
+    "7375hz_0p25v": -17.513731207672407,
+    "7125hz_0p20v": -24.042442683803934
+  },
+  "evaluation_group": "holdout",
+  "holdout_worst": {
+    "ac_mag_db": 51.902008164130756,
+    "ac_phase_deg": 207.71878763350205,
+    "tran_f0_db": 8.184979639823677,
+    "tran_eff_harm_db": 55.40527700824066,
+    "tran_wave_nrms_pct": 176.9712334046772,
+    "chord_nrms_pct": 108.00882588775538,
+    "aliasing_dbc": -17.513731207672407
+  },
+  "gates": {
+    "ac_band_hz": [
+      30,
+      12000
+    ],
+    "ac_mag_db": 0.75,
+    "ac_phase_deg": 10,
+    "tran_f0_db": 0.4,
+    "tran_eff_harm_db": 5,
+    "harmonic_floor_dbc": -52,
+    "tran_wave_nrms_pct": 5,
+    "chord_nrms_pct": 5,
+    "aliasing_dbc": -45
+  },
+  "passed": false
+}

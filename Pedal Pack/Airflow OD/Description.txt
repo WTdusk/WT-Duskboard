@@ -1,0 +1,12 @@
+Airflow OD — Independent DSP Model by Pedal Lab Factory
+
+Modeled after / inspired by the circuit topology and sonic character of the EarthQuaker Devices Plumes.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 EarthQuaker Devices Plumes，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。
+
+Offline ngspice calibration preview. The model uses four TL072 stages with
+Level, Tone, Gain and three clipping modes: symmetrical LED, clean boost
+and asymmetrical silicon. It uses 16x oversampling with estimated devices
+compared to offline ngspice. Physical hardware measurements are pending.

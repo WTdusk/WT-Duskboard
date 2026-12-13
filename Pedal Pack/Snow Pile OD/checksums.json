@@ -1,0 +1,10 @@
+{
+  "Description.txt": "d55a77a5d4b1aee0415657a6319379d7f850e93347892fce838045588632fb1f",
+  "LICENSE": "30b42827fe35e4a8221cb8c397826a7dc2e18e7abd2f08a5765efc5c64cf9a5a",
+  "pack.json": "74e9168d152e44defd896d567e125808826c48bb7301abe39335049f3d5b458e",
+  "runtime/windows-x64/DunesDSP.dll": "12c8ad083d4a9bfc5c73aafcda4cd3e575dc236fc7a7f62e4f96fe63aff62dad",
+  "thumbnail.png": "af9d4ab2f67f3678b29b16a6971852b40f0cb60dfdbf01221acf2cc77ed7595b",
+  "visual/artwork.svg": "842fdf8c1919213f805260d666d348029f067d1520d9e6b12350b07c860160ca",
+  "visual/bezel.svg": "049333717fe46f26c3b0f955efca4f2ba64afcb6b120be864fbb8cad9108065b",
+  "visual/visual.json": "34795c858eeffa53cd1c9ed1eb8c2ec085ae787afb6cc67f4ad458b144d9bbd2"
+}

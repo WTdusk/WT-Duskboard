@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "fidelity": "prototype",
+  "dimensions_mm": [
+    168,
+    127,
+    51
+  ],
+  "bevel_mm": 3.0,
+  "outline": [
+    [
+      0.036,
+      0
+    ],
+    [
+      0.964,
+      0
+    ],
+    [
+      1,
+      0.048
+    ],
+    [
+      1,
+      0.952
+    ],
+    [
+      0.964,
+      1
+    ],
+    [
+      0.036,
+      1
+    ],
+    [
+      0,
+      0.952
+    ],
+    [
+      0,
+      0.048
+    ]
+  ],
+  "hardware": [
+    {
+      "id": "gain",
+      "label": "GAIN",
+      "position": [
+        0.5148809523809523,
+        0.21653543307086615
+      ],
+      "size": 0.112
+    },
+    {
+      "id": "tone",
+      "label": "TREBLE",
+      "position": [
+        0.6845238095238095,
+        0.21653543307086615
+      ],
+      "size": 0.112
+    },
+    {
+      "id": "aux1",
+      "label": "OUTPUT",
+      "position": [
+        0.8511904761904762,
+        0.21653543307086615
+      ],
+      "size": 0.112
+    }
+  ],
+  "stomp": [
+    0.6845238095238095,
+    0.7519685039370079
+  ],
+  "led": [
+    0.6845238095238095,
+    0.6062992125984252
+  ],
+  "artwork": "visual/artwork.svg",
+  "render": {
+    "finish": "powder",
+    "edge": "cast",
+    "labels": "artwork",
+    "body_top": "#efe1c5",
+    "body_bottom": "#e4d1ad",
+    "silk": "#402b21",
+    "knob_style": "boss",
+    "knob_cap": "#3b2922",
+    "knob_skirt": "#271b17",
+    "pointer": "#f4e8ce",
+    "led_color": "#e78938",
+    "footswitch_style": "brass",
+    "footswitch_size": 0.096,
+    "grain": 0.125,
+    "seed": 42127
+  },
+  "side_jacks": {
+    "y": 0.44,
+    "metal": "nickel"
+  }
+}

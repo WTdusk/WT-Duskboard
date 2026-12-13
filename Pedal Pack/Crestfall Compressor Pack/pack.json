@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.2",
+  "id": "wtdusk-crestfall-compressor",
+  "name": "Crestfall Compressor",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Compressor"
+  ],
+  "image": "thumbnail.png",
+  "visual": "visual/visual.json",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "asset_rights": {
+    "engine": "Original WTdusk DSP implementation",
+    "panel": "Original WTdusk virtual enclosure and vector printing"
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/CrestfallDSP.dll",
+    "controls": [
+      {
+        "id": "aux1",
+        "name": "Sensitivity",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "gain",
+        "name": "Output",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "mode",
+        "name": "Attack",
+        "type": "switch",
+        "choices": [
+          "Slow",
+          "Fast"
+        ],
+        "default": 0
+      }
+    ]
+  }
+}

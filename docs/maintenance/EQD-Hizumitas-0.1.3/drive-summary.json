@@ -1,0 +1,44 @@
+{
+  "independent": {
+    "0.1.2": {
+      "max_abs_h1_db": 20.164815145907443,
+      "median_abs_h1_db": 4.208659222330319,
+      "h1_above_4_db": 4,
+      "max_prominent_odd_error_db": 18.227032654344065
+    },
+    "0.1.3": {
+      "max_abs_h1_db": 13.335091683566603,
+      "median_abs_h1_db": 2.493125874496563,
+      "h1_above_4_db": 3,
+      "max_prominent_odd_error_db": 4.897557563892985
+    }
+  },
+  "preliminary": {
+    "0.1.2": {
+      "max_abs_h1_db": 20.052125812356596,
+      "median_abs_h1_db": 3.7203423639427804,
+      "h1_above_4_db": 4,
+      "max_prominent_odd_error_db": 18.755368802901444
+    },
+    "0.1.3": {
+      "max_abs_h1_db": 13.429445044107553,
+      "median_abs_h1_db": 2.969278897585935,
+      "h1_above_4_db": 3,
+      "max_prominent_odd_error_db": 7.872952648791442
+    }
+  },
+  "historical": {
+    "0.1.2": {
+      "max_abs_h1_db": 9.115202157995938,
+      "median_abs_h1_db": 5.372058836491532,
+      "h1_above_4_db": 3,
+      "max_prominent_odd_error_db": 7.691193698878777
+    },
+    "0.1.3": {
+      "max_abs_h1_db": 2.773449442210257,
+      "median_abs_h1_db": 1.7597330639700273,
+      "h1_above_4_db": 0,
+      "max_prominent_odd_error_db": 9.819274647967381
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dimension": {
+    "zip": "release/Packs/Roland-Dimension-D-SDD-320-0.1.0-Preview/Roland-Dimension-D-SDD-320-0.1.0-Preview-Windows-x64.zip",
+    "sha256": "e0e0e4b811daf972fc44b1626d0e454dc6ccd770d600b5e3ad879d6e688d0159",
+    "package_sha256": {
+      "Description.txt": "debbd24a2e9725e1ca860d475b27251ac8428758ab51aa00d898453caf1587cd",
+      "LICENSE": "fd3378d228b2169ec63f4a2b42d1f5e41a3f25993aaef16d7224eac16bfca2b7",
+      "pack.json": "b018e14fef6bc0a83511c5dd9dd4f2734e9e69b6047256c28c186f07d897f83c",
+      "runtime/windows-x64/RolandChorus.dll": "599148c1e356b644239ed7f41cbb001042fd75ef8ab0fc32aef005f9c6f2128b",
+      "thumbnail.png": "cf9b6059320799fa3f12c1c894c55dd8a31e77ec3d34e4cf6b2edbca1c57721c",
+      "visual/artwork.svg": "51fcd05d26d381b131dd517d8e3b7b595dd5b7c7ec6258fe1dbcea32f8b45870",
+      "visual/visual.json": "2d3be751adfa4537321061fb324970a58eca9f0c06a7399d070e3f4ed239a241"
+    }
+  },
+  "juno": {
+    "zip": "release/Packs/Roland-Juno-60-Chorus-0.1.0-Preview/Roland-Juno-60-Chorus-0.1.0-Preview-Windows-x64.zip",
+    "sha256": "6e242d8b871efff531908d001b58f1db5a99046611dd8ff0fd8ee7a8a4bccc6c",
+    "package_sha256": {
+      "Description.txt": "4ea8878cb11784debc5dff1900b301c992b453927398abc582d5e1119983ef89",
+      "LICENSE": "fd3378d228b2169ec63f4a2b42d1f5e41a3f25993aaef16d7224eac16bfca2b7",
+      "pack.json": "7e342212f653d867a7b837f984caadcefa8c1b608a0940be3a12a7f27dc990f2",
+      "runtime/windows-x64/RolandChorus.dll": "8232da144bb8b731214ac35498ecb7cbcafa15f81f8ee9a2cfa3dbd294d1a9b4",
+      "thumbnail.png": "68f42d2428aeacdd62f1a8489ee49be5743ccea81d3c289f19d4bcc4b12fb4ee",
+      "visual/artwork.svg": "6fe8eee0268672fc48037b32d5a6361ab7111a63c035dbaa4934f8af50b435e6",
+      "visual/visual.json": "7880354bf363985fe0efbe2b4140c3360ebcb3eb9f2b76b2ddb575526465a99f"
+    }
+  }
+}

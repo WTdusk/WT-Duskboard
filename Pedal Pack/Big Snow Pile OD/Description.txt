@@ -1,0 +1,17 @@
+Big Snow Pile OD — Independent DSP Model by Pedal Lab Factory
+
+Modeled after / inspired by the circuit topology and sonic character of the EarthQuaker Devices Palisades.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 EarthQuaker Devices Palisades，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。
+
+Windows x64. Requires Pedal Lab 0.84 or later. All 11 modeled hardware controls
+are active: Gain A, Gain B, Tone, Volume, Voice 1–6, Bandwidth 1–5, the Gain B
+and Boost footswitches, Boost Level, Normal / Bright, and Buffer. Voice and
+Bandwidth snap at the modeled detents. Boost, Gain B, and main bypass have
+dedicated chrome footswitches and status LEDs.
+
+The rebuilt model passed its independent HOLD validation against offline
+ngspice 47. Calibration remains partial because LED and some transistor
+parameters are estimated and physical hardware measurements are pending.

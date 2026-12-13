@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300.0" height="550.0" viewBox="0 0 300.0 550.0">
+<defs>
+<radialGradient id="bezel-shadow">
+<stop offset="0" stop-color="#101a25" stop-opacity="0.62"/>
+<stop offset="0.68" stop-color="#101a25" stop-opacity="0.38"/>
+<stop offset="1" stop-color="#101a25" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="bezel-metal" x1="17%" y1="5%" x2="74%" y2="96%">
+<stop offset="0" stop-color="#d6dfe3" stop-opacity="1"/>
+<stop offset="0.28" stop-color="#a2adb5" stop-opacity="1"/>
+<stop offset="0.44" stop-color="#838e98" stop-opacity="1"/>
+<stop offset="0.48" stop-color="#8d99a2" stop-opacity="1"/>
+<stop offset="0.54" stop-color="#798791" stop-opacity="1"/>
+<stop offset="1" stop-color="#34414b" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="bezel-recess" x1="16%" y1="8%" x2="75%" y2="93%">
+<stop offset="0" stop-color="#18232d" stop-opacity="1"/>
+<stop offset="0.58" stop-color="#485660" stop-opacity="1"/>
+<stop offset="1" stop-color="#94a2ab" stop-opacity="1"/>
+</linearGradient>
+</defs>
+<path fill="url(#bezel-shadow)" d="M 139.1200 344.6600 A 11.3 11.3 0 1 1 161.7200 344.6600 A 11.3 11.3 0 1 1 139.1200 344.6600 Z M 145.1000 343.7500 A 4.9 4.9 0 1 0 154.9000 343.7500 A 4.9 4.9 0 1 0 145.1000 343.7500 Z"/>
+<path fill="url(#bezel-metal)" d="M 141.1500 343.7500 A 8.85 8.85 0 1 1 158.8500 343.7500 A 8.85 8.85 0 1 1 141.1500 343.7500 Z M 144.0000 343.7500 A 6.0 6.0 0 1 0 156.0000 343.7500 A 6.0 6.0 0 1 0 144.0000 343.7500 Z"/>
+<path fill="url(#bezel-recess)" d="M 143.9000 343.7500 A 6.1 6.1 0 1 1 156.1000 343.7500 A 6.1 6.1 0 1 1 143.9000 343.7500 Z M 145.1000 343.7500 A 4.9 4.9 0 1 0 154.9000 343.7500 A 4.9 4.9 0 1 0 145.1000 343.7500 Z"/>
+</svg>

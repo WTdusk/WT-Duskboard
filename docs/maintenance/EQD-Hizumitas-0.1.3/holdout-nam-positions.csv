@@ -1,0 +1,5 @@
+median_absolute_error_dB,baseline,candidate
+All validation sine tones,1.8960,1.8245
+"Low Sustain (0/3), weak input, 3.24–6.68 kHz",3.9760,3.0880
+"All validation sine tones, input ≥0.028 FS",2.2762,2.2099
+"9-tone validation signal, output RMS",1.2116,1.4048

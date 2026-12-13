@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.8",
+  "id": "eqd-hizumitas-circuit",
+  "name": "Kowai Chan Fuzz",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Fuzz"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent circuit-derived DSP by Pedal Lab Factory.",
+    "panel": "Original Kowai Chan Fuzz (2color) vector silkscreen panel artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/HizumitasDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Sustain",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "tone",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "aux1",
+        "name": "Volume",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 2.5
+      }
+    ]
+  }
+}

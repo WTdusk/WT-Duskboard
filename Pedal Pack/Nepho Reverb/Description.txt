@@ -1,0 +1,16 @@
+Nepho Reverb — Independent DSP Model by Pedal Lab Factory
+
+Modeled after / inspired by the circuit topology and sonic character of the Strymon BigSky.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Strymon BigSky，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。
+
+Twelve algorithms: Bloom, Cloud, Chorale, Shimmer, Magneto, Nonlinear, Reflections,
+Room, Hall, Plate, Spring, and Swell. The six native controls are Decay, Pre-Delay,
+Tone, Mod, Mix, and the twelve-position Type selector. The stereo C++17 engine
+supports 8–768 kHz, bypass trails, and host automation.
+
+The reverb topologies draw on Jon Dattorro’s JAES 1997 figure-eight tank and on
+Faust reverbs.lib references dattorro_rev (Jakob Zerbian, LicenseRef-STK-4.3) and
+greyhole (Julian Parker and Till Bovermann, MIT). See LICENSE for third-party notices.

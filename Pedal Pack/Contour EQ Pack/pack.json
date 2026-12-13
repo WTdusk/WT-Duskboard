@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.2",
+  "id": "wtdusk-contour-eq",
+  "name": "Contour EQ",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "EQ",
+    "Boost"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "asset_rights": {
+    "engine": "Original WTdusk DSP implementation",
+    "panel": "Original WTdusk virtual enclosure and vector printing"
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/ContourDSP.dll",
+    "controls": [
+      {
+        "id": "aux1",
+        "name": "Bass",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "tone",
+        "name": "Middle",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "aux2",
+        "name": "Treble",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "gain",
+        "name": "Level",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 32,
+        "unit": "%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+Noise Gate — Original Single-Knob Dynamics Pedal by Pedal Lab Factory
+
+An original zero-latency single-knob noise gate designed by Pedal Lab Factory.
+Turn the Gate knob clockwise to set the silence threshold from -80 dB (wide open)
+to -10 dB. Under the hood, a stereo-linked guitar-voiced bandpass sidechain detector,
+true hysteresis + hold state machine, and program-dependent adaptive release keep
+sustained notes natural while clamping palm-muted stops and high-gain hiss tightly.
+
+Controls:
+- Gate (-80 to -10 dB): Noise gate threshold (fully counter-clockwise = wide open).
+
+说明：本单块为 Pedal Lab Factory 原创开发的银色金属极简单旋钮零延迟降噪单块，仅保留一颗 Gate 阈值旋钮，内部采用立体声联动吉他频段侧链、真滞回保持与程序自适应释放，支持 8–768 kHz 全采样率与零音频线程分配。

@@ -1,0 +1,91 @@
+Palisades reconstruction - source voltage in V peak
+Vbat supply 0 9
+Dprotect 0 supply rect
+Cbulk vcc 0 100u
+Rrail supply vcc 100
+Iquiescent vcc 0 7.8m
+Rref1 vcc ref 10k
+Rref2 ref 0 10k
+Cref ref 0 47u
+Rdec vcc vboost 100
+Cdec vboost 0 10u
+Vsrc src 0 DC 0 AC 1 SIN(0 $amp $frequency)
+Rsrc src jack 10k
+Rpd jack 0 1meg
+Crf jack 0 100p
+Cin jack rin 100n
+Rin rin b1 1k
+Rb1 ref b1 560k
+Q1 vcc b1 e1 follower
+Re1 e1 0 10k
+Cdrive $input_node plus 1u
+Rbias plus ref 22k
+Xdrive plus minus clip ref lm833
+Rband ref band $rband
+Cband band minus $cband
+Rgain minus clip $feedback
+Cfb minus clip 47p
+$diodes
+Rpre clip tp 1k
+Cpre tp 0 $bright_cap
+Rtp tp ref 10k
+RtoneL tp w $tone_left
+RtoneR w tm $tone_right
+Cw w wr 330n
+Rw wr 0 330
+Rtonefb tm toneout 1k
+Xtone tp tm toneout ref lm833
+Cvol toneout feed 1u
+Rvolfeed feed top $vol_feed
+RvolU top vol $vol_top
+RvolD vol ref $vol_bottom
+Cq4 vol b4 $vol_couple
+Rb4 ref b4 560k
+Q4 vcc b4 e4 follower
+Re4 e4 0 10k
+Rout e4 co $out_r
+Cout co od $out_c
+Rod od 0 $out_pd
+Rboostpd $boost_in 0 1meg
+Rboostin $boost_in bc $boost_input_r
+Cboostin bc b5 1u
+Q5a coll b5 be darlington
+Q5b coll be em darlington
+Re5 em 0 1k
+Rc5 vboost coll 10k
+Rbias5 coll b5 10meg
+Cboostout coll pot_top 1u
+RboostU pot_top boosted $boost_top
+RboostD boosted bot $boost_bottom
+Rfoot bot 0 $boost_foot
+Rload $out_node 0 1meg
+* Reduced 15 MHz GBW opamp. Restore the internal pole through 100 ohms on overdrive.
+.subckt lm833 p m out ref
+Ip p 0 0.5u
+Im m 0 0.5u
+Gerr ref pole p m 1
+Rp pole ref 100k
+Cp pole ref 10.61033n
+Bbound bound ref V=min(2.73,max(-2.85,V(pole,ref)))
+Rrestore pole bound 100
+Eout out 0 bound 0 1
+.ends
+.model rect D(Is=15n N=1.8)
+.model follower NPN(Is=2f Bf=700 Vaf=100 Cje=12p Cjc=4p)
+.model darlington NPN(Is=10f Bf=160 Vaf=90 Cje=14p Cjc=5p)
+.model bat D(Is=22n N=1.12 Rs=4 Cjo=2p)
+.model si D(Is=4.35n N=1.906 Rs=.65 Cjo=4p)
+.model d916 D(Is=2.5n N=1.8 Rs=.8 Cjo=3p)
+.model green D(Is=2e-18 N=2 Rs=8 Cjo=23p)
+.model ir D(Is=5e-14 N=1.65 Rs=8)
+.model fet NMOS(Level=1 Vto=2.1 Kp=.09 Rd=2 Rs=2 Is=1e-13)
+.options method=gear reltol=0.0001 abstol=1p vntol=1u
+.control
+set numdgt=14
+set wr_singlescale
+op
+wrdata dc.dat v(vcc) v(ref) v(plus) v(clip) v(toneout) v(e4) v(coll)
+$analysis
+quit
+.endc
+.end

@@ -1,0 +1,19 @@
+Mashumaro Chan — Independent DSP Model by Pedal Lab Factory
+
+Modeled after / inspired by the polyphonic pitch-shifting, chorus-thickening, and runaway Magic
+oscillation topology of the EarthQuaker Devices Rainbow Machine.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+Controls:
+- Primary: Wet pitch-shifted level blended over unity analog dry.
+- Pitch: Polyphonic pitch shift from 4th down (-5 st) through unison chorus to 3rd up (+4 st).
+- Secondary: Accompanying octave shifter (noon = off, CCW = -1 oct, CW = +1 oct).
+- Magic & Magic Footswitch: Engages regenerative pitch feedback for cascading musical self-oscillation.
+- Tone: 2-pole high-cut filter shaping wet & feedback brightness.
+- Tracking: Lag delay between dry and wet (~18 ms to ~320 ms).
+
+Third-Party Notices: FV-1 style delay/pitch-feedback topology informed by SpinCAD Designer community
+reference `choir-saw.spn` (fv1-programs archive).
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 EarthQuaker Devices Rainbow Machine，采用原创名称与 Q 版棉花糖吉祥物日系丝印面板设计，与原硬件厂商无任何官方关联或授权关系。

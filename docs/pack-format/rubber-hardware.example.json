@@ -1,0 +1,20 @@
+{
+  "panel_break": 0.31,
+  "treadle_size": [
+    0.84,
+    0.34
+  ],
+  "hardware_artwork": "visual/hardware.svg",
+  "hardware": [
+    {
+      "id": "mode",
+      "label": "S / C",
+      "position": [
+        0.5,
+        0.115
+      ],
+      "size": 0.14,
+      "style": "slide"
+    }
+  ]
+}

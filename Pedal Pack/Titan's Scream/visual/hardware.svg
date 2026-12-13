@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="535.7143" viewBox="0 0 300 535.7143">
+<rect width="300" height="535.7143" fill="none"/>
+
+<defs>
+  <linearGradient id="ledRing" x1="0%" y1="0%" x2="43%" y2="100%">
+    <stop offset="0" stop-color="#ddd9ba"/><stop offset=".37" stop-color="#69634f"/>
+    <stop offset=".66" stop-color="#252a1f"/><stop offset="1" stop-color="#8c866b"/>
+  </linearGradient>
+  <linearGradient id="lens" x1="0%" y1="0%" x2="45%" y2="100%">
+    <stop offset="0" stop-color="#a63433"/><stop offset=".48" stop-color="#601416"/>
+    <stop offset="1" stop-color="#2c090b"/>
+  </linearGradient>
+  <linearGradient id="bezel" x1="0%" y1="0%" x2="45%" y2="100%">
+    <stop offset="0" stop-color="#d9dcda"/><stop offset=".12" stop-color="#a5aaa5"/>
+    <stop offset=".47" stop-color="#767d77"/><stop offset=".76" stop-color="#b2b5ae"/>
+    <stop offset="1" stop-color="#606560"/>
+  </linearGradient>
+  <linearGradient id="cap" x1="0%" y1="0%" x2="45%" y2="100%">
+    <stop offset="0" stop-color="#e4e5e0"/><stop offset=".42" stop-color="#c5c7c1"/>
+    <stop offset="1" stop-color="#939a94"/>
+  </linearGradient>
+</defs>
+<g transform="translate(150 23.036)">
+  <circle cx=".8" cy="1.7" r="9.4" fill="none" stroke="#061b17"
+          stroke-width="2.1" opacity=".42"/>
+  <path d="M-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z
+           M-8.2 0a8.2 8.2 0 1 0 16.4 0a8.2 8.2 0 1 0 -16.4 0Z"
+        fill-rule="evenodd" fill="url(#ledRing)"/>
+  <circle r="8.1" fill="url(#lens)" opacity=".31"/>
+  <path d="M-5 -3Q-4 -6 -1 -6" fill="none" stroke="#f5c6af"
+        stroke-opacity=".70" stroke-width="1.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(87.900 383.036)">
+  <rect x="-.7" y="-.7" width="125.60" height="91.40" rx="6.6" fill="#424941"/>
+  <rect x="0" y="0" width="124.20" height="90.00" rx="5.3" fill="url(#bezel)"/>
+  <path d="M2 80.00V7Q2 2 7 2H116.20"
+        fill="none" stroke="#f6f7f1" stroke-opacity=".92" stroke-width="1.5"/>
+  <rect x="9" y="9" width="107.20" height="73.00" rx="3.4" fill="#373d36"/>
+  <rect x="10.6" y="10.4" width="101.20" height="67.00" rx="2.2" fill="url(#cap)"/>
+  <path d="M12 73.00V14Q12 12 14 12H109.20"
+        fill="none" stroke="#fafbf1" stroke-opacity=".88" stroke-width="1.15"/>
+  <path d="M16 76.00H109.20V16" fill="none"
+        stroke="#555e56" stroke-opacity=".45" stroke-width="1.1"/>
+</g>
+</svg>

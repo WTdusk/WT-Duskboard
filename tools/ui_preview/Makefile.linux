@@ -1,0 +1,32 @@
+# Linux-only preview build for tools/ui_preview/PedalFacePreview.cpp (not part of CMake).
+# The repo path contains a space, so symlink it first:  ln -sfn "<repo>" /tmp/P
+# Then from an empty build dir:  make -j3 -f /tmp/P/tools/ui_preview/Makefile.linux preview
+# First JUCE module build takes ~3 min on 2 cores; objects land in ./j and ./a.
+# UITheme.cpp is compiled from a sed copy: on Linux the bare name `signal` clashes with ::signal.
+J=/tmp/P/JUCE-9.0.2/modules
+NAM=/tmp/P/third_party/NeuralAmpModelerCore
+DEF=-DNAM_SAMPLE_FLOAT -DJUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1 -DJUCE_STANDALONE_APPLICATION=1 -DJUCE_USE_XRANDR=0 -DJUCE_USE_XINERAMA=0 -DJUCE_USE_XCURSOR=0 -DJUCE_USE_XRENDER=0 -DJUCE_USE_XINPUT=0 -DJUCE_USE_XSHM=0 -DJUCE_WEB_BROWSER=0 -DJUCE_USE_CURL=0 -DNDEBUG=1 -DJUCE_MODULE_AVAILABLE_juce_core=1 -DJUCE_MODULE_AVAILABLE_juce_events=1 -DJUCE_MODULE_AVAILABLE_juce_graphics=1 -DJUCE_MODULE_AVAILABLE_juce_data_structures=1 -DJUCE_MODULE_AVAILABLE_juce_gui_basics=1 -DJUCE_DISPLAY_SPLASH_SCREEN=0
+INC=-I$(J) -I/usr/include/freetype2 -I/tmp/P/Source -I$(NAM) -I$(NAM)/Dependencies/eigen -I$(NAM)/Dependencies/nlohmann
+CXX=g++ -std=c++20 -O1 -w $(DEF) $(INC)
+CC=gcc -O1 -w $(DEF) $(INC)
+JSRC=$(J)/juce_core/juce_core.cpp $(J)/juce_core/juce_core_CompilationTime.cpp $(J)/juce_events/juce_events.cpp $(J)/juce_data_structures/juce_data_structures.cpp $(J)/juce_graphics/juce_graphics.cpp $(J)/juce_graphics/juce_graphics_Harfbuzz.cpp $(J)/juce_gui_basics/juce_gui_basics.cpp $(J)/juce_gui_basics/juce_gui_basics_2.cpp $(J)/juce_gui_basics/juce_gui_basics_3.cpp $(J)/juce_gui_basics/juce_gui_basics_4.cpp $(J)/juce_gui_basics/juce_gui_basics_5.cpp
+CSRC=$(wildcard $(J)/juce_graphics/*.c)
+JOBJ=$(patsubst %.cpp,j/%.o,$(notdir $(JSRC))) $(patsubst %.c,j/%.o,$(notdir $(CSRC)))
+vpath %.cpp $(dir $(JSRC))
+vpath %.c $(J)/juce_graphics
+juce: $(JOBJ)
+j/%.o: %.cpp
+	@mkdir -p j; $(CXX) -c $< -o $@
+j/%.o: %.c
+	@mkdir -p j; $(CC) -c $< -o $@
+S=/tmp/P/Source
+uitheme.cpp: $(S)/UITheme.cpp
+	sed -E "s/([^:a-zA-Z_])signal([^a-zA-Z_D])/\1pedal::ui::colour::signal\2/g" $< > $@
+a/%.o: $(S)/%.cpp
+	@mkdir -p a; $(CXX) -ffunction-sections -fdata-sections -c $< -o $@
+a/uitheme.o: uitheme.cpp
+	@mkdir -p a; $(CXX) -I$(S) -c $< -o $@
+a/preview.o: /tmp/P/tools/ui_preview/PedalFacePreview.cpp
+	@mkdir -p a; $(CXX) -c $< -o $@
+preview: a/preview.o a/PackLibrary.o a/PedalHardwareRenderer.o a/ModelGrid.o a/uitheme.o $(JOBJ)
+	g++ -o $@ $^ -Wl,--gc-sections -lfreetype -lfontconfig -l:libz.so.1 -lpthread -ldl

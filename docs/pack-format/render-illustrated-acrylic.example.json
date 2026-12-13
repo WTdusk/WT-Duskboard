@@ -1,0 +1,17 @@
+{
+  "finish": "illustrated",
+  "edge": "rounded",
+  "labels": "artwork",
+  "body_top": "#50c8c9",
+  "body_bottom": "#27b0b5",
+  "silk": "#fff1d6",
+  "knob_style": "acrylic",
+  "knob_cap": "#e1e9e5",
+  "knob_skirt": "#a6b8b4",
+  "pointer": "#26343e",
+  "led_color": "#ff4935",
+  "footswitch_style": "chrome",
+  "footswitch_size": 0.24,
+  "grain": 0.32,
+  "seed": 8421
+}

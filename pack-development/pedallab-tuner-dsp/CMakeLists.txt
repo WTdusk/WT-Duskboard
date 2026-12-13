@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.22)
+project(TunerDSP LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_library(TunerDSP SHARED TunerDSP.cpp)
+set_target_properties(TunerDSP PROPERTIES PREFIX "" OUTPUT_NAME "TunerDSP")
+if(MSVC)
+    target_compile_options(TunerDSP PRIVATE /utf-8 /O2 /W4)
+endif()

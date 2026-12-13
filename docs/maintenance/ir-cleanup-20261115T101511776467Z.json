@@ -1,0 +1,1221 @@
+{
+  "created_utc": "20261115T101511776467Z",
+  "purpose": "Superseded BigSky generated audio; reports retained",
+  "planned_bytes": 1935360000,
+  "files": [
+    {
+      "file": "build/bigsky-blended-sweep-final/0.f32",
+      "bytes": 9216000,
+      "sha256": "51b0748961a223c284cb070c3e099cffde089323e81bc2668398fb4f87f2d741",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/1.f32",
+      "bytes": 9216000,
+      "sha256": "f584637f2ec6a827098cf0b58f7c93eebd9967aeebd46c71f8121ce8346372f6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/10.f32",
+      "bytes": 9216000,
+      "sha256": "7320e5f204f75053298005760457a49b5511b33441051bbb95cfe293cf6f8eab",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/11.f32",
+      "bytes": 9216000,
+      "sha256": "adf85bc56c18edc029fca2871767ef20c826fa6c0ab7a28b4b2f1446a099b9df",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/2.f32",
+      "bytes": 9216000,
+      "sha256": "ef2543eca3a4a11c7953f8fdd61f5e54b48d2519c2839aaa5530eee98cf0d330",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/3.f32",
+      "bytes": 9216000,
+      "sha256": "6ec7256615db39c3b83dfdfb5c6cbe146a28c31b92d0007ea1d5915aaa9bbfb2",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/4.f32",
+      "bytes": 9216000,
+      "sha256": "e209317b1f987be9030af18b1dfd135edc31819594952a7bef457246a9865866",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/5.f32",
+      "bytes": 9216000,
+      "sha256": "8902d1f5ee01934b6d6407c6aa6d57858660097c762901b15c6ece00efb9a342",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/6.f32",
+      "bytes": 9216000,
+      "sha256": "5cbd13a32a7a141b8bd16282d1aa2232ee4c03069ffe8506063238ad91cca243",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/7.f32",
+      "bytes": 9216000,
+      "sha256": "e75af062ee9f6142f3cc9d8f166b1b73468c83870073c46cb1ce5656a691b04e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/8.f32",
+      "bytes": 9216000,
+      "sha256": "bffd09592a210466ea68e8168c8ca08ed278d9a437cc9fb9634475664e57d79c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-blended-sweep-final/9.f32",
+      "bytes": 9216000,
+      "sha256": "5f32d2e31a71050624fd2ee54a0192b59727636a4959aaf896bbb087ea0a07ef",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/0.f32",
+      "bytes": 4608000,
+      "sha256": "33f9f21ce89f5b21e3582775c3865e314908f90ac94b9171a0da8ad5ad8eab48",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/1.f32",
+      "bytes": 4608000,
+      "sha256": "82ff87e47420416758e86535026d57fb58976649ca1b02236d1d2dbc0c53bc9d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/10.f32",
+      "bytes": 4608000,
+      "sha256": "21d485fe8e43e69e602b4a71728a420a756f38c8fbb22f74f08f59f8fc20ecce",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/11.f32",
+      "bytes": 4608000,
+      "sha256": "3420ed11bebe0fab503f8e548174bdaf4bf10525e7db4c84de9ccd071dadb0a8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/2.f32",
+      "bytes": 4608000,
+      "sha256": "d9822b2a9437e1088a482eb1ebb0cb1add8f75b44f1eafe6f385e448bd121a53",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/3.f32",
+      "bytes": 4608000,
+      "sha256": "1050c400b9e896cf548e0cb60025ade6e14725955488e2a2dce5aaaab21136de",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/4.f32",
+      "bytes": 4608000,
+      "sha256": "9d4bac5075b9bab48d079baf0102e7eb0d28f89e30f3fa10d6b58d0ad02454c4",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/5.f32",
+      "bytes": 4608000,
+      "sha256": "1ad42dc6961af65ae5d3574f39a36cf72290bac84e9e3033ce987fa3d41d2a23",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/6.f32",
+      "bytes": 4608000,
+      "sha256": "7068f4fdaba23c4a818f305528366b266e8202c9c7d5c4d9f14c132c9ca5f213",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/7.f32",
+      "bytes": 4608000,
+      "sha256": "5688946041cc7c44579166bc21711d149d36ba1ee2404abd87d79c628afdab4f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/8.f32",
+      "bytes": 4608000,
+      "sha256": "dd87b0bf97f4669adaf84777d5c9d03843864f5b93efd01b7fddc056af02e5a5",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-1/9.f32",
+      "bytes": 4608000,
+      "sha256": "79a0cce21c978fa0e065f0cf51bdd29b499ba3978291e02b173216038651eba0",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/0.f32",
+      "bytes": 9216000,
+      "sha256": "5e4ced9780360ffea0f21c7cd85a85fca3b658fb6a6e04ef5960c7b23be7c7b8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/1.f32",
+      "bytes": 9216000,
+      "sha256": "a1b41af5be145c151465b744b83f40c5a772d896e0e09c487834805fd3b7708e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/10.f32",
+      "bytes": 9216000,
+      "sha256": "c4ae5a3e542bb2842a9684d266288239c8618f7e49b72f6ab4e78a4bd933b20d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/11.f32",
+      "bytes": 9216000,
+      "sha256": "f274fd36989e7cfa3464814a442da80dc45e915116b54867a544035ee8ca1b89",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/2.f32",
+      "bytes": 9216000,
+      "sha256": "d1cecc1e0663bd5176f4e1459da829247306298f178fcd9e5264f6a3080f4b1f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/3.f32",
+      "bytes": 9216000,
+      "sha256": "b897ccae7fd4c9c8d0957bcd5f7dc683f22d05f22a028fae3e343f610f7e63b6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/4.f32",
+      "bytes": 9216000,
+      "sha256": "faa50ba89f32ba1939120c6d8a06dc9a21548299014f8eb926934ac17c6b73b1",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/5.f32",
+      "bytes": 9216000,
+      "sha256": "b6d4004d064af320396598d66007a1ae13308f2b773bc6bcc99123b114650354",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/6.f32",
+      "bytes": 9216000,
+      "sha256": "9bbc2240c5b5149c6b3c513fa91e5e4298dffa3e5ef06c083468607df8a7709e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/7.f32",
+      "bytes": 9216000,
+      "sha256": "a75d97d6c2fb3ecb154240b1889e88a5fec591e10fc152f233fab6649f9d6a4c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/8.f32",
+      "bytes": 9216000,
+      "sha256": "ab51f003b727a43d2a31073b428dec32bc0c2aae72e1e5c2ff142d8596f57f83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-final/9.f32",
+      "bytes": 9216000,
+      "sha256": "6d78297489bba243557374b0071fd01f9eb3c49d5607a65d1095ecb0da4f7cdd",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/0.f32",
+      "bytes": 9216000,
+      "sha256": "5e4ced9780360ffea0f21c7cd85a85fca3b658fb6a6e04ef5960c7b23be7c7b8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/1.f32",
+      "bytes": 9216000,
+      "sha256": "a1b41af5be145c151465b744b83f40c5a772d896e0e09c487834805fd3b7708e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/10.f32",
+      "bytes": 9216000,
+      "sha256": "c4ae5a3e542bb2842a9684d266288239c8618f7e49b72f6ab4e78a4bd933b20d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/11.f32",
+      "bytes": 9216000,
+      "sha256": "4b0a4da6f443f96efeb0ba2beda68dab10a1c6028efdad8a6daa4b5786ed2b1c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/2.f32",
+      "bytes": 9216000,
+      "sha256": "d1cecc1e0663bd5176f4e1459da829247306298f178fcd9e5264f6a3080f4b1f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/3.f32",
+      "bytes": 9216000,
+      "sha256": "b897ccae7fd4c9c8d0957bcd5f7dc683f22d05f22a028fae3e343f610f7e63b6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/4.f32",
+      "bytes": 9216000,
+      "sha256": "faa50ba89f32ba1939120c6d8a06dc9a21548299014f8eb926934ac17c6b73b1",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/5.f32",
+      "bytes": 9216000,
+      "sha256": "b6d4004d064af320396598d66007a1ae13308f2b773bc6bcc99123b114650354",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/6.f32",
+      "bytes": 9216000,
+      "sha256": "9bbc2240c5b5149c6b3c513fa91e5e4298dffa3e5ef06c083468607df8a7709e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/7.f32",
+      "bytes": 9216000,
+      "sha256": "a75d97d6c2fb3ecb154240b1889e88a5fec591e10fc152f233fab6649f9d6a4c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/8.f32",
+      "bytes": 9216000,
+      "sha256": "ab51f003b727a43d2a31073b428dec32bc0c2aae72e1e5c2ff142d8596f57f83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-mls/9.f32",
+      "bytes": 9216000,
+      "sha256": "6d78297489bba243557374b0071fd01f9eb3c49d5607a65d1095ecb0da4f7cdd",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/0.f32",
+      "bytes": 9216000,
+      "sha256": "5e4ced9780360ffea0f21c7cd85a85fca3b658fb6a6e04ef5960c7b23be7c7b8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/1.f32",
+      "bytes": 9216000,
+      "sha256": "a1b41af5be145c151465b744b83f40c5a772d896e0e09c487834805fd3b7708e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/10.f32",
+      "bytes": 9216000,
+      "sha256": "c4ae5a3e542bb2842a9684d266288239c8618f7e49b72f6ab4e78a4bd933b20d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/11.f32",
+      "bytes": 9216000,
+      "sha256": "7ae67c3e0f1726b807683885eac8d3ddada6e91c4c5f52be20d41e1c21b3897f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/2.f32",
+      "bytes": 9216000,
+      "sha256": "d1cecc1e0663bd5176f4e1459da829247306298f178fcd9e5264f6a3080f4b1f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/3.f32",
+      "bytes": 9216000,
+      "sha256": "b897ccae7fd4c9c8d0957bcd5f7dc683f22d05f22a028fae3e343f610f7e63b6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/4.f32",
+      "bytes": 9216000,
+      "sha256": "faa50ba89f32ba1939120c6d8a06dc9a21548299014f8eb926934ac17c6b73b1",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/5.f32",
+      "bytes": 9216000,
+      "sha256": "b6d4004d064af320396598d66007a1ae13308f2b773bc6bcc99123b114650354",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/6.f32",
+      "bytes": 9216000,
+      "sha256": "9bbc2240c5b5149c6b3c513fa91e5e4298dffa3e5ef06c083468607df8a7709e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/7.f32",
+      "bytes": 9216000,
+      "sha256": "a75d97d6c2fb3ecb154240b1889e88a5fec591e10fc152f233fab6649f9d6a4c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/8.f32",
+      "bytes": 9216000,
+      "sha256": "ab51f003b727a43d2a31073b428dec32bc0c2aae72e1e5c2ff142d8596f57f83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-scheduled/9.f32",
+      "bytes": 9216000,
+      "sha256": "6d78297489bba243557374b0071fd01f9eb3c49d5607a65d1095ecb0da4f7cdd",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/0.f32",
+      "bytes": 9216000,
+      "sha256": "5e4ced9780360ffea0f21c7cd85a85fca3b658fb6a6e04ef5960c7b23be7c7b8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/1.f32",
+      "bytes": 9216000,
+      "sha256": "a1b41af5be145c151465b744b83f40c5a772d896e0e09c487834805fd3b7708e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/10.f32",
+      "bytes": 9216000,
+      "sha256": "c4ae5a3e542bb2842a9684d266288239c8618f7e49b72f6ab4e78a4bd933b20d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/11.f32",
+      "bytes": 9216000,
+      "sha256": "f274fd36989e7cfa3464814a442da80dc45e915116b54867a544035ee8ca1b89",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/2.f32",
+      "bytes": 9216000,
+      "sha256": "d1cecc1e0663bd5176f4e1459da829247306298f178fcd9e5264f6a3080f4b1f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/3.f32",
+      "bytes": 9216000,
+      "sha256": "b897ccae7fd4c9c8d0957bcd5f7dc683f22d05f22a028fae3e343f610f7e63b6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/4.f32",
+      "bytes": 9216000,
+      "sha256": "faa50ba89f32ba1939120c6d8a06dc9a21548299014f8eb926934ac17c6b73b1",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/5.f32",
+      "bytes": 9216000,
+      "sha256": "b6d4004d064af320396598d66007a1ae13308f2b773bc6bcc99123b114650354",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/6.f32",
+      "bytes": 9216000,
+      "sha256": "9bbc2240c5b5149c6b3c513fa91e5e4298dffa3e5ef06c083468607df8a7709e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/7.f32",
+      "bytes": 9216000,
+      "sha256": "a75d97d6c2fb3ecb154240b1889e88a5fec591e10fc152f233fab6649f9d6a4c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/8.f32",
+      "bytes": 9216000,
+      "sha256": "ab51f003b727a43d2a31073b428dec32bc0c2aae72e1e5c2ff142d8596f57f83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-separated/9.f32",
+      "bytes": 9216000,
+      "sha256": "6d78297489bba243557374b0071fd01f9eb3c49d5607a65d1095ecb0da4f7cdd",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/0.f32",
+      "bytes": 9216000,
+      "sha256": "5e4ced9780360ffea0f21c7cd85a85fca3b658fb6a6e04ef5960c7b23be7c7b8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/1.f32",
+      "bytes": 9216000,
+      "sha256": "a1b41af5be145c151465b744b83f40c5a772d896e0e09c487834805fd3b7708e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/10.f32",
+      "bytes": 9216000,
+      "sha256": "c4ae5a3e542bb2842a9684d266288239c8618f7e49b72f6ab4e78a4bd933b20d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/11.f32",
+      "bytes": 9216000,
+      "sha256": "f38c9d99b23d0402c14714cc0bf645b76925652be5388f1c9b6953ffc69b169f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/2.f32",
+      "bytes": 9216000,
+      "sha256": "d1cecc1e0663bd5176f4e1459da829247306298f178fcd9e5264f6a3080f4b1f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/3.f32",
+      "bytes": 9216000,
+      "sha256": "b897ccae7fd4c9c8d0957bcd5f7dc683f22d05f22a028fae3e343f610f7e63b6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/4.f32",
+      "bytes": 9216000,
+      "sha256": "faa50ba89f32ba1939120c6d8a06dc9a21548299014f8eb926934ac17c6b73b1",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/5.f32",
+      "bytes": 9216000,
+      "sha256": "b6d4004d064af320396598d66007a1ae13308f2b773bc6bcc99123b114650354",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/6.f32",
+      "bytes": 9216000,
+      "sha256": "9bbc2240c5b5149c6b3c513fa91e5e4298dffa3e5ef06c083468607df8a7709e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/7.f32",
+      "bytes": 9216000,
+      "sha256": "a75d97d6c2fb3ecb154240b1889e88a5fec591e10fc152f233fab6649f9d6a4c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/8.f32",
+      "bytes": 9216000,
+      "sha256": "ab51f003b727a43d2a31073b428dec32bc0c2aae72e1e5c2ff142d8596f57f83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-swell-reset/9.f32",
+      "bytes": 9216000,
+      "sha256": "6d78297489bba243557374b0071fd01f9eb3c49d5607a65d1095ecb0da4f7cdd",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/0.f32",
+      "bytes": 9216000,
+      "sha256": "5e4ced9780360ffea0f21c7cd85a85fca3b658fb6a6e04ef5960c7b23be7c7b8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/1.f32",
+      "bytes": 9216000,
+      "sha256": "a1b41af5be145c151465b744b83f40c5a772d896e0e09c487834805fd3b7708e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/10.f32",
+      "bytes": 9216000,
+      "sha256": "c4ae5a3e542bb2842a9684d266288239c8618f7e49b72f6ab4e78a4bd933b20d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/11.f32",
+      "bytes": 9216000,
+      "sha256": "7ae67c3e0f1726b807683885eac8d3ddada6e91c4c5f52be20d41e1c21b3897f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/2.f32",
+      "bytes": 9216000,
+      "sha256": "d1cecc1e0663bd5176f4e1459da829247306298f178fcd9e5264f6a3080f4b1f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/3.f32",
+      "bytes": 9216000,
+      "sha256": "b897ccae7fd4c9c8d0957bcd5f7dc683f22d05f22a028fae3e343f610f7e63b6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/4.f32",
+      "bytes": 9216000,
+      "sha256": "faa50ba89f32ba1939120c6d8a06dc9a21548299014f8eb926934ac17c6b73b1",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/5.f32",
+      "bytes": 9216000,
+      "sha256": "b6d4004d064af320396598d66007a1ae13308f2b773bc6bcc99123b114650354",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/6.f32",
+      "bytes": 9216000,
+      "sha256": "9bbc2240c5b5149c6b3c513fa91e5e4298dffa3e5ef06c083468607df8a7709e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/7.f32",
+      "bytes": 9216000,
+      "sha256": "a75d97d6c2fb3ecb154240b1889e88a5fec591e10fc152f233fab6649f9d6a4c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/8.f32",
+      "bytes": 9216000,
+      "sha256": "ab51f003b727a43d2a31073b428dec32bc0c2aae72e1e5c2ff142d8596f57f83",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-hybrid-render-windowed/9.f32",
+      "bytes": 9216000,
+      "sha256": "6d78297489bba243557374b0071fd01f9eb3c49d5607a65d1095ecb0da4f7cdd",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-continuous-final/1.f32",
+      "bytes": 12288000,
+      "sha256": "6d7eeade787da9047179aefc9e2c9048ad3de135abce18da727dd015bdbe118b",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-continuous-final/6.f32",
+      "bytes": 12288000,
+      "sha256": "e6a29863d07b76d1d4c42b8d9f8076aa42eba34336ab933a7bf31089edd39fe6",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t01_m0.f32",
+      "bytes": 12288000,
+      "sha256": "649379829606b0fee73a5881c8b173b77913865e508787f2aa0d136f834c695e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t01_m100.f32",
+      "bytes": 12288000,
+      "sha256": "da17cd0fc87948c9e3e52c78da0024c30f698fca12800a2931238a9832b925bf",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t01_m25.f32",
+      "bytes": 12288000,
+      "sha256": "d7478d13cb5d59128287575804c2073554bc1d5e98a5fc7976458fb7b2a5e64e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t01_m50.f32",
+      "bytes": 12288000,
+      "sha256": "e628641eff7e3ea8c0cc396dc256e92fbae60c7f3d98a861e5d0453bc1099829",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t01_m75.f32",
+      "bytes": 12288000,
+      "sha256": "6581962673576be087d871526dbcacf049c9aad3059f8e95ea1f942119477c59",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t06_m0.f32",
+      "bytes": 12288000,
+      "sha256": "4fca36190e6c3093848d535dda7f23be68a13112b4feb6369882366aca34dc7f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t06_m100.f32",
+      "bytes": 12288000,
+      "sha256": "3a1d88371468add41a897e462b871cd8bb965bea465b935980283c8c42d2ad31",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t06_m25.f32",
+      "bytes": 12288000,
+      "sha256": "dccfff263f78e441c7499167574b1fc73cc93c509c09c9cc13044dd91e661d11",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t06_m50.f32",
+      "bytes": 12288000,
+      "sha256": "46a3d06825214300f915f088d370f645d412f9959820640b7f031155a074602e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-engine-unseen/t06_m75.f32",
+      "bytes": 12288000,
+      "sha256": "2033e772f22eff69a1761131a5015c8d5d380870fb36f6f2f7daa820705ec2e8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/0.f32",
+      "bytes": 12288000,
+      "sha256": "96caa53ff136fb456f3c9196da38a135e78862e0f85f12df0611466e01f11fc7",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/1.f32",
+      "bytes": 12288000,
+      "sha256": "d54d996f78458631db44faf8e7b25f7e20504d5bc3ea92631fc3bffe81346499",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/10.f32",
+      "bytes": 12288000,
+      "sha256": "5698d2a63b210d10ee5e302b95d5d333508cc49b8d5bc0025615ca9a3dd21658",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/11.f32",
+      "bytes": 12288000,
+      "sha256": "3e4616328456fa11b5530f10ab9d09d2c986f5869223f69af8d8388d17326cec",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/2.f32",
+      "bytes": 12288000,
+      "sha256": "1a7964b50ebf61d875073a8dadf567fa6fc26054a4059006ae44043cc20cb9db",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/3.f32",
+      "bytes": 12288000,
+      "sha256": "01acb0cbf9374a548c5a466d696508289f78c56db940d3e9714431c9c06939b0",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/4.f32",
+      "bytes": 12288000,
+      "sha256": "22a6167b705310c4f7856f32dfdbcbdce364536e1425a94507e82b8842ae0194",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/5.f32",
+      "bytes": 12288000,
+      "sha256": "9d8566147517e1215336c1bb4ea92223df834eeca36ae09e2fe2cbbefc35223a",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/6.f32",
+      "bytes": 12288000,
+      "sha256": "6f14d19f9def1f9e5b8cb4fdd04f143c60f336c344cb21718916925787ee02cd",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/7.f32",
+      "bytes": 12288000,
+      "sha256": "ffe133fcf45a48a2f8e85945a7550384191e4b4ac9d71cc317269371f89dbd56",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/8.f32",
+      "bytes": 12288000,
+      "sha256": "2b357d73112e0d3f86fe7cffbb5f6523e3d82963f14c9164503fdb5c214bad9c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-static-reference/9.f32",
+      "bytes": 12288000,
+      "sha256": "5dfad26be62903a07337afd106d51329893c945d828fa17db5219d3723415457",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-unseen-static/1.f32",
+      "bytes": 12288000,
+      "sha256": "649379829606b0fee73a5881c8b173b77913865e508787f2aa0d136f834c695e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-unseen-static/10.f32",
+      "bytes": 12288000,
+      "sha256": "326859f4823c8a8de38dd57a8851896b64b1fdccafd6b90d344a8d060865f622",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-unseen-static/6.f32",
+      "bytes": 12288000,
+      "sha256": "4fca36190e6c3093848d535dda7f23be68a13112b4feb6369882366aca34dc7f",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-unseen-static/7.f32",
+      "bytes": 12288000,
+      "sha256": "d99878c9d8a12c1a26a4eb1899e001787fef037867762eda6335a9dca0506cf8",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-unseen-static/8.f32",
+      "bytes": 12288000,
+      "sha256": "05a2febfb16eb3cdb5e9ca643d7dfaec469c0d036cd54852e9d72d5191b09150",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-unseen-static/9.f32",
+      "bytes": 12288000,
+      "sha256": "e469a7fb675d91d1d7720e0931c0c33c8e7989f57af127b31fb7a4f675a09be9",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/0.f32",
+      "bytes": 12288000,
+      "sha256": "96caa53ff136fb456f3c9196da38a135e78862e0f85f12df0611466e01f11fc7",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/1.f32",
+      "bytes": 12288000,
+      "sha256": "d54d996f78458631db44faf8e7b25f7e20504d5bc3ea92631fc3bffe81346499",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/10.f32",
+      "bytes": 12288000,
+      "sha256": "5698d2a63b210d10ee5e302b95d5d333508cc49b8d5bc0025615ca9a3dd21658",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/11.f32",
+      "bytes": 12288000,
+      "sha256": "3e4616328456fa11b5530f10ab9d09d2c986f5869223f69af8d8388d17326cec",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/2.f32",
+      "bytes": 12288000,
+      "sha256": "1a7964b50ebf61d875073a8dadf567fa6fc26054a4059006ae44043cc20cb9db",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/3.f32",
+      "bytes": 12288000,
+      "sha256": "01acb0cbf9374a548c5a466d696508289f78c56db940d3e9714431c9c06939b0",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/4.f32",
+      "bytes": 12288000,
+      "sha256": "22a6167b705310c4f7856f32dfdbcbdce364536e1425a94507e82b8842ae0194",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/5.f32",
+      "bytes": 12288000,
+      "sha256": "9d8566147517e1215336c1bb4ea92223df834eeca36ae09e2fe2cbbefc35223a",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/6.f32",
+      "bytes": 12288000,
+      "sha256": "6f14d19f9def1f9e5b8cb4fdd04f143c60f336c344cb21718916925787ee02cd",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/7.f32",
+      "bytes": 12288000,
+      "sha256": "ffe133fcf45a48a2f8e85945a7550384191e4b4ac9d71cc317269371f89dbd56",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/8.f32",
+      "bytes": 12288000,
+      "sha256": "2b357d73112e0d3f86fe7cffbb5f6523e3d82963f14c9164503fdb5c214bad9c",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-mod-zero-regression/9.f32",
+      "bytes": 12288000,
+      "sha256": "5dfad26be62903a07337afd106d51329893c945d828fa17db5219d3723415457",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/0.f32",
+      "bytes": 9216000,
+      "sha256": "58216380f66fd353f4b0e20852ddcf13a41362c8d8c1c0bb1e7298f0f977ba5a",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/1.f32",
+      "bytes": 9216000,
+      "sha256": "c83da9e72b2baf21177b260eb14e81758d0b519d5d4c9ec2279d98dd320c3a1e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/10.f32",
+      "bytes": 9216000,
+      "sha256": "394ce9d32500b5c83d65dea2f613560b7932c1cf53d4161810ce8cdd9e82328a",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/11.f32",
+      "bytes": 9216000,
+      "sha256": "8958b08ed5c5e7f0ba5f7b956180640d6e48a0024d575cade9df27c59c9cf315",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/2.f32",
+      "bytes": 9216000,
+      "sha256": "f5864303c4e4965080c75f6f68adff1abeb210ee843a022892998d1cb51e5ead",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/3.f32",
+      "bytes": 9216000,
+      "sha256": "e5c883b867a51dc71fc0582a347b40734fe37fa851ef5ea7042ccf922aa72287",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/4.f32",
+      "bytes": 9216000,
+      "sha256": "d29a494742970f0d63360e72ea9dc0bcbc94302cf3d10b7ff288cdba3ba8d292",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/5.f32",
+      "bytes": 9216000,
+      "sha256": "e4ed1b8c90633d31db8d7586e294ef8ad135e59268ba89705db9d9c3259829da",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/6.f32",
+      "bytes": 9216000,
+      "sha256": "e4cb798d0c18aa0c81868eb60175cbbe452025b67001778814c7d6e4ffd4349a",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/7.f32",
+      "bytes": 9216000,
+      "sha256": "59984bd5b6cb2b5f0ffe7cc98e2e2d492ad7b7276f23b981fc9dfccb0c305f89",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/8.f32",
+      "bytes": 9216000,
+      "sha256": "7dc86577b0cd99168b7238ad9419932b6e2397712892bda65c67b303b5dfc186",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-final/9.f32",
+      "bytes": 9216000,
+      "sha256": "601ecc50105a2cb0ce633a456ca4347041189d8b34494749c2280712ebb0c265",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/0.f32",
+      "bytes": 9216000,
+      "sha256": "58216380f66fd353f4b0e20852ddcf13a41362c8d8c1c0bb1e7298f0f977ba5a",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/1.f32",
+      "bytes": 9216000,
+      "sha256": "c83da9e72b2baf21177b260eb14e81758d0b519d5d4c9ec2279d98dd320c3a1e",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/10.f32",
+      "bytes": 9216000,
+      "sha256": "394ce9d32500b5c83d65dea2f613560b7932c1cf53d4161810ce8cdd9e82328a",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/11.f32",
+      "bytes": 9216000,
+      "sha256": "8958b08ed5c5e7f0ba5f7b956180640d6e48a0024d575cade9df27c59c9cf315",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/2.f32",
+      "bytes": 9216000,
+      "sha256": "f5864303c4e4965080c75f6f68adff1abeb210ee843a022892998d1cb51e5ead",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/3.f32",
+      "bytes": 9216000,
+      "sha256": "e5c883b867a51dc71fc0582a347b40734fe37fa851ef5ea7042ccf922aa72287",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/4.f32",
+      "bytes": 9216000,
+      "sha256": "d29a494742970f0d63360e72ea9dc0bcbc94302cf3d10b7ff288cdba3ba8d292",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/5.f32",
+      "bytes": 9216000,
+      "sha256": "e4ed1b8c90633d31db8d7586e294ef8ad135e59268ba89705db9d9c3259829da",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/6.f32",
+      "bytes": 9216000,
+      "sha256": "e4cb798d0c18aa0c81868eb60175cbbe452025b67001778814c7d6e4ffd4349a",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/7.f32",
+      "bytes": 9216000,
+      "sha256": "59984bd5b6cb2b5f0ffe7cc98e2e2d492ad7b7276f23b981fc9dfccb0c305f89",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/8.f32",
+      "bytes": 9216000,
+      "sha256": "7dc86577b0cd99168b7238ad9419932b6e2397712892bda65c67b303b5dfc186",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-default-render/9.f32",
+      "bytes": 9216000,
+      "sha256": "601ecc50105a2cb0ce633a456ca4347041189d8b34494749c2280712ebb0c265",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/0.f32",
+      "bytes": 9216000,
+      "sha256": "e2041fc0cec7ef527f597ba1948195befb4fb2fdb17ef98a796ec22020ff9155",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/1.f32",
+      "bytes": 9216000,
+      "sha256": "15d836ac2d250c50b1b6c6974dff184ad1492e7e49339f45a78b61644b68ef07",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/10.f32",
+      "bytes": 9216000,
+      "sha256": "3f88c984117349b6d265100731d7dfacb24cd258189edaf1501fbfef0c891d33",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/11.f32",
+      "bytes": 9216000,
+      "sha256": "ef2d9f4f812b93484acb8a7ef4b5955e5b532d71bd3076177c7ac63c0a58d6e4",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/2.f32",
+      "bytes": 9216000,
+      "sha256": "8dc88ef5e402f2225b6ab027e78c8344e167cc1215d86158893a8888a7d12f57",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/3.f32",
+      "bytes": 9216000,
+      "sha256": "a5470e937575b16190fbe1aa8dba1d04689871cf790cfb1352d5b3ce040f095d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/4.f32",
+      "bytes": 9216000,
+      "sha256": "bc89f0001eefadf2a72b80f2f1124ecaa5adac5c89c4733a8a76f8f8a48a14c0",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/5.f32",
+      "bytes": 9216000,
+      "sha256": "fe9d80e4bfc9a8ec356154b379d7ffcad10c1ca404ececadd5a825c5589959b3",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/6.f32",
+      "bytes": 9216000,
+      "sha256": "2d3b5521ebba4fe74c5254495691e1debaee0c2b88e061cdd0d7f53cb14a2430",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/7.f32",
+      "bytes": 9216000,
+      "sha256": "8a7ac284a483d27f3b6f56d900433ce522580b8c574b8f76cffd506288b33953",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/8.f32",
+      "bytes": 9216000,
+      "sha256": "7491bd2553e075042bcf877a257bcc0612fafa17c9022f480aa241f0ec026b14",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-smooth-sweep-final/9.f32",
+      "bytes": 9216000,
+      "sha256": "8b3bc879836b15e1cd283031945d06959e956fd154ea96c9bb999744adbe5103",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/0.f32",
+      "bytes": 9216000,
+      "sha256": "e2041fc0cec7ef527f597ba1948195befb4fb2fdb17ef98a796ec22020ff9155",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/1.f32",
+      "bytes": 9216000,
+      "sha256": "15d836ac2d250c50b1b6c6974dff184ad1492e7e49339f45a78b61644b68ef07",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/10.f32",
+      "bytes": 9216000,
+      "sha256": "3f88c984117349b6d265100731d7dfacb24cd258189edaf1501fbfef0c891d33",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/11.f32",
+      "bytes": 9216000,
+      "sha256": "ef2d9f4f812b93484acb8a7ef4b5955e5b532d71bd3076177c7ac63c0a58d6e4",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/2.f32",
+      "bytes": 9216000,
+      "sha256": "8dc88ef5e402f2225b6ab027e78c8344e167cc1215d86158893a8888a7d12f57",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/3.f32",
+      "bytes": 9216000,
+      "sha256": "a5470e937575b16190fbe1aa8dba1d04689871cf790cfb1352d5b3ce040f095d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/4.f32",
+      "bytes": 9216000,
+      "sha256": "bc89f0001eefadf2a72b80f2f1124ecaa5adac5c89c4733a8a76f8f8a48a14c0",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/5.f32",
+      "bytes": 9216000,
+      "sha256": "fe9d80e4bfc9a8ec356154b379d7ffcad10c1ca404ececadd5a825c5589959b3",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/6.f32",
+      "bytes": 9216000,
+      "sha256": "e04d0dc9cd7c60ceb07576e7d6ddc7452af8d8530f8731301d3a69f13ae9cfe2",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/7.f32",
+      "bytes": 9216000,
+      "sha256": "8a7ac284a483d27f3b6f56d900433ce522580b8c574b8f76cffd506288b33953",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/8.f32",
+      "bytes": 9216000,
+      "sha256": "7491bd2553e075042bcf877a257bcc0612fafa17c9022f480aa241f0ec026b14",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-span-sweep-final/9.f32",
+      "bytes": 9216000,
+      "sha256": "8b3bc879836b15e1cd283031945d06959e956fd154ea96c9bb999744adbe5103",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/0.f32",
+      "bytes": 9216000,
+      "sha256": "e2041fc0cec7ef527f597ba1948195befb4fb2fdb17ef98a796ec22020ff9155",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/1.f32",
+      "bytes": 9216000,
+      "sha256": "15d836ac2d250c50b1b6c6974dff184ad1492e7e49339f45a78b61644b68ef07",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/10.f32",
+      "bytes": 9216000,
+      "sha256": "3f88c984117349b6d265100731d7dfacb24cd258189edaf1501fbfef0c891d33",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/11.f32",
+      "bytes": 9216000,
+      "sha256": "ef2d9f4f812b93484acb8a7ef4b5955e5b532d71bd3076177c7ac63c0a58d6e4",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/2.f32",
+      "bytes": 9216000,
+      "sha256": "8dc88ef5e402f2225b6ab027e78c8344e167cc1215d86158893a8888a7d12f57",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/3.f32",
+      "bytes": 9216000,
+      "sha256": "a5470e937575b16190fbe1aa8dba1d04689871cf790cfb1352d5b3ce040f095d",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/4.f32",
+      "bytes": 9216000,
+      "sha256": "bc89f0001eefadf2a72b80f2f1124ecaa5adac5c89c4733a8a76f8f8a48a14c0",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/5.f32",
+      "bytes": 9216000,
+      "sha256": "fe9d80e4bfc9a8ec356154b379d7ffcad10c1ca404ececadd5a825c5589959b3",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/6.f32",
+      "bytes": 9216000,
+      "sha256": "e04d0dc9cd7c60ceb07576e7d6ddc7452af8d8530f8731301d3a69f13ae9cfe2",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/7.f32",
+      "bytes": 9216000,
+      "sha256": "8a7ac284a483d27f3b6f56d900433ce522580b8c574b8f76cffd506288b33953",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/8.f32",
+      "bytes": 9216000,
+      "sha256": "7491bd2553e075042bcf877a257bcc0612fafa17c9022f480aa241f0ec026b14",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-sweep-host-fp-final/9.f32",
+      "bytes": 9216000,
+      "sha256": "8b3bc879836b15e1cd283031945d06959e956fd154ea96c9bb999744adbe5103",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-swell-envelope-comparison/cascade_300ms.f32",
+      "bytes": 9216000,
+      "sha256": "ac461f35031a913ccf66d47b3fa0e6d317b70b6a7eecc62bb8d1cdbf3d045849",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-swell-envelope-comparison/one_pole_600ms.f32",
+      "bytes": 9216000,
+      "sha256": "f19be87db49c9a91e5ed871670bf3471c815bfd56748f66d4ed1d71e7f4ec259",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-swell-trigger-envelope-comparison/gate_one_pole_600ms.f32",
+      "bytes": 9216000,
+      "sha256": "104d850d278711ffb6aa3beb623c310d969c3fdd5a3d4b87e831d04f49e13718",
+      "deleted": true
+    },
+    {
+      "file": "build/bigsky-swell-trigger-envelope-comparison/trigger_cascade_300ms.f32",
+      "bytes": 9216000,
+      "sha256": "842ee0618df8f61d8d4e97ab11babc60444613f92aa9a40b318812d42d620543",
+      "deleted": true
+    }
+  ],
+  "deleted_bytes": 1935360000,
+  "deleted_files": 202
+}

@@ -1,0 +1,305 @@
+{
+  "removed": [
+    {
+      "file": "build/bigsky-acceptance-listening/listen/00_BLOOM_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/00_BLOOM_A_Source.wav",
+      "sha256": "2a18022216c1f2993c7208d0164f379fbd42b8d935157460960b38e1cc9f0181",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/00_BLOOM_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/00_BLOOM_B_IR_Hybrid.wav",
+      "sha256": "b33e1b9b778b1ee11d1821209070712527d781d35b5cd8c025f06d2563c08f78",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/00_Dry_Input.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/00_Dry_Input.wav",
+      "sha256": "c9783eb552fe7581e6b5221196cb0d6eb616f1b8cb84481039b0f646aabd8cc9",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/01_CLOUD_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/01_CLOUD_A_Source.wav",
+      "sha256": "1edae1a984549dc86fded37fbd76adb0c2b035d1e518e971dadcdf990f8bb0ca",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/01_CLOUD_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/01_CLOUD_B_IR_Hybrid.wav",
+      "sha256": "2a8aca0c47d8c0f173781e155bb56b6bc505e9191fb706a51edca068c468aa40",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/02_CHORALE_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/02_CHORALE_A_Source.wav",
+      "sha256": "404ea540fdd01d371c23de7d73ce9edba04d89c60f6fd8d3ea28c1ae455c96a7",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/02_CHORALE_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/02_CHORALE_B_IR_Hybrid.wav",
+      "sha256": "2dfad4363196d6d988f790dbbc87a15d8249359b03bff03ba515f218653b9ecb",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/03_SHIMMER_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/03_SHIMMER_A_Source.wav",
+      "sha256": "10d3a5dbc4aed74ab1f0229494fbc9f8ac0ccce510186bb95a3600c78ab2cf41",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/03_SHIMMER_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/03_SHIMMER_B_IR_Hybrid.wav",
+      "sha256": "96f80ccd63aa13c4be08b0f75786c1494527d3a53b52ff75a9a267b30b3a9009",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/04_MAGNETO_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/04_MAGNETO_A_Source.wav",
+      "sha256": "3bd4d68edce9a85a92f172b2874e846979c965777d12791f72cc55b0139e8474",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/04_MAGNETO_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/04_MAGNETO_B_IR_Hybrid.wav",
+      "sha256": "3231faf9699db93b96fff915b4d6d279bb127084f742214a30220cdbede32c7f",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/05_NONLINEAR_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/05_NONLINEAR_A_Source.wav",
+      "sha256": "eb3d003fe7ed7e01cd5be283c9c4a95aa8aebbd4077f485df84dca51493a053a",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/05_NONLINEAR_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/05_NONLINEAR_B_IR_Hybrid.wav",
+      "sha256": "fcdc76bbe8ea37018d532bfec192d3e6138897978388b58549e657b90f105eef",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/06_REFLECTIONS_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/06_REFLECTIONS_A_Source.wav",
+      "sha256": "b3267472a9350d2a4cf485708584a36b01a0b561ab303e4db43cc9d6f28f4d61",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/06_REFLECTIONS_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/06_REFLECTIONS_B_IR_Hybrid.wav",
+      "sha256": "c846f2084d0993b9f363c309488af50e4043753f2321778747c26d479e76cf09",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/07_ROOM_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/07_ROOM_A_Source.wav",
+      "sha256": "8846d36fc86438263aa330dd808a72905a3a2e941b4d125e15767c2f839fcb89",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/07_ROOM_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/07_ROOM_B_IR_Hybrid.wav",
+      "sha256": "2a3f764d71fccb95eb183103c793b171a6a1a46cc8c093678da51f47cf25e1ea",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/08_HALL_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/08_HALL_A_Source.wav",
+      "sha256": "27a01f2d132ddd48710500c4a5864138f544b5a8823ccd0d82ba223f7af63118",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/08_HALL_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/08_HALL_B_IR_Hybrid.wav",
+      "sha256": "0dca1c30535a442cda3e8f4c963919fb4173a5d5a152d1f113b81bd8ec3c3457",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/09_PLATE_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/09_PLATE_A_Source.wav",
+      "sha256": "b280b2979c8b2c8104a704a7b46cdfc5226b7d0e69e8adb33e7e244b321f2100",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/09_PLATE_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/09_PLATE_B_IR_Hybrid.wav",
+      "sha256": "0670a0c2ac41c2637357c422d7d20d1aae1f35596cb033355231979e98bf65b0",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/10_SPRING_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/10_SPRING_A_Source.wav",
+      "sha256": "82f5af2361e9c17a425a78bb51910818f696accf5d239471b8c9b954b6a956cd",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/10_SPRING_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/10_SPRING_B_IR_Hybrid.wav",
+      "sha256": "20995292843ad0136cfe9bf3c39a98a2f0e8c27c3f51522c809b3acf9b64bda5",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/11_SWELL_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/11_SWELL_A_Source.wav",
+      "sha256": "edc61beb7978a0bd849021686e12c20b82a9134d8cc86689431ca0480333e533",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/listen/11_SWELL_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/11_SWELL_B_IR_Hybrid.wav",
+      "sha256": "bc27ff4a9a5b7b97a07e3bfacbdff749e53101f09b51df06b8a06c072717782d",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/00_BLOOM_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/00_BLOOM_A_Source.wav",
+      "sha256": "2a18022216c1f2993c7208d0164f379fbd42b8d935157460960b38e1cc9f0181",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/00_BLOOM_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/00_BLOOM_B_IR_Hybrid.wav",
+      "sha256": "b33e1b9b778b1ee11d1821209070712527d781d35b5cd8c025f06d2563c08f78",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/00_Dry_Input.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/00_Dry_Input.wav",
+      "sha256": "c9783eb552fe7581e6b5221196cb0d6eb616f1b8cb84481039b0f646aabd8cc9",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/01_CLOUD_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/01_CLOUD_A_Source.wav",
+      "sha256": "1edae1a984549dc86fded37fbd76adb0c2b035d1e518e971dadcdf990f8bb0ca",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/01_CLOUD_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/01_CLOUD_B_IR_Hybrid.wav",
+      "sha256": "2a8aca0c47d8c0f173781e155bb56b6bc505e9191fb706a51edca068c468aa40",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/02_CHORALE_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/02_CHORALE_A_Source.wav",
+      "sha256": "404ea540fdd01d371c23de7d73ce9edba04d89c60f6fd8d3ea28c1ae455c96a7",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/02_CHORALE_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/02_CHORALE_B_IR_Hybrid.wav",
+      "sha256": "2dfad4363196d6d988f790dbbc87a15d8249359b03bff03ba515f218653b9ecb",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/03_SHIMMER_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/03_SHIMMER_A_Source.wav",
+      "sha256": "10d3a5dbc4aed74ab1f0229494fbc9f8ac0ccce510186bb95a3600c78ab2cf41",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/03_SHIMMER_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/03_SHIMMER_B_IR_Hybrid.wav",
+      "sha256": "96f80ccd63aa13c4be08b0f75786c1494527d3a53b52ff75a9a267b30b3a9009",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/04_MAGNETO_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/04_MAGNETO_A_Source.wav",
+      "sha256": "3bd4d68edce9a85a92f172b2874e846979c965777d12791f72cc55b0139e8474",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/04_MAGNETO_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/04_MAGNETO_B_IR_Hybrid.wav",
+      "sha256": "3231faf9699db93b96fff915b4d6d279bb127084f742214a30220cdbede32c7f",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/05_NONLINEAR_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/05_NONLINEAR_A_Source.wav",
+      "sha256": "eb3d003fe7ed7e01cd5be283c9c4a95aa8aebbd4077f485df84dca51493a053a",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/05_NONLINEAR_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/05_NONLINEAR_B_IR_Hybrid.wav",
+      "sha256": "fcdc76bbe8ea37018d532bfec192d3e6138897978388b58549e657b90f105eef",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/06_REFLECTIONS_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/06_REFLECTIONS_A_Source.wav",
+      "sha256": "b3267472a9350d2a4cf485708584a36b01a0b561ab303e4db43cc9d6f28f4d61",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/06_REFLECTIONS_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/06_REFLECTIONS_B_IR_Hybrid.wav",
+      "sha256": "c846f2084d0993b9f363c309488af50e4043753f2321778747c26d479e76cf09",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/07_ROOM_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/07_ROOM_A_Source.wav",
+      "sha256": "8846d36fc86438263aa330dd808a72905a3a2e941b4d125e15767c2f839fcb89",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/07_ROOM_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/07_ROOM_B_IR_Hybrid.wav",
+      "sha256": "2a3f764d71fccb95eb183103c793b171a6a1a46cc8c093678da51f47cf25e1ea",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/08_HALL_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/08_HALL_A_Source.wav",
+      "sha256": "27a01f2d132ddd48710500c4a5864138f544b5a8823ccd0d82ba223f7af63118",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/08_HALL_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/08_HALL_B_IR_Hybrid.wav",
+      "sha256": "0dca1c30535a442cda3e8f4c963919fb4173a5d5a152d1f113b81bd8ec3c3457",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/09_PLATE_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/09_PLATE_A_Source.wav",
+      "sha256": "b280b2979c8b2c8104a704a7b46cdfc5226b7d0e69e8adb33e7e244b321f2100",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/09_PLATE_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/09_PLATE_B_IR_Hybrid.wav",
+      "sha256": "0670a0c2ac41c2637357c422d7d20d1aae1f35596cb033355231979e98bf65b0",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/10_SPRING_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/10_SPRING_A_Source.wav",
+      "sha256": "82f5af2361e9c17a425a78bb51910818f696accf5d239471b8c9b954b6a956cd",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/10_SPRING_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/10_SPRING_B_IR_Hybrid.wav",
+      "sha256": "20995292843ad0136cfe9bf3c39a98a2f0e8c27c3f51522c809b3acf9b64bda5",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/11_SWELL_A_Source.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/11_SWELL_A_Source.wav",
+      "sha256": "edc61beb7978a0bd849021686e12c20b82a9134d8cc86689431ca0480333e533",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/previews-tests/bigsky-listening/11_SWELL_B_IR_Hybrid.wav",
+      "retained": "release/Pedal-Lab-0.70/previews/bigsky-listening/11_SWELL_B_IR_Hybrid.wav",
+      "sha256": "bc27ff4a9a5b7b97a07e3bfacbdff749e53101f09b51df06b8a06c072717782d",
+      "stored_bytes": 13824044
+    }
+  ],
+  "removed_stored_bytes": 691202200
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.1",
+  "id": "eqd-plumes-circuit",
+  "name": "Airflow OD",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Overdrive"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent circuit DSP by Pedal Lab Factory.",
+    "panel": "Original two-spot-color vector screenprint artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/PlumesDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Gain",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "tone",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "aux1",
+        "name": "Level",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "mode",
+        "name": "Mode",
+        "type": "switch",
+        "default": 0,
+        "choices": [
+          "1 · Symmetrical LED",
+          "2 · Clean Boost",
+          "3 · Asymmetrical Silicon"
+        ]
+      }
+    ]
+  }
+}

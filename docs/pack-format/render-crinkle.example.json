@@ -1,0 +1,16 @@
+{
+  "finish": "crinkle",
+  "edge": "folded",
+  "labels": "artwork",
+  "body_top": "#232930",
+  "body_bottom": "#101317",
+  "silk": "#e5e4d9",
+  "knob_style": "knurled",
+  "knob_cap": "#171c21",
+  "knob_skirt": "#080a0c",
+  "pointer": "#eeede2",
+  "footswitch_style": "brass",
+  "footswitch_size": 0.2,
+  "grain": 0.85,
+  "seed": 7351
+}

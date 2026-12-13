@@ -1,0 +1,3 @@
+Pedal Lab Factory IR Loader.
+Zero-latency partitioned convolution loader for user .wav impulse responses (mono, stereo, and 4-channel true-stereo, 8–384 kHz auto-resampled to 48 kHz).
+Controls: OLED file browser (click or drag & drop .wav, < > step folder), Low Cut (20–500 Hz), High Cut (1.5–20 kHz), Mix, Phase (0°/180°), and Level.

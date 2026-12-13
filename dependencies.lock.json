@@ -1,0 +1,16 @@
+{
+  "NeuralAmpModelerCore": {
+    "repository": "https://github.com/sdatkinson/NeuralAmpModelerCore.git",
+    "commit": "d3189ed482ded880c128bf312941266c4fa5ceec",
+    "license": "MIT"
+  },
+  "eigen": {
+    "repository": "https://gitlab.com/libeigen/eigen.git",
+    "commit": "bc3b39870ecb690a623a3f49149a358b95c5781d"
+  },
+  "JUCE": {
+    "version": "9.0.2",
+    "source": "Existing local JUCE-9.0.2 directory",
+    "license": "See JUCE-9.0.2/LICENSE.md and its source headers"
+  }
+}

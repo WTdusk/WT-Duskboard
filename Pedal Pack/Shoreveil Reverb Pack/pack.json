@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.2",
+  "id": "wtdusk-shoreveil-reverb",
+  "name": "Shoreveil Reverb",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Reverb"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/ShoreveilDSP.dll",
+    "controls": [
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 35,
+        "unit": "%"
+      },
+      {
+        "id": "gain",
+        "name": "Decay",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50
+      },
+      {
+        "id": "aux1",
+        "name": "Pre-Delay",
+        "type": "knob",
+        "min": 0,
+        "max": 300,
+        "default": 45,
+        "unit": "ms"
+      },
+      {
+        "id": "tone",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50
+      },
+      {
+        "id": "aux2",
+        "name": "Mod / Drive",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 35,
+        "unit": "%"
+      },
+      {
+        "id": "mode",
+        "name": "Mode",
+        "type": "switch",
+        "choices": [
+          "Room (A/B)",
+          "A Plate / B Cloud",
+          "A Hall / B Shimmer",
+          "A Spring Pure / B Spring Tank"
+        ],
+        "default": 2
+      },
+      {
+        "id": "sw1",
+        "name": "Bank",
+        "type": "switch",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "default": 0
+      },
+      {
+        "id": "sw2",
+        "name": "Freeze",
+        "type": "switch",
+        "choices": [
+          "Off",
+          "Hold"
+        ],
+        "default": 0
+      }
+    ]
+  },
+  "asset_rights": {
+    "engine": "Shoreveil Reverb 0.3.2 by WTdusk, AGPL-3.0-or-later; see LICENSE",
+    "panel": "Original Shoreveil pedal panel and two-ink artwork"
+  }
+}

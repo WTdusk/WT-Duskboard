@@ -1,0 +1,14 @@
+MOFU MOFU Fuzz — Independent DSP Model by Pedal Lab Factory
+
+Modeled after / inspired by the circuit topology and sonic character of the Electro-Harmonix Big Muff Pi.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+Controls:
+- Volume: Output level following the Q4 recovery stage.
+- Tone: Classic passive split-path tilt tone stack (sweeps from warm bass wool to bright bite).
+- Sustain: Dual transistor diode-feedback clipping stages delivering a lush, singing wall of fuzz.
+
+SPICE-calibrated circuit-level real-time DSP (8x linear-phase oversampling, zero audio-thread allocations).
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Electro-Harmonix Big Muff Pi，采用原创名称与毛茸茸 Q 版小绵羊吉祥物日系丝印面板设计，与原硬件厂商无任何官方关联或授权关系。

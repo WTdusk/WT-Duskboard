@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.2",
+  "id": "roland-juno60-chorus-circuit",
+  "name": "BBD-60 Chorus",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Chorus",
+    "Modulation"
+  ],
+  "image": "thumbnail.png",
+  "visual": "visual/visual.json",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "asset_rights": {
+    "engine": "Independent circuit DSP by Pedal Lab Factory.",
+    "panel": "Original two-spot-color vector screenprint artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/RolandChorus.dll",
+    "controls": [
+      {
+        "id": "sw1",
+        "name": "I",
+        "type": "switch",
+        "choices": [
+          "Off",
+          "On"
+        ],
+        "default": 1
+      },
+      {
+        "id": "sw2",
+        "name": "II",
+        "type": "switch",
+        "choices": [
+          "Off",
+          "On"
+        ],
+        "default": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.3",
+  "id": "walrus-fathom-dsp",
+  "name": "Deepsea Reverb",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Reverb"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent C++17 DSP implementation by WTdusk. Stereo Hall/Plate tank topology informed by Jon Dattorro (JAES, 1997) and Faust reverbs.lib dattorro_rev (STK-4.3, Julius O. Smith III) and jpverb (MIT, Julian Parker and Till Bovermann).",
+    "panel": "Original two-spot Abyssal Bathymetry & Sonar Scope vector artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/FathomDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Decay",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 55,
+        "unit": "%"
+      },
+      {
+        "id": "tone",
+        "name": "Dampen",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "aux1",
+        "name": "X",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "mode",
+        "name": "Program",
+        "type": "switch",
+        "choices": [
+          "Hall",
+          "Plate",
+          "Lo-Fi",
+          "Sonar"
+        ],
+        "default": 0
+      },
+      {
+        "id": "param1",
+        "name": "Mod",
+        "type": "switch",
+        "choices": [
+          "Hi",
+          "Med",
+          "Lo"
+        ],
+        "default": 1
+      },
+      {
+        "id": "param2",
+        "name": "Sustain",
+        "type": "switch",
+        "choices": [
+          "Off",
+          "Sustain"
+        ],
+        "default": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.5",
+  "id": "ibanez-ts808-circuit",
+  "name": "Titan's Scream",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Overdrive"
+  ],
+  "visual": "visual/visual.json",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent circuit-derived DSP implementation by WTdusk.",
+    "panel": "Original Pedal Lab Factory vector engraving inspired by a user-supplied landscape reference. The attached image is not bundled. Local audition."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/Ts808DSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Overdrive",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 3
+      },
+      {
+        "id": "tone",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 4
+      },
+      {
+        "id": "aux1",
+        "name": "Level",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 6
+      }
+    ]
+  },
+  "image": "thumbnail.png"
+}

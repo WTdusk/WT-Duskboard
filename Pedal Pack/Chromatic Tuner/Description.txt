@@ -1,0 +1,7 @@
+Pedal Lab Factory Chromatic Tuner (DSP Model)
+
+Real-time chromatic tuner with high-contrast OLED note, cents bar, and A4 reference display (Native ABI v2).
+- Range: B0 (30.87 Hz) to E6 (1318.5 Hz), supporting guitar and bass across 8-768 kHz.
+- Ref A4: 430 Hz to 450 Hz (default 440 Hz).
+- Output Switch: Mute (silent tuning when active) or Thru (buffered pass-through).
+- DSP: Independent C++17 YIN fundamental frequency estimator (de Cheveigné & Kawahara, JASA 2002).

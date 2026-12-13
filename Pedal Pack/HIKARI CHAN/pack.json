@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.4",
+  "id": "vemuram-jan-ray-circuit",
+  "name": "HIKARI CHAN",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Overdrive"
+  ],
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "visual": "visual/visual.json",
+  "asset_rights": {
+    "engine": "Independent circuit-derived DSP by Pedal Lab Factory.",
+    "panel": "Original HIKARI CHAN 2-color vector silkscreen panel artwork by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/JanRayDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Gain",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 2
+      },
+      {
+        "id": "aux1",
+        "name": "Bass",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "tone",
+        "name": "Treble",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "aux2",
+        "name": "Volume",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      },
+      {
+        "id": "mix",
+        "name": "Saturation",
+        "type": "knob",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      }
+    ]
+  },
+  "image": "thumbnail.png"
+}

@@ -1,0 +1,9 @@
+{
+  "PalisadesDSP.dll": "b9f1764fe7ad8728fcc61e9f36834493bd2dedb4296c532549e39f00cbb202ca",
+  "plan.json": "69db5c0b12406ed7f2c6c37fcec4abd9a00238ef9da6a9cf690bfc25f8be237f",
+  "palisades.cir.in": "f6ffb64d9789a4e4e1999793923030c35006968549077a599f37c1da9cf977f4",
+  "simulate.py": "b7cd7d2d6046cfb6b114304ae7216a566cdd3d8b661d6a3f5ac8f2ff359fbede",
+  "calibrate.py": "7581e803e393f0081e339f2f7dee817bc2bc174b278dd4767d50444c2958bcce",
+  "PalisadesDSP.cpp": "86a81fec6fda981ee85f734f8abac21308d687c2511d7588f30ffec3e36a0b5a",
+  "DeviceTables.inc": "aac0b6408548e8a6559f029a92746b805fc86cabea3b8a4459d97ff64ce0c36f"
+}

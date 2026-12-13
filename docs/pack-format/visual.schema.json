@@ -1,0 +1,341 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pedal Lab visual v1",
+  "type": "object",
+  "required": [
+    "version",
+    "dimensions_mm",
+    "outline",
+    "hardware",
+    "stomp"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "fidelity": {
+      "enum": [
+        "prototype",
+        "approved"
+      ]
+    },
+    "dimensions_mm": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 500
+      }
+    },
+    "bevel_mm": {
+      "type": "number",
+      "minimum": 0
+    },
+    "slope_mm": {
+      "type": "number"
+    },
+    "outline": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 128,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "stomp": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "stomp_hit_area": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "stomp_diameter_mm": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "led": {
+      "anyOf": [
+        {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "artwork": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hardware": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "position"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "gain",
+              "tone",
+              "aux1",
+              "aux2",
+              "level",
+              "mode",
+              "sw1",
+              "sw2",
+              "ir_type",
+              "mix",
+              "param1",
+              "param2",
+              "param3",
+              "param4",
+              "param5",
+              "param6",
+              "param7",
+              "param8"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "position": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "size": {
+            "type": "number",
+            "minimum": 0.04,
+            "maximum": 0.6
+          },
+          "style": {
+            "enum": [
+              "default",
+              "slide",
+              "toggle",
+              "toggle3",
+              "rotary"
+            ]
+          },
+          "rotary_angles": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 720
+            },
+            "description": "Increasing clockwise angles in degrees, zero up; positive sweep up to 360 degrees."
+          },
+          "choice_labels": {
+            "type": "array",
+            "maxItems": 12,
+            "items": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "description": "Normalized x,y,width,height of clickable choice names in stable host index order. Must match choice count."
+          },
+          "choice_labels_printed": {
+            "type": "boolean",
+            "description": "Whether the clickable rotary names are already printed in the artwork."
+          }
+        }
+      }
+    },
+    "render": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "finish",
+        "edge",
+        "labels",
+        "knob_style",
+        "footswitch_style",
+        "body_top",
+        "body_bottom",
+        "silk",
+        "knob_cap",
+        "knob_skirt",
+        "pointer",
+        "grain",
+        "seed",
+        "footswitch_size"
+      ],
+      "properties": {
+        "finish": {
+          "enum": [
+            "powder",
+            "crinkle",
+            "sparkle",
+            "bead",
+            "illustrated"
+          ]
+        },
+        "edge": {
+          "enum": [
+            "rounded",
+            "folded",
+            "cast"
+          ]
+        },
+        "labels": {
+          "enum": [
+            "generated",
+            "artwork"
+          ]
+        },
+        "knob_style": {
+          "enum": [
+            "fluted",
+            "boss",
+            "acrylic",
+            "smooth",
+            "knurled",
+            "scalloped"
+          ]
+        },
+        "footswitch_style": {
+          "enum": [
+            "chrome",
+            "brass",
+            "rubber"
+          ]
+        },
+        "body_top": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "body_bottom": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "silk": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "knob_cap": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "knob_skirt": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "pointer": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "grain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65535
+        },
+        "footswitch_size": {
+          "type": "number",
+          "minimum": 0.08,
+          "maximum": 0.4
+        },
+        "led_color": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      }
+    },
+    "hardware_artwork": {
+      "type": "string",
+      "minLength": 1
+    },
+    "side_jacks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "metal"
+      ],
+      "oneOf": [
+        {"required": ["y"], "not": {"anyOf": [{"required": ["left_y"]}, {"required": ["right_y"]}]}},
+        {"required": ["left_y", "right_y"], "not": {"required": ["y"]}}
+      ],
+      "description": "Optional plan-view 1/4\" jacks with a shared y or separate left_y and right_y.",
+      "properties": {
+        "y": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 0.9
+        },
+        "left_y": {"type": "number", "minimum": 0.1, "maximum": 0.9},
+        "right_y": {"type": "number", "minimum": 0.1, "maximum": 0.9},
+        "metal": {
+          "enum": [
+            "nickel",
+            "brass"
+          ]
+        }
+      }
+    },
+    "panel_break": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 0.6
+    },
+    "treadle_size": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number",
+        "minimum": 0.1,
+        "maximum": 0.95
+      }
+    }
+  }
+}

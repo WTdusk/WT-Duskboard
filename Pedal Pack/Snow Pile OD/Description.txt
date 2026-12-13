@@ -1,0 +1,12 @@
+Snow Pile OD — Independent DSP Model by Pedal Lab Factory
+
+Modeled after / inspired by the circuit topology and sonic character of the EarthQuaker Devices Dunes.
+This pack is an independent, non-official software implementation with original artwork and DSP code.
+It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
+
+说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 EarthQuaker Devices Dunes，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。
+
+Partial offline ngspice calibration preview. The model includes LM833 gain and
+active tone stages, MOSFET / None / Silicon voicing, and Normal / Bright and
+Bandwidth switches. The simulations use estimated devices and fixed source and
+load conditions. Physical hardware measurements are pending.

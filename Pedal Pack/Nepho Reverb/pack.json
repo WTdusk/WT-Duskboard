@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.4",
+  "id": "strymon-bigsky-dsp",
+  "name": "Nepho Reverb",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Reverb"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent C++17 DSP implementation. Topology references: Jon Dattorro (JAES 1997), Faust reverbs.lib dattorro_rev (Jakob Zerbian, LicenseRef-STK-4.3), and greyhole (Julian Parker and Till Bovermann, MIT).",
+    "panel": "Original cloud panel artwork with Nepho Reverb wordmark by Pedal Lab Factory."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/BigSkyDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Decay",
+        "type": "knob",
+        "min": 0,
+        "max": 1,
+        "default": 0.528337061405182
+      },
+      {
+        "id": "aux1",
+        "name": "Pre-Delay",
+        "type": "knob",
+        "min": 0,
+        "max": 1,
+        "default": 0.433070868253708
+      },
+      {
+        "id": "tone",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 1,
+        "default": 0.590551197528839
+      },
+      {
+        "id": "aux2",
+        "name": "Mod",
+        "type": "knob",
+        "min": 0,
+        "max": 1,
+        "default": 0.393700778484344
+      },
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 30,
+        "unit": "%"
+      },
+      {
+        "id": "param1",
+        "name": "Type",
+        "type": "switch",
+        "choices": [
+          "BLOOM",
+          "CLOUD",
+          "CHORALE",
+          "SHIMMER",
+          "MAGNETO",
+          "NONLINEAR",
+          "REFLECTIONS",
+          "ROOM",
+          "HALL",
+          "PLATE",
+          "SPRING",
+          "SWELL"
+        ],
+        "default": 8
+      }
+    ]
+  }
+}

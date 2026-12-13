@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.2",
+  "id": "eventide-blackhole-dsp",
+  "name": "Singularity Reverb",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Reverb"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "DSP adapted from Faust reverbs.lib greyhole (MIT License, Julian Parker & Till Bovermann); independent C++17 implementation with bidirectional Gravity, Lo/Hi EQ, and Freeze by Pedal Lab Factory.",
+    "panel": "Original Pedal Lab Factory top-down cast-enclosure vector artwork (Gravitational Lensing Observatory, 2-spot-ink screenprint)."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/BlackholeDSP.dll",
+    "controls": [
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "gain",
+        "name": "Gravity",
+        "type": "knob",
+        "min": -100,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "aux1",
+        "name": "Feedback",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "aux2",
+        "name": "Size",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 55,
+        "unit": "%"
+      },
+      {
+        "id": "tone",
+        "name": "Lo",
+        "type": "knob",
+        "min": -100,
+        "max": 100,
+        "default": 0,
+        "unit": "%"
+      },
+      {
+        "id": "param1",
+        "name": "Hi",
+        "type": "knob",
+        "min": -100,
+        "max": 100,
+        "default": 0,
+        "unit": "%"
+      },
+      {
+        "id": "sw1",
+        "name": "Freeze",
+        "type": "switch",
+        "choices": [
+          "Off",
+          "Freeze"
+        ],
+        "default": 0
+      },
+      {
+        "id": "param2",
+        "name": "Mod Depth",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 35,
+        "unit": "%"
+      }
+    ]
+  }
+}

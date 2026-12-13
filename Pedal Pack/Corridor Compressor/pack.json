@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.2",
+  "id": "eqd-the-warden-circuit",
+  "name": "Corridor Compressor",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Compressor"
+  ],
+  "visual": "visual/visual.json",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent circuit-informed DSP; not factory firmware.",
+    "panel": "Original vector artwork by Pedal Lab Factory."
+  },
+  "image": "thumbnail.png",
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/WardenDSP.dll",
+    "controls": [
+      {
+        "id": "param1",
+        "name": "Tone",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "param2",
+        "name": "Attack",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 40,
+        "unit": "%"
+      },
+      {
+        "id": "param3",
+        "name": "Release",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "param4",
+        "name": "Level",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "param5",
+        "name": "Ratio",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "param6",
+        "name": "Sustain",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      }
+    ]
+  },
+  "image": "thumbnail.png"
+}

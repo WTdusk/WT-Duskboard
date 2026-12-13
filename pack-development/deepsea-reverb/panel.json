@@ -1,0 +1,910 @@
+{
+  "canvas": [
+    300.0,
+    516.6667
+  ],
+  "gradients": [
+    {
+      "tag": "linearGradient",
+      "id": "ledBypassOuter",
+      "x1": "15%",
+      "y1": "10%",
+      "x2": "85%",
+      "y2": "90%",
+      "stops": [
+        [
+          "0%",
+          "#b8c0cc",
+          "1"
+        ],
+        [
+          "42%",
+          "#565e6d",
+          "1"
+        ],
+        [
+          "100%",
+          "#1c2029",
+          "1"
+        ]
+      ]
+    },
+    {
+      "tag": "linearGradient",
+      "id": "ledBypassInner",
+      "x1": "15%",
+      "y1": "10%",
+      "x2": "85%",
+      "y2": "90%",
+      "stops": [
+        [
+          "0%",
+          "#141720",
+          "1"
+        ],
+        [
+          "100%",
+          "#646d7a",
+          "1"
+        ]
+      ]
+    },
+    {
+      "tag": "linearGradient",
+      "id": "ledSustainOuter",
+      "x1": "15%",
+      "y1": "10%",
+      "x2": "85%",
+      "y2": "90%",
+      "stops": [
+        [
+          "0%",
+          "#b8c0cc",
+          "1"
+        ],
+        [
+          "42%",
+          "#565e6d",
+          "1"
+        ],
+        [
+          "100%",
+          "#1c2029",
+          "1"
+        ]
+      ]
+    },
+    {
+      "tag": "linearGradient",
+      "id": "ledSustainInner",
+      "x1": "15%",
+      "y1": "10%",
+      "x2": "85%",
+      "y2": "90%",
+      "stops": [
+        [
+          "0%",
+          "#141720",
+          "1"
+        ],
+        [
+          "100%",
+          "#646d7a",
+          "1"
+        ]
+      ]
+    }
+  ],
+  "shapes": [
+    {
+      "tag": "circle",
+      "cx": "150.00",
+      "cy": "294.00",
+      "r": 54,
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 1.25
+    },
+    {
+      "tag": "circle",
+      "cx": "150.00",
+      "cy": "294.00",
+      "r": 37,
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.9
+    },
+    {
+      "tag": "circle",
+      "cx": "150.00",
+      "cy": "294.00",
+      "r": 20,
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85
+    },
+    {
+      "tag": "line",
+      "x1": "150.00",
+      "y1": "289.00",
+      "x2": "150.00",
+      "y2": "241.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.8,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "155.00",
+      "y1": "294.00",
+      "x2": "202.50",
+      "y2": "294.00",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.8,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "150.00",
+      "y1": "299.00",
+      "x2": "150.00",
+      "y2": "346.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.8,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "145.00",
+      "y1": "294.00",
+      "x2": "97.50",
+      "y2": "294.00",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.8,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "circle",
+      "cx": "150.48",
+      "cy": "293.68",
+      "r": 2.15,
+      "fill": "#4e9eb3"
+    },
+    {
+      "tag": "line",
+      "x1": "150.48",
+      "y1": "240.68",
+      "x2": "150.48",
+      "y2": "235.68",
+      "stroke": "#4e9eb3",
+      "stroke-width": 1.2,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "164.11",
+      "y1": "241.36",
+      "x2": "165.01",
+      "y2": "237.98",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "177.25",
+      "y1": "246.80",
+      "x2": "179.00",
+      "y2": "243.77",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "188.54",
+      "y1": "255.46",
+      "x2": "191.01",
+      "y2": "252.99",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "197.20",
+      "y1": "266.75",
+      "x2": "200.23",
+      "y2": "265.00",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "202.64",
+      "y1": "279.89",
+      "x2": "206.02",
+      "y2": "278.99",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "203.48",
+      "y1": "293.68",
+      "x2": "208.48",
+      "y2": "293.68",
+      "stroke": "#4e9eb3",
+      "stroke-width": 1.2,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "202.64",
+      "y1": "308.11",
+      "x2": "206.02",
+      "y2": "309.01",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "197.20",
+      "y1": "321.25",
+      "x2": "200.23",
+      "y2": "323.00",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "188.54",
+      "y1": "332.54",
+      "x2": "191.01",
+      "y2": "335.01",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "177.25",
+      "y1": "341.20",
+      "x2": "179.00",
+      "y2": "344.23",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "164.11",
+      "y1": "346.64",
+      "x2": "165.01",
+      "y2": "350.02",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "150.48",
+      "y1": "346.68",
+      "x2": "150.48",
+      "y2": "351.68",
+      "stroke": "#4e9eb3",
+      "stroke-width": 1.2,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "135.89",
+      "y1": "346.64",
+      "x2": "134.99",
+      "y2": "350.02",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "122.75",
+      "y1": "341.20",
+      "x2": "121.00",
+      "y2": "344.23",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "111.46",
+      "y1": "332.54",
+      "x2": "108.99",
+      "y2": "335.01",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "102.80",
+      "y1": "321.25",
+      "x2": "99.77",
+      "y2": "323.00",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "97.36",
+      "y1": "308.11",
+      "x2": "93.98",
+      "y2": "309.01",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "97.48",
+      "y1": "293.68",
+      "x2": "92.48",
+      "y2": "293.68",
+      "stroke": "#4e9eb3",
+      "stroke-width": 1.2,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "97.36",
+      "y1": "279.89",
+      "x2": "93.98",
+      "y2": "278.99",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "102.80",
+      "y1": "266.75",
+      "x2": "99.77",
+      "y2": "265.00",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "111.46",
+      "y1": "255.46",
+      "x2": "108.99",
+      "y2": "252.99",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "122.75",
+      "y1": "246.80",
+      "x2": "121.00",
+      "y2": "243.77",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "135.89",
+      "y1": "241.36",
+      "x2": "134.99",
+      "y2": "237.98",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "150.48",
+      "y1": "293.68",
+      "x2": "183.11",
+      "y2": "251.92",
+      "stroke": "#4e9eb3",
+      "stroke-width": 1.3,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "path",
+      "d": "M 159.36 249.98 A 45.00 45.00 0 0 1 177.70 258.54",
+      "fill": "none",
+      "stroke": "#4e9eb3",
+      "stroke-width": 1.0,
+      "stroke-linecap": "round",
+      "transform": "translate(0.48 -0.32)"
+    },
+    {
+      "tag": "path",
+      "d": "M 159.92 266.75 A 29.00 29.00 0 0 1 167.85 271.15",
+      "fill": "none",
+      "stroke": "#4e9eb3",
+      "stroke-width": 1.0,
+      "stroke-linecap": "round",
+      "transform": "translate(0.48 -0.32)"
+    },
+    {
+      "tag": "circle",
+      "cx": "178.73",
+      "cy": "278.66",
+      "r": 3.4,
+      "fill": "none",
+      "stroke": "#4e9eb3",
+      "stroke-width": 0.9
+    },
+    {
+      "tag": "circle",
+      "cx": "178.73",
+      "cy": "278.66",
+      "r": 1.15,
+      "fill": "#4e9eb3"
+    },
+    {
+      "tag": "circle",
+      "cx": "126.72",
+      "cy": "310.31",
+      "r": 1.7,
+      "fill": "#4e9eb3"
+    },
+    {
+      "tag": "path",
+      "d": "M 18 270 C 33 265 39 267 51 276 C 64 286 74 283 89 273",
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.95,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "path",
+      "d": "M 29 292 C 43 285 48 285 59 294 C 70 303 77 302 89 296",
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.95,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "path",
+      "d": "M 18 322 C 33 315 43 306 54 311 C 67 317 74 324 89 316",
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.95,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "path",
+      "d": "M 23 315 C 36 310 44 301 54 306 C 64 310 75 317 85 311",
+      "fill": "none",
+      "stroke": "#4e9eb3",
+      "stroke-width": 0.75,
+      "stroke-linecap": "round",
+      "transform": "translate(0.48 -0.32)"
+    },
+    {
+      "tag": "line",
+      "x1": "20.00",
+      "y1": "265.00",
+      "x2": "20.00",
+      "y2": "266.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "25.00",
+      "y1": "264.00",
+      "x2": "25.00",
+      "y2": "265.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "20.00",
+      "y1": "326.00",
+      "x2": "20.00",
+      "y2": "327.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "25.00",
+      "y1": "324.00",
+      "x2": "25.00",
+      "y2": "325.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "path",
+      "d": "M 282 270 C 267 265 261 267 249 276 C 236 286 226 283 211 273",
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.95,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "path",
+      "d": "M 271 292 C 257 285 252 285 241 294 C 230 303 223 302 211 296",
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.95,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "path",
+      "d": "M 282 322 C 267 315 257 306 246 311 C 233 317 226 324 211 316",
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.95,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "path",
+      "d": "M 277 315 C 264 310 256 301 246 306 C 236 310 225 317 215 311",
+      "fill": "none",
+      "stroke": "#4e9eb3",
+      "stroke-width": 0.75,
+      "stroke-linecap": "round",
+      "transform": "translate(0.48 -0.32)"
+    },
+    {
+      "tag": "line",
+      "x1": "280.00",
+      "y1": "265.00",
+      "x2": "280.00",
+      "y2": "266.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "275.00",
+      "y1": "264.00",
+      "x2": "275.00",
+      "y2": "265.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "280.00",
+      "y1": "326.00",
+      "x2": "280.00",
+      "y2": "327.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "line",
+      "x1": "275.00",
+      "y1": "324.00",
+      "x2": "275.00",
+      "y2": "325.50",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85,
+      "stroke-linecap": "round"
+    },
+    {
+      "tag": "circle",
+      "cx": "82.50",
+      "cy": "378.20",
+      "r": 14.2,
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85
+    },
+    {
+      "tag": "circle",
+      "cx": "83.80",
+      "cy": "381.00",
+      "r": "10.8",
+      "fill": "#090a14",
+      "fill-opacity": "0.48"
+    },
+    {
+      "tag": "circle",
+      "cx": "82.50",
+      "cy": "378.20",
+      "r": "10.6",
+      "fill": "url(#ledBypassOuter)"
+    },
+    {
+      "tag": "circle",
+      "cx": "82.50",
+      "cy": "378.20",
+      "r": "7.9",
+      "fill": "url(#ledBypassInner)"
+    },
+    {
+      "tag": "circle",
+      "cx": "82.50",
+      "cy": "378.20",
+      "r": "6.4",
+      "fill": "#0c0e16"
+    },
+    {
+      "tag": "circle",
+      "cx": "217.50",
+      "cy": "378.20",
+      "r": 14.2,
+      "fill": "none",
+      "stroke": "#cde2dc",
+      "stroke-width": 0.85
+    },
+    {
+      "tag": "circle",
+      "cx": "218.80",
+      "cy": "381.00",
+      "r": "10.8",
+      "fill": "#090a14",
+      "fill-opacity": "0.48"
+    },
+    {
+      "tag": "circle",
+      "cx": "217.50",
+      "cy": "378.20",
+      "r": "10.6",
+      "fill": "url(#ledSustainOuter)"
+    },
+    {
+      "tag": "circle",
+      "cx": "217.50",
+      "cy": "378.20",
+      "r": "7.9",
+      "fill": "url(#ledSustainInner)"
+    },
+    {
+      "tag": "circle",
+      "cx": "217.50",
+      "cy": "378.20",
+      "r": "6.4",
+      "fill": "#0c0e16"
+    }
+  ],
+  "texts": [
+    {
+      "font": "label",
+      "text": "DECAY",
+      "box": [
+        24.0,
+        114.1666716,
+        72.0,
+        8.2
+      ],
+      "fill": "#cde2dc",
+      "tracking": 120,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "DAMPEN",
+      "box": [
+        114.0,
+        114.1666716,
+        72.0,
+        8.2
+      ],
+      "fill": "#cde2dc",
+      "tracking": 120,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "MIX",
+      "box": [
+        204.0,
+        114.1666716,
+        72.0,
+        8.2
+      ],
+      "fill": "#cde2dc",
+      "tracking": 120,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "X",
+      "box": [
+        24.0,
+        217.50001159999997,
+        72.0,
+        8.2
+      ],
+      "fill": "#cde2dc",
+      "tracking": 120,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "H",
+      "box": [
+        202.028000059646,
+        205.32545403589424,
+        7.0,
+        6.8
+      ],
+      "fill": "#cde2dc",
+      "tracking": 0,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "P",
+      "box": [
+        205.619126295907,
+        143.66819772921278,
+        7.0,
+        6.8
+      ],
+      "fill": "#cde2dc",
+      "tracking": 0,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "L",
+      "box": [
+        267.38087370409306,
+        143.6681977292128,
+        7.0,
+        6.8
+      ],
+      "fill": "#cde2dc",
+      "tracking": 0,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "S",
+      "box": [
+        270.971999940354,
+        205.32545403589424,
+        7.0,
+        6.8
+      ],
+      "fill": "#cde2dc",
+      "tracking": 0,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "PROGRAM",
+      "box": [
+        207.5,
+        217.50001159999997,
+        65.0,
+        8.2
+      ],
+      "fill": "#cde2dc",
+      "tracking": 120,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "HI",
+      "box": [
+        157.6,
+        161.00001159999997,
+        26.0,
+        6.6
+      ],
+      "fill": "#cde2dc",
+      "tracking": 55,
+      "align": "left"
+    },
+    {
+      "font": "label",
+      "text": "MED",
+      "box": [
+        157.6,
+        176.50001159999997,
+        26.0,
+        6.6
+      ],
+      "fill": "#cde2dc",
+      "tracking": 55,
+      "align": "left"
+    },
+    {
+      "font": "label",
+      "text": "LO",
+      "box": [
+        157.6,
+        192.00001159999997,
+        26.0,
+        6.6
+      ],
+      "fill": "#cde2dc",
+      "tracking": 55,
+      "align": "left"
+    },
+    {
+      "font": "label",
+      "text": "MOD",
+      "box": [
+        111.9,
+        217.50001159999997,
+        45.0,
+        8.2
+      ],
+      "fill": "#cde2dc",
+      "tracking": 140,
+      "align": "center"
+    },
+    {
+      "font": "brand",
+      "text": "DEEPSEA",
+      "box": [
+        108.0,
+        366.20002439999996,
+        84.0,
+        14.3
+      ],
+      "fill": "#cde2dc",
+      "tracking": 220,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "MULTI REVERB",
+      "box": [
+        102.0,
+        387.20002439999996,
+        96.0,
+        6.2
+      ],
+      "fill": "#cde2dc",
+      "tracking": 180,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "BYPASS",
+      "box": [
+        48.5,
+        403.5,
+        68.0,
+        7.6
+      ],
+      "fill": "#cde2dc",
+      "tracking": 140,
+      "align": "center"
+    },
+    {
+      "font": "label",
+      "text": "SUSTAIN",
+      "box": [
+        183.5,
+        403.5,
+        68.0,
+        7.6
+      ],
+      "fill": "#cde2dc",
+      "tracking": 140,
+      "align": "center"
+    }
+  ]
+}

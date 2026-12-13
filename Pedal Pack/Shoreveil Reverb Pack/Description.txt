@@ -1,0 +1,26 @@
+Shoreveil Reverb 0.1.1 | WTdusk | Windows x64 | Pedal Lab 0.76+
+
+Real-time stereo reverb from the Shoreveil Reverb 0.3.2 DSP engine.
+
+Mode detent        Bank A          Bank B
+1                  Room            Room
+2                  Plate           Cloud
+3                  Hall            Shimmer
+4                  Spring Pure     Spring Tank
+
+The central pointer selects a detent. Read the entry marked A or B to match
+the BANK pointer. Either bank selects Room at detent 1.
+When opening a 0.1.0 session, select B3 for its former B1 Shimmer, or A3 for
+its former B3 Hall. Update any automation that selects those former positions.
+
+Mix, Decay, Pre-Delay (0–300 ms), Tone, and Mod / Drive are adjustable.
+The dual-purpose knob controls modulation outside Spring, and transducer
+input gain in Spring Tank (50% = unity, 0–100% = -18 to +18 dB).
+Spring Pure does not use this knob. Size is fixed at 50% and Width at 100%.
+Freeze holds the wet tail. Bypass passes the dry signal, stops new input
+entering the reverb, and lets the current tail decay even if Freeze is on.
+Pedal Lab reports a 60-second reverb tail to the host.
+
+Original virtual pedal enclosure, prototype. DSP is AGPL-3.0-or-later.
+The matching source archive is included alongside this Pack in the
+distribution ZIP.

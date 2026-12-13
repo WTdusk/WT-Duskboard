@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.1",
+  "id": "pedallab-noise-gate-dsp",
+  "name": "Noise Gate",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Dynamics",
+    "Noise Gate",
+    "Tools"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Original C++17 DSP implementation by Pedal Lab Factory.",
+    "panel": "Original Pedal Lab Factory bead-blasted silver metallic cast enclosure and vector silkscreen."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/NoiseGateDSP.dll",
+    "controls": [
+      {
+        "id": "param1",
+        "name": "Gate",
+        "type": "knob",
+        "min": -80,
+        "max": -10,
+        "default": -50,
+        "unit": "dB"
+      }
+    ]
+  }
+}

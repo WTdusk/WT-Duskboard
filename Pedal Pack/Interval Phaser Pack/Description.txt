@@ -1,0 +1,5 @@
+Interval is a circuit-informed phaser with two or four swept allpass stages.
+SPEED sets the sweep rate (0.12 to 7.5 Hz). STAGES selects two or four sections.
+FEEDBACK adds resonance. Defaults: four stages, feedback off, speed 40%.
+Original WTdusk enclosure. Model voicings have yet to be compared to a hardware unit.
+Requires the Windows x64 edition of Pedal Lab 0.76 or later with native Pack ABI 1.

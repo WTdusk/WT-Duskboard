@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pedal Lab stereo IR bank",
+  "type": "object",
+  "required": ["version", "sample_rate", "matrix_channels", "types", "states"],
+  "properties": {
+    "version": {"enum": [1, 2, 3]},
+    "sample_rate": {"const": 48000},
+    "matrix_channels": {"const": "LL,RL,LR,RR"},
+    "types": {
+      "type": "array", "minItems": 12, "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["index", "decay", "tone", "secondary", "secondary_mode"],
+        "properties": {
+          "index": {"type": "integer", "minimum": 0, "maximum": 11},
+          "name": {"type": "string"},
+          "decay": {"$ref": "#/$defs/axis"},
+          "tone": {"$ref": "#/$defs/axis"},
+          "secondary": {"$ref": "#/$defs/axis"},
+          "secondary_mode": {"enum": ["predelay", "feedback"]},
+          "late": {"$ref": "#/$defs/lateTopology"},
+          "modulation": {
+            "type": "object", "additionalProperties": false,
+            "required": ["shape", "rate_hz", "depth_ms"],
+            "properties": {
+              "shape": {"enum": ["sine", "diffuse"]},
+              "rate_hz": {"type": "number", "minimum": 0.01, "maximum": 8},
+              "depth_ms": {
+                "type": "array", "minItems": 3, "maxItems": 3,
+                "items": {"type": "number", "minimum": 0, "maximum": 20}
+              }
+            }
+          },
+          "defaults": {
+            "type": "array", "minItems": 4, "maxItems": 4,
+            "items": {"type": "number", "minimum": 0, "maximum": 1}
+          },
+          "predelay_ms": {
+            "type": "array", "minItems": 2, "maxItems": 33,
+            "items": {"type": "number", "minimum": 0, "maximum": 2000}
+          },
+          "direct_path": {
+            "type": "object", "additionalProperties": false,
+            "required": ["delay_samples", "gains"],
+            "properties": {
+              "delay_samples": {"type": "integer", "minimum": 0, "maximum": 96000},
+              "gains": {
+                "type": "array", "minItems": 2, "maxItems": 2,
+                "items": {"type": "number", "minimum": -4, "maximum": 4}
+              }
+            }
+          }
+        }
+      }
+    },
+    "states": {
+      "type": "array", "minItems": 1, "maxItems": 512,
+      "items": {
+        "type": "object", "required": ["type", "d", "t", "s", "file", "samples"],
+        "properties": {
+          "type": {"type": "integer", "minimum": 0, "maximum": 11},
+          "d": {"type": "integer", "minimum": 0, "maximum": 8},
+          "t": {"type": "integer", "minimum": 0, "maximum": 8},
+          "s": {"type": "integer", "minimum": 0, "maximum": 8},
+          "file": {"type": "string", "minLength": 1},
+          "samples": {"type": "integer", "minimum": 32, "maximum": 8640000},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "late": {"$ref": "#/$defs/lateState"}
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"version": {"enum": [2, 3]}}},
+      "then": {"properties": {
+        "types": {"items": {"required": ["late"]}},
+        "states": {"items": {"required": ["late"], "properties": {"samples": {"maximum": 144000}}}}
+      }}
+    },
+    {
+      "if": {"properties": {"version": {"const": 2}}},
+      "then": {"properties": {"types": {"items": {"properties": {
+        "late": {"properties": {"onset": {"type": "integer"}}}
+      }}}}}
+    }
+  ],
+  "$defs": {
+    "lateTopology": {
+      "type": "object", "additionalProperties": false,
+      "required": ["mode", "scale", "onset"],
+      "properties": {
+        "mode": {"enum": ["diffuse", "echo"]},
+        "scale": {"type": "number", "minimum": 0.35, "maximum": 2.5},
+        "onset": {"oneOf": [
+          {"type": "integer", "minimum": 0, "maximum": 144000},
+          {"type": "array", "minItems": 1, "maxItems": 9,
+           "items": {"type": "integer", "minimum": 0, "maximum": 144000}}
+        ]}
+      }
+    },
+    "lateState": {
+      "type": "object", "additionalProperties": false,
+      "required": ["t60", "gain", "echo_samples"],
+      "properties": {
+        "t60": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0.05, "maximum": 90}},
+        "gain": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0, "maximum": 4}},
+        "echo_samples": {"type": "number", "minimum": 96, "maximum": 72000}
+      }
+    },
+    "axis": {
+      "type": "array", "minItems": 1, "maxItems": 9,
+      "items": {"type": "number", "minimum": 0, "maximum": 1}
+    }
+  },
+  "$comment": "For v3 an onset array must have one entry per Decay knot. Axis coverage/order, grid order, unique type identity, asset boundaries, SHA-256, WAV format, modulation depths and direct-path length require the accompanying validators."
+}

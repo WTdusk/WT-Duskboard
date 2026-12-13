@@ -1,0 +1,1612 @@
+{
+  "note": "Analysis only. Each of four paths is bounded relative to its own total energy. Does not prove inaudibility, interpolation fidelity or arbitrary-input error. No samples, bank or release changed; existing incomplete tails remain incomplete. No new fade is modelled; thresholds are relative energy, not absolute dBFS.",
+  "summary": [
+    {
+      "per_channel_remaining_energy_db": -90,
+      "original_pcm_bytes": 3178946048,
+      "estimated_pcm_bytes": 2936896128,
+      "potential_saved_bytes": 242049920,
+      "potential_saved_percent": 7.614
+    },
+    {
+      "per_channel_remaining_energy_db": -80,
+      "original_pcm_bytes": 3178946048,
+      "estimated_pcm_bytes": 2905677664,
+      "potential_saved_bytes": 273268384,
+      "potential_saved_percent": 8.596
+    },
+    {
+      "per_channel_remaining_energy_db": -70,
+      "original_pcm_bytes": 3178946048,
+      "estimated_pcm_bytes": 2839559472,
+      "potential_saved_bytes": 339386576,
+      "potential_saved_percent": 10.676
+    }
+  ],
+  "states": [
+    {
+      "file": "ir/matrices/t00_d0_t0_s0.wav",
+      "type": 0,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 69145,
+        "-80": 63645,
+        "-70": 58201
+      }
+    },
+    {
+      "file": "ir/matrices/t00_d0_t1_s0.wav",
+      "type": 0,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 68497,
+        "-80": 63357,
+        "-70": 58135
+      }
+    },
+    {
+      "file": "ir/matrices/t00_d0_t2_s0.wav",
+      "type": 0,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 68271,
+        "-80": 63089,
+        "-70": 57876
+      }
+    },
+    {
+      "file": "ir/matrices/t00_d1_t0_s0.wav",
+      "type": 0,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 259187,
+        "-80": 231573,
+        "-70": 204740
+      }
+    },
+    {
+      "file": "ir/matrices/t00_d1_t1_s0.wav",
+      "type": 0,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 256950,
+        "-80": 230175,
+        "-70": 203246
+      }
+    },
+    {
+      "file": "ir/matrices/t00_d1_t2_s0.wav",
+      "type": 0,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 256072,
+        "-80": 229298,
+        "-70": 202439
+      }
+    },
+    {
+      "file": "ir/matrices/t00_d2_t0_s0.wav",
+      "type": 0,
+      "samples": 3071968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 3071815,
+        "-80": 3066904,
+        "-70": 3025444
+      }
+    },
+    {
+      "file": "ir/matrices/t00_d2_t1_s0.wav",
+      "type": 0,
+      "samples": 2976224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 2976075,
+        "-80": 2972485,
+        "-70": 2936882
+      }
+    },
+    {
+      "file": "ir/matrices/t00_d2_t2_s0.wav",
+      "type": 0,
+      "samples": 2976224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 2976046,
+        "-80": 2972163,
+        "-70": 2933680
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d0_t0_s0.wav",
+      "type": 1,
+      "samples": 432096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 384186,
+        "-80": 343849,
+        "-70": 302202
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d0_t1_s0.wav",
+      "type": 1,
+      "samples": 432096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 385042,
+        "-80": 344503,
+        "-70": 302957
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d0_t2_s0.wav",
+      "type": 1,
+      "samples": 432096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 385050,
+        "-80": 344506,
+        "-70": 302959
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d1_t0_s0.wav",
+      "type": 1,
+      "samples": 432096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 388024,
+        "-80": 347569,
+        "-70": 305868
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d1_t1_s0.wav",
+      "type": 1,
+      "samples": 432096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 387572,
+        "-80": 346938,
+        "-70": 305047
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d1_t2_s0.wav",
+      "type": 1,
+      "samples": 432096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 387635,
+        "-80": 347026,
+        "-70": 305080
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d2_t0_s0.wav",
+      "type": 1,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759522
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d2_t1_s0.wav",
+      "type": 1,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t01_d2_t2_s0.wav",
+      "type": 1,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d0_t0_s0.wav",
+      "type": 2,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 39742,
+        "-80": 35555,
+        "-70": 31378
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d0_t1_s0.wav",
+      "type": 2,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 39597,
+        "-80": 35445,
+        "-70": 31240
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d0_t2_s0.wav",
+      "type": 2,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 39611,
+        "-80": 35516,
+        "-70": 31365
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d1_t0_s0.wav",
+      "type": 2,
+      "samples": 480224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 437645,
+        "-80": 390846,
+        "-70": 342803
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d1_t1_s0.wav",
+      "type": 2,
+      "samples": 480224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 459040,
+        "-80": 417999,
+        "-70": 365815
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d1_t2_s0.wav",
+      "type": 2,
+      "samples": 480224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 470705,
+        "-80": 438253,
+        "-70": 385069
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d2_t0_s0.wav",
+      "type": 2,
+      "samples": 1248224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1246642,
+        "-80": 1231057,
+        "-70": 1147441
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d2_t1_s0.wav",
+      "type": 2,
+      "samples": 1632224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1631854,
+        "-80": 1623927,
+        "-70": 1566437
+      }
+    },
+    {
+      "file": "ir/matrices/t02_d2_t2_s0.wav",
+      "type": 2,
+      "samples": 2016224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 2015385,
+        "-80": 2006311,
+        "-70": 1934819
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d0_t0_s0.wav",
+      "type": 3,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 54220,
+        "-80": 47772,
+        "-70": 42177
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d0_t1_s0.wav",
+      "type": 3,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 55052,
+        "-80": 49302,
+        "-70": 42624
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d0_t2_s0.wav",
+      "type": 3,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 55255,
+        "-80": 49520,
+        "-70": 42904
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d1_t0_s0.wav",
+      "type": 3,
+      "samples": 383968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 367512,
+        "-80": 325563,
+        "-70": 272415
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d1_t1_s0.wav",
+      "type": 3,
+      "samples": 383968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 366150,
+        "-80": 324726,
+        "-70": 272103
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d1_t2_s0.wav",
+      "type": 3,
+      "samples": 383968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 365372,
+        "-80": 323506,
+        "-70": 271097
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d2_t0_s0.wav",
+      "type": 3,
+      "samples": 1008096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1007499,
+        "-80": 999038,
+        "-70": 928020
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d2_t1_s0.wav",
+      "type": 3,
+      "samples": 1008096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1007689,
+        "-80": 1000665,
+        "-70": 942544
+      }
+    },
+    {
+      "file": "ir/matrices/t03_d2_t2_s0.wav",
+      "type": 3,
+      "samples": 1008096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1007657,
+        "-80": 999996,
+        "-70": 939544
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t0_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 17015,
+        "-80": 16171,
+        "-70": 15451
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t0_s1.wav",
+      "type": 4,
+      "samples": 383968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 353853,
+        "-80": 314674,
+        "-70": 272936
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t0_s2.wav",
+      "type": 4,
+      "samples": 912352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 909524,
+        "-80": 886255,
+        "-70": 805501
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t1_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 17011,
+        "-80": 16277,
+        "-70": 15499
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t1_s1.wav",
+      "type": 4,
+      "samples": 624096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 612055,
+        "-80": 567298,
+        "-70": 495677
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t1_s2.wav",
+      "type": 4,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t2_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 17000,
+        "-80": 16226,
+        "-70": 15498
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t2_s1.wav",
+      "type": 4,
+      "samples": 624096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 621404,
+        "-80": 599599,
+        "-70": 536847
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d0_t2_s2.wav",
+      "type": 4,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t0_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 26550,
+        "-80": 25706,
+        "-70": 24986
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t0_s1.wav",
+      "type": 4,
+      "samples": 624096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 619879,
+        "-80": 593396,
+        "-70": 530113
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t0_s2.wav",
+      "type": 4,
+      "samples": 1632224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1631535,
+        "-80": 1618747,
+        "-70": 1537667
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t1_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 26608,
+        "-80": 25835,
+        "-70": 25047
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t1_s1.wav",
+      "type": 4,
+      "samples": 1056224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1054294,
+        "-80": 1036068,
+        "-70": 955875
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t1_s2.wav",
+      "type": 4,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t2_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 26645,
+        "-80": 25871,
+        "-70": 25087
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t2_s1.wav",
+      "type": 4,
+      "samples": 1104352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1103139,
+        "-80": 1091410,
+        "-70": 1025008
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d1_t2_s2.wav",
+      "type": 4,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t0_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 79871,
+        "-80": 79027,
+        "-70": 78307
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t0_s1.wav",
+      "type": 4,
+      "samples": 1968096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1967530,
+        "-80": 1956998,
+        "-70": 1893151
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t0_s2.wav",
+      "type": 4,
+      "samples": 5232096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 5231402,
+        "-80": 5227648,
+        "-70": 5179160
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t1_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 79930,
+        "-80": 79156,
+        "-70": 78368
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t1_s1.wav",
+      "type": 4,
+      "samples": 3360224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 3360036,
+        "-80": 3353500,
+        "-70": 3296712
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t1_s2.wav",
+      "type": 4,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t2_s0.wav",
+      "type": 4,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 79974,
+        "-80": 79192,
+        "-70": 78418
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t2_s1.wav",
+      "type": 4,
+      "samples": 3600352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 3600053,
+        "-80": 3594091,
+        "-70": 3540039
+      }
+    },
+    {
+      "file": "ir/matrices/t04_d2_t2_s2.wav",
+      "type": 4,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t0_s0.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 223162,
+        "-80": 197895,
+        "-70": 171443
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t0_s1.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 224418,
+        "-80": 199637,
+        "-70": 172019
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t0_s2.wav",
+      "type": 5,
+      "samples": 575968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 566578,
+        "-80": 529602,
+        "-70": 468090
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t1_s0.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 209840,
+        "-80": 184571,
+        "-70": 159320
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t1_s1.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 211525,
+        "-80": 185784,
+        "-70": 160718
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t1_s2.wav",
+      "type": 5,
+      "samples": 575968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 565770,
+        "-80": 527433,
+        "-70": 465579
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t2_s0.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 206730,
+        "-80": 181489,
+        "-70": 156219
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t2_s1.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 208429,
+        "-80": 182920,
+        "-70": 157862
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d0_t2_s2.wav",
+      "type": 5,
+      "samples": 575968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 564801,
+        "-80": 524459,
+        "-70": 461889
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t0_s0.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 252713,
+        "-80": 227507,
+        "-70": 201871
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t0_s1.wav",
+      "type": 5,
+      "samples": 575968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 547276,
+        "-80": 506885,
+        "-70": 450895
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t0_s2.wav",
+      "type": 5,
+      "samples": 6816224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 6815416,
+        "-80": 6800521,
+        "-70": 6756249
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t1_s0.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 240642,
+        "-80": 215453,
+        "-70": 190013
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t1_s1.wav",
+      "type": 5,
+      "samples": 528352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 516692,
+        "-80": 502761,
+        "-70": 442142
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t1_s2.wav",
+      "type": 5,
+      "samples": 6816224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 6815366,
+        "-80": 6800408,
+        "-70": 6756365
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t2_s0.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 237300,
+        "-80": 212353,
+        "-70": 187184
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t2_s1.wav",
+      "type": 5,
+      "samples": 528352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 515478,
+        "-80": 501407,
+        "-70": 436843
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d1_t2_s2.wav",
+      "type": 5,
+      "samples": 6816224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 6815196,
+        "-80": 6798695,
+        "-70": 6754642
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t0_s0.wav",
+      "type": 5,
+      "samples": 383968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 302907,
+        "-80": 277621,
+        "-70": 251679
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t0_s1.wav",
+      "type": 5,
+      "samples": 1151968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1146851,
+        "-80": 1133763,
+        "-70": 1040842
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t0_s2.wav",
+      "type": 5,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t1_s0.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 290374,
+        "-80": 266013,
+        "-70": 241067
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t1_s1.wav",
+      "type": 5,
+      "samples": 1151968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1145354,
+        "-80": 1133313,
+        "-70": 1039765
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t1_s2.wav",
+      "type": 5,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t2_s0.wav",
+      "type": 5,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 287790,
+        "-80": 263069,
+        "-70": 238009
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t2_s1.wav",
+      "type": 5,
+      "samples": 1151968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1144698,
+        "-80": 1132820,
+        "-70": 1038772
+      }
+    },
+    {
+      "file": "ir/matrices/t05_d2_t2_s2.wav",
+      "type": 5,
+      "samples": 5759968,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 5759968,
+        "-80": 5759968,
+        "-70": 5759968
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d0_t0_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 12000,
+        "-80": 12000,
+        "-70": 12000
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d0_t1_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 12000,
+        "-80": 12000,
+        "-70": 12000
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d0_t2_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 12000,
+        "-80": 12000,
+        "-70": 12000
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d1_t0_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 18890,
+        "-80": 17299,
+        "-70": 15923
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d1_t1_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 19028,
+        "-80": 17365,
+        "-70": 15965
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d1_t2_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 19505,
+        "-80": 17483,
+        "-70": 16152
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d2_t0_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 44938,
+        "-80": 39186,
+        "-70": 32913
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d2_t1_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 44767,
+        "-80": 39100,
+        "-70": 32909
+      }
+    },
+    {
+      "file": "ir/matrices/t06_d2_t2_s0.wav",
+      "type": 6,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 44598,
+        "-80": 39162,
+        "-70": 32948
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d0_t0_s0.wav",
+      "type": 7,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 21356,
+        "-80": 19264,
+        "-70": 17639
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d0_t1_s0.wav",
+      "type": 7,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 21208,
+        "-80": 19209,
+        "-70": 17610
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d0_t2_s0.wav",
+      "type": 7,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 21358,
+        "-80": 19374,
+        "-70": 17655
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d1_t0_s0.wav",
+      "type": 7,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 104163,
+        "-80": 93739,
+        "-70": 81931
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d1_t1_s0.wav",
+      "type": 7,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 104661,
+        "-80": 93905,
+        "-70": 82235
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d1_t2_s0.wav",
+      "type": 7,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 108481,
+        "-80": 97265,
+        "-70": 84868
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d2_t0_s0.wav",
+      "type": 7,
+      "samples": 1440224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1438457,
+        "-80": 1426596,
+        "-70": 1346115
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d2_t1_s0.wav",
+      "type": 7,
+      "samples": 1776096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1774997,
+        "-80": 1764909,
+        "-70": 1690716
+      }
+    },
+    {
+      "file": "ir/matrices/t07_d2_t2_s0.wav",
+      "type": 7,
+      "samples": 4896224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 4895925,
+        "-80": 4891015,
+        "-70": 4842554
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d0_t0_s0.wav",
+      "type": 8,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 46808,
+        "-80": 41204,
+        "-70": 36897
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d0_t1_s0.wav",
+      "type": 8,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 45708,
+        "-80": 40440,
+        "-70": 36079
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d0_t2_s0.wav",
+      "type": 8,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 45528,
+        "-80": 40433,
+        "-70": 36006
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d1_t0_s0.wav",
+      "type": 8,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 235545,
+        "-80": 207172,
+        "-70": 180373
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d1_t1_s0.wav",
+      "type": 8,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 236300,
+        "-80": 208589,
+        "-70": 180593
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d1_t2_s0.wav",
+      "type": 8,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 242568,
+        "-80": 214077,
+        "-70": 185409
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d2_t0_s0.wav",
+      "type": 8,
+      "samples": 2256352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 2256069,
+        "-80": 2251370,
+        "-70": 2206568
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d2_t1_s0.wav",
+      "type": 8,
+      "samples": 2687968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 2687445,
+        "-80": 2681400,
+        "-70": 2630443
+      }
+    },
+    {
+      "file": "ir/matrices/t08_d2_t2_s0.wav",
+      "type": 8,
+      "samples": 3984352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 3984033,
+        "-80": 3978249,
+        "-70": 3930248
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d0_t0_s0.wav",
+      "type": 9,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 62464,
+        "-80": 54143,
+        "-70": 45991
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d0_t1_s0.wav",
+      "type": 9,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 64243,
+        "-80": 55851,
+        "-70": 47600
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d0_t2_s0.wav",
+      "type": 9,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 66872,
+        "-80": 58592,
+        "-70": 50253
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d1_t0_s0.wav",
+      "type": 9,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 227730,
+        "-80": 195180,
+        "-70": 164569
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d1_t1_s0.wav",
+      "type": 9,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 242532,
+        "-80": 210594,
+        "-70": 179978
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d1_t2_s0.wav",
+      "type": 9,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 255364,
+        "-80": 223630,
+        "-70": 191272
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d2_t0_s0.wav",
+      "type": 9,
+      "samples": 6143968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 6143411,
+        "-80": 6138188,
+        "-70": 6092148
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d2_t1_s0.wav",
+      "type": 9,
+      "samples": 5375968,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 5375957,
+        "-80": 5371762,
+        "-70": 5324533
+      }
+    },
+    {
+      "file": "ir/matrices/t09_d2_t2_s0.wav",
+      "type": 9,
+      "samples": 3360224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 3360012,
+        "-80": 3354473,
+        "-70": 3301095
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d0_t0_s0.wav",
+      "type": 10,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 58490,
+        "-80": 52775,
+        "-70": 46079
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d0_t1_s0.wav",
+      "type": 10,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 56976,
+        "-80": 50041,
+        "-70": 44054
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d0_t2_s0.wav",
+      "type": 10,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 56683,
+        "-80": 50039,
+        "-70": 43934
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d1_t0_s0.wav",
+      "type": 10,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 213654,
+        "-80": 188892,
+        "-70": 163140
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d1_t1_s0.wav",
+      "type": 10,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 201926,
+        "-80": 177106,
+        "-70": 152167
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d1_t2_s0.wav",
+      "type": 10,
+      "samples": 336352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 199813,
+        "-80": 174912,
+        "-70": 150330
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d2_t0_s0.wav",
+      "type": 10,
+      "samples": 1200096,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1198668,
+        "-80": 1186711,
+        "-70": 1115713
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d2_t1_s0.wav",
+      "type": 10,
+      "samples": 1104352,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1103434,
+        "-80": 1094015,
+        "-70": 1035184
+      }
+    },
+    {
+      "file": "ir/matrices/t10_d2_t2_s0.wav",
+      "type": 10,
+      "samples": 1056224,
+      "tail_converged": true,
+      "estimated_samples": {
+        "-90": 1055259,
+        "-80": 1045168,
+        "-70": 981571
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d0_t0_s0.wav",
+      "type": 11,
+      "samples": 22080,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 22080,
+        "-80": 22080,
+        "-70": 22080
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d0_t1_s0.wav",
+      "type": 11,
+      "samples": 16320,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 16320,
+        "-80": 16320,
+        "-70": 16320
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d0_t2_s0.wav",
+      "type": 11,
+      "samples": 15360,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 15360,
+        "-80": 15360,
+        "-70": 15360
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d1_t0_s0.wav",
+      "type": 11,
+      "samples": 123840,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 123840,
+        "-80": 123840,
+        "-70": 123834
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d1_t1_s0.wav",
+      "type": 11,
+      "samples": 70080,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 70080,
+        "-80": 70080,
+        "-70": 70080
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d1_t2_s0.wav",
+      "type": 11,
+      "samples": 65280,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 65280,
+        "-80": 65280,
+        "-70": 65280
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d2_t0_s0.wav",
+      "type": 11,
+      "samples": 511680,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 511680,
+        "-80": 511680,
+        "-70": 511488
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d2_t1_s0.wav",
+      "type": 11,
+      "samples": 391680,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 391680,
+        "-80": 391680,
+        "-70": 391680
+      }
+    },
+    {
+      "file": "ir/matrices/t11_d2_t2_s0.wav",
+      "type": 11,
+      "samples": 301440,
+      "tail_converged": false,
+      "estimated_samples": {
+        "-90": 301440,
+        "-80": 301440,
+        "-70": 301440
+      }
+    }
+  ]
+}

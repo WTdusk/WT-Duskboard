@@ -1,0 +1,7 @@
+Pedal Lab Factory Chromatic Tuner
+Copyright (c) 2026 Pedal Lab Factory. All rights reserved.
+
+Algorithm Reference:
+Pitch detection is an independent C++17 implementation of the YIN fundamental
+frequency estimator (Alain de Cheveigné & Hideki Kawahara, "YIN, a fundamental
+frequency estimator for speech and music", JASA 111(4), 2002).

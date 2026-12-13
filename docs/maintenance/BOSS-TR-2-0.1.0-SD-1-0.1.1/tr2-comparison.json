@@ -1,0 +1,175 @@
+{
+  "rows": [
+    {
+      "controls": [
+        0.1,
+        0.15,
+        0.31,
+        173
+      ],
+      "spice_hz": 1.773130447521384,
+      "spice_peak": 0.020598456474466162,
+      "spice_trough": 0.01733523427711616,
+      "baseline": {
+        "frequency_hz": 1.9328340178787133,
+        "frequency_percent": 9.006870903411258,
+        "peak_db": 0.5867197790896528,
+        "trough_db": 0.827911222305341,
+        "trough_percent_peak": 8.416405890325155,
+        "envelope_percent": 8.38371559246966
+      },
+      "preview": {
+        "frequency_hz": 1.7737048259552146,
+        "frequency_percent": 0.03239346741992222,
+        "peak_db": 0.0001800795391112086,
+        "trough_db": 0.0003646251360088514,
+        "trough_percent_peak": 0.003532793223988222,
+        "envelope_percent": 0.026813273112891358
+      }
+    },
+    {
+      "controls": [
+        0.33,
+        0.65,
+        0.85,
+        337
+      ],
+      "spice_hz": 3.3538150120091066,
+      "spice_peak": 0.023235102097856286,
+      "spice_trough": 0.006542095710428099,
+      "baseline": {
+        "frequency_hz": 3.6585365853658525,
+        "frequency_percent": 9.085819350966595,
+        "peak_db": 0.46648883914404143,
+        "trough_db": 2.1962574783707574,
+        "trough_percent_peak": 8.100354326040131,
+        "envelope_percent": 6.272518989507886
+      },
+      "preview": {
+        "frequency_hz": 3.353828954723309,
+        "frequency_percent": 0.00041572699007730307,
+        "peak_db": 0.05503541834230513,
+        "trough_db": 0.020048214393391783,
+        "trough_percent_peak": 0.06506313734662778,
+        "envelope_percent": 0.6200215944825519
+      }
+    },
+    {
+      "controls": [
+        0.52,
+        0.9,
+        0.95,
+        581
+      ],
+      "spice_hz": 4.780581434844218,
+      "spice_peak": 0.023745096335129168,
+      "spice_trough": 0.002882507848433879,
+      "baseline": {
+        "frequency_hz": 5.220228384991847,
+        "frequency_percent": 9.19651628446645,
+        "peak_db": 0.37976016200392565,
+        "trough_db": 0.8526494051827803,
+        "trough_percent_peak": 1.252112484066249,
+        "envelope_percent": 5.4947461090585685
+      },
+      "preview": {
+        "frequency_hz": 4.779448372000405,
+        "frequency_percent": 0.023701360582517594,
+        "peak_db": 0.056536187483847616,
+        "trough_db": 0.2669937030254036,
+        "trough_percent_peak": 0.3674730802301312,
+        "envelope_percent": 0.6389010324605251
+      }
+    },
+    {
+      "controls": [
+        0.73,
+        0.43,
+        0.57,
+        907
+      ],
+      "spice_hz": 6.948504758515838,
+      "spice_peak": 0.01918802183473395,
+      "spice_trough": 0.015189254001515953,
+      "baseline": {
+        "frequency_hz": 7.593735168486002,
+        "frequency_percent": 9.285888581703738,
+        "peak_db": 1.749263966437312,
+        "trough_db": 0.5910908161608037,
+        "trough_percent_peak": 5.574516615706564,
+        "envelope_percent": 18.81383017734466
+      },
+      "preview": {
+        "frequency_hz": 6.9484655471916605,
+        "frequency_percent": 0.0005643131226196196,
+        "peak_db": 0.026826700882087166,
+        "trough_db": 0.01638537231677497,
+        "trough_percent_peak": 0.14947134637177403,
+        "envelope_percent": 0.25832150665288556
+      }
+    },
+    {
+      "controls": [
+        0.91,
+        1.0,
+        1.0,
+        1259
+      ],
+      "spice_hz": 10.025379012147608,
+      "spice_peak": 0.023888488111610175,
+      "spice_trough": 0.002953086281645258,
+      "baseline": {
+        "frequency_hz": 10.991527364323327,
+        "frequency_percent": 9.637025702520074,
+        "peak_db": 0.351541344233275,
+        "trough_db": 2.0011444926971804,
+        "trough_percent_peak": 3.202877358682758,
+        "envelope_percent": 5.393543924236456
+      },
+      "preview": {
+        "frequency_hz": 10.027156883225404,
+        "frequency_percent": 0.017733704388045446,
+        "peak_db": 0.07242371569773644,
+        "trough_db": 0.16369492620321813,
+        "trough_percent_peak": 0.23079289623421495,
+        "envelope_percent": 0.8001439716648426
+      }
+    }
+  ],
+  "ac": {
+    "baseline": {
+      "max_db": 3.1617756215277377,
+      "max_deg": 10.469721688386976
+    },
+    "preview": {
+      "max_db": 0.010000876236943552,
+      "max_deg": 1.5447611312241556
+    }
+  },
+  "sensitivity": {
+    "clock_hz_step_nominal_half_sensitive": [
+      4.779428000027474,
+      4.779052012175671,
+      4.73878226914731
+    ],
+    "control_volts_step_nominal_half_sensitive": [
+      [
+        0.11990291975274747,
+        0.9910761381409294
+      ],
+      [
+        0.1199697405041995,
+        0.9910753131093033
+      ],
+      [
+        0.06514464124049191,
+        0.9375582878149915
+      ]
+    ],
+    "load_change_db": [
+      -1.254261148528126,
+      -1.187362532447376,
+      -1.1862086502204408
+    ]
+  }
+}

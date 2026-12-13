@@ -1,0 +1,95 @@
+{
+  "section_holdout": {
+    "baseline": {
+      "max_db": 3.6532176445552005,
+      "max_deg": 14.39956292197455
+    },
+    "candidate": {
+      "max_db": 0.07387581436201118,
+      "max_deg": 1.2208575432205266
+    }
+  },
+  "compiled_section_holdout_48k_host_internal_96k": {
+    "max_db": 0.07385190535147898,
+    "max_deg": 1.2857899410303109
+  },
+  "full_chain_holdout": {
+    "baseline": [
+      {
+        "probe": "holdout_weak",
+        "abs_h1_error_db": 6.181703775427579,
+        "max_prominent_odd_error_db": 8.229580231710521
+      },
+      {
+        "probe": "holdout_mid",
+        "abs_h1_error_db": 3.6955432689699084,
+        "max_prominent_odd_error_db": 7.233362897173924
+      },
+      {
+        "probe": "holdout_hot",
+        "abs_h1_error_db": 3.698721842062472,
+        "max_prominent_odd_error_db": 8.295670627589715
+      },
+      {
+        "probe": "holdout_bright",
+        "abs_h1_error_db": 0.26900633519406014,
+        "max_prominent_odd_error_db": 5.015329958009154
+      }
+    ],
+    "candidate": [
+      {
+        "probe": "holdout_weak",
+        "abs_h1_error_db": 9.115202157995938,
+        "max_prominent_odd_error_db": 0.0805737294711193
+      },
+      {
+        "probe": "holdout_mid",
+        "abs_h1_error_db": 5.463345507434264,
+        "max_prominent_odd_error_db": 6.24912427260117
+      },
+      {
+        "probe": "holdout_hot",
+        "abs_h1_error_db": 5.2807721655488,
+        "max_prominent_odd_error_db": 7.691193698878777
+      },
+      {
+        "probe": "holdout_bright",
+        "abs_h1_error_db": 2.226260744984099,
+        "max_prominent_odd_error_db": 3.7289205799573963
+      }
+    ]
+  },
+  "sensitivity_delta_db": {
+    "half_step": [
+      -4.821306084901167e-05,
+      -5.378345491635628e-05,
+      -5.9224760780907104e-05,
+      0.0005534213377060837,
+      -4.9146871493377375e-05
+    ],
+    "low_beta_low_is": [
+      0.08761707959055665,
+      1.1128085998376847,
+      0.252286724191519,
+      0.8213052723386483,
+      0.3468593545977363
+    ],
+    "high_beta_high_is": [
+      -0.5215934618199465,
+      -1.6054173907698654,
+      -0.5820769553680059,
+      -1.478564264415958,
+      -0.7040216867720765
+    ]
+  },
+  "alias_probe": {
+    "baseline": {
+      "48k_dbc": -17.30929946899414,
+      "192k_dbc": -41.15919494628906
+    },
+    "candidate": {
+      "48k_dbc": -17.123760223388672,
+      "192k_dbc": -41.12260437011719
+    }
+  }
+}

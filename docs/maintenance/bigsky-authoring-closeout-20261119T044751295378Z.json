@@ -1,0 +1,1988 @@
+{
+  "archive": "archives/bigsky-authoring-closeout.zip",
+  "archive_bytes": 3034412484,
+  "archived_paths": 330,
+  "removed": [
+    {
+      "file": "build/bigsky-acceptance-listening/engine/00_BLOOM.f32",
+      "bytes": 13824000,
+      "sha256": "f9e658bec3e0aabec48aefb800546eacfc71109d53f4db2cddf1514db425fb10",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/01_CLOUD.f32",
+      "bytes": 13824000,
+      "sha256": "c0f29ca40791b4ea4b2412224234982c36ea7f4ee5afbb1aca879c39f0babfa0",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/02_CHORALE.f32",
+      "bytes": 13824000,
+      "sha256": "74d8b43b128eaffc3e2a56a5bfcddab15181065d48135127f878fc27a1a107b5",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/03_SHIMMER.f32",
+      "bytes": 13824000,
+      "sha256": "160d66ef48c91c0322b0cc9834798c0f24d3f91967009e4fc718b4d7990a9f2a",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/04_MAGNETO.f32",
+      "bytes": 13824000,
+      "sha256": "a575021a671f47c549a500694f8937b99c3965cc1aff6df5469ec1fe0b3b5725",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/05_NONLINEAR.f32",
+      "bytes": 13824000,
+      "sha256": "4640aecfd4b1bee8aa9c427663e1b1071750ef2410044363d988b699cbb240c5",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/06_REFLECTIONS.f32",
+      "bytes": 13824000,
+      "sha256": "66a3cabce1ee12d35743122023b643e8f378fa904b9894bebd15bfb6b6c4859e",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/07_ROOM.f32",
+      "bytes": 13824000,
+      "sha256": "8538680b446de4e720dbb781ed1189be33535768c3e84e4a3e73ca8a5f15f3e5",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/08_HALL.f32",
+      "bytes": 13824000,
+      "sha256": "d7befc0d62c4a61dd607d7b22c5c3cd23bb38b58a8cb507fc25138ee55468eee",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/09_PLATE.f32",
+      "bytes": 13824000,
+      "sha256": "1fe79d6b45fe1a668521e1b2521d6556714c17d5f53fea8ddb53be5c2848e9f8",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/10_SPRING.f32",
+      "bytes": 13824000,
+      "sha256": "040cf3f1f4eb722a54a595b02fe2ef8d4cf1b72dc1cd2ff910b96678df730885",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/engine/11_SWELL.f32",
+      "bytes": 13824000,
+      "sha256": "27ac42a1a31b0faee84eb3d35f90683e9ea3f4f996fd7471dc93fc0e3c0bbcef",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/00_BLOOM.wav",
+      "bytes": 13824104,
+      "sha256": "c82cee75041320ce41431c1f99595c9610897f7d560f02d0cf594c5fb65245a4",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/01_CLOUD.wav",
+      "bytes": 13824104,
+      "sha256": "f766373a0686677422be2bb3a08443a8f48ec64e5ece23eacf8ad192d1bcc32a",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/02_CHORALE.wav",
+      "bytes": 13824104,
+      "sha256": "f74082a06db1143ee2434406537eb6776e07d0d7ddf050b0e73149e143ac1532",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/03_SHIMMER.wav",
+      "bytes": 13824104,
+      "sha256": "a108abb44a8769d3af0ae94a10c17d3e53e247709ac1d75e7331ecdbcfb09ecf",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/04_MAGNETO.wav",
+      "bytes": 13824104,
+      "sha256": "48d23e144ab767c65219aabfe67389209504358e01e9b0f7fdef303421f4646d",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/05_NONLINEAR.wav",
+      "bytes": 13824104,
+      "sha256": "f9d5b6f1fc32628c179bee748de187aaf5c4f3dd5c72c6f28ac4753a55c6b33f",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/06_REFLECTIONS.wav",
+      "bytes": 13824104,
+      "sha256": "3ae2e776df4f4687f625526df4179da14b72337ca46bcbcf6aa3b2d229eb7664",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/07_ROOM.wav",
+      "bytes": 13824104,
+      "sha256": "7dc20a0fd33377023ba5b7405cc70bdcab0ce7b71dc8bc46c6add112715f6fbf",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/08_HALL.wav",
+      "bytes": 13824104,
+      "sha256": "e804124e1d300ec75141477b50560901584d3569a47879ce631778671a0701a3",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/09_PLATE.wav",
+      "bytes": 13824104,
+      "sha256": "1c7eb5ca219fa09cfbc7f25bc4e83a7bde171ed7e6db8531ad973ae6355e8d7f",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/10_SPRING.wav",
+      "bytes": 13824104,
+      "sha256": "29caba6cd726171161365148785a826a8471ef73bd4c115fd068d0567f4251a3",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-acceptance-listening/source/11_SWELL.wav",
+      "bytes": 13824104,
+      "sha256": "2f3d5a311b801801ea490573f002dcc8157350be2408a4175e5cfeec7e237c44",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/bigsky-adaptive-20261119/magneto-low/input.wav",
+      "bytes": 9216044,
+      "sha256": "17cb1975e440116b95ce6d52982bf5f86a11f0ea7968aac0367b5cb905f6089d",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/bigsky-adaptive-20261119/magneto-low/source/low_0.wav",
+      "bytes": 9216104,
+      "sha256": "8952e5525ace355c674b92b74f9032c4ed9befbfd696283447f394419ac4ca71",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-adaptive-20261119/magneto-low/source/low_1.wav",
+      "bytes": 9216104,
+      "sha256": "35a0e7e3cadc02c202780896ca2a556a1595130d15073892b1c2a77c1e82eb8f",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-adaptive-20261119/magneto-low/source/low_2.wav",
+      "bytes": 9216104,
+      "sha256": "fd1ea449c7de00d687e1c4de8f48ba520384044a734eabc757030ba567b2b854",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-extended-tails/t05_d1_t0_s2.wav",
+      "bytes": 109059688,
+      "sha256": "3a093e7bf5c5c8da3553db8498810dfa8d367f2382844260aca61ba67dc5de3b",
+      "stored_bytes": 109059688
+    },
+    {
+      "file": "build/bigsky-extended-tails/t05_d1_t1_s2.wav",
+      "bytes": 109059688,
+      "sha256": "8850247849baa5c9968979fd937c7e99c56e1d2bbcd9a0e48cc305a201578a20",
+      "stored_bytes": 109059688
+    },
+    {
+      "file": "build/bigsky-extended-tails/t05_d1_t2_s2.wav",
+      "bytes": 109059688,
+      "sha256": "a437889679ff3a91ff2311b1f837e9359115d45598026d6d7ec6b2e8b55e0518",
+      "stored_bytes": 109059688
+    },
+    {
+      "file": "build/bigsky-extended-tails/t09_d2_t0_s0.wav",
+      "bytes": 98303592,
+      "sha256": "b846d2f4286472e746575df29e2222c7d43e65a3440afa0055f3c21e1a07b61d",
+      "stored_bytes": 98303592
+    },
+    {
+      "file": "build/bigsky-independent-reference/input.f32",
+      "bytes": 9216000,
+      "sha256": "0ab4ff35898b26c8cceab5ddac73cb7c330850cfc00b8c2a6dde8bc660dd961b",
+      "stored_bytes": 9216000
+    },
+    {
+      "file": "build/bigsky-independent-reference/input.wav",
+      "bytes": 9216044,
+      "sha256": "e3370b4588b43e9f4ac9029c6d6092e6a7a7b89dd5e00e7cdb241de784f1404d",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/0.wav",
+      "bytes": 9216104,
+      "sha256": "ae7c2bba685757d36d4f31b43027e903740f24eac450c3e9a53495c2d8347cd2",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/1.wav",
+      "bytes": 9216104,
+      "sha256": "3b9bb1300b55185aedc5d952125c541f2cd2be4294ade035f01dfda526070dfc",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/10.wav",
+      "bytes": 9216104,
+      "sha256": "ea82167c35d2481bff67b47d68e9ecc872e7c9ef46d5b70ddabf1e55a75ad6ff",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/11.wav",
+      "bytes": 9216104,
+      "sha256": "518da81322ca4b92d996a25364a60998190c4f5a8c7cc8cdbb90a98d49ff36d5",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/2.wav",
+      "bytes": 9216104,
+      "sha256": "45e802bfec16bbef5a0090a43060de22d12543bb7b75b1b2ff2b5a95387642da",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/3.wav",
+      "bytes": 9216104,
+      "sha256": "757aff12c3bed72e68053931edc10a6a2d4d1b3d565ef02209a3f199a17be762",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/4.wav",
+      "bytes": 9216104,
+      "sha256": "79d72e055361ee3c9a9979c7ddf6fc380cce16c101b00e508872ddbba7a55cdb",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/5.wav",
+      "bytes": 9216104,
+      "sha256": "3f366c0a462e68229fb469f9e5698f615ec39245dbc07c9fe61ed04951ce9fed",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/6.wav",
+      "bytes": 9216104,
+      "sha256": "2abc8d03f9951fabca7eddf5dcaa95bf2a1c786700fc4edd8af7d6d237f65cc1",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/7.wav",
+      "bytes": 9216104,
+      "sha256": "a2133edf9f679a87527617f9cf9daceabbcbbee252e627f4a6b5a9083e991ffc",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/8.wav",
+      "bytes": 9216104,
+      "sha256": "9458dcc78f3c5aeb2e706d8782dc934d3b174ae372e059a1cc075bed8d52f7a6",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-independent-reference/source/9.wav",
+      "bytes": 9216104,
+      "sha256": "98c16dc89082977af98867a20af15f17f3e62a4e35e8a9359a277859fd22d5f9",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/bigsky-ir-verification/00/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "ce1196dee27118bb8994bd05a826ae240390bc2294e1ba8f86db6b81e458bbb2",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/00/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "41242a3da43f1ed5bcbae1368d6a2cf29aa5b3cf17b3bebffd8493581a10c714",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/00/reference.wav",
+      "bytes": 7680104,
+      "sha256": "b090e51c071674ee45b0e394dd2232f358f17c7beab4c2adadd386c3145724da",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/00/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "ce1196dee27118bb8994bd05a826ae240390bc2294e1ba8f86db6b81e458bbb2",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/01/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "ad58af31e85269471866aad2646e56798f2946b67d789e2775f3e839649d2f22",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/01/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "4c7321e4e8c83cbdd8b3e78cefcaef97623e8b7292bc5eb03c8bfa566026eb4c",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/01/reference.wav",
+      "bytes": 7680104,
+      "sha256": "7be756f392b3acba1e1715728084544f4e6cc8f1a526925bc722ed27757777da",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/01/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "ad58af31e85269471866aad2646e56798f2946b67d789e2775f3e839649d2f22",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/02/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "880e1a341f7a88f261190570280e4448de70ddfcb0c3a3a9b4bf1b68d2d5bae5",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/02/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "5dccdc9d19a07ae6015c43995d64125906e2a434f8b1377375ef334330303c14",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/02/reference.wav",
+      "bytes": 7680104,
+      "sha256": "b52a30f27d27462a60bc3f76023d76554d38fcb52d25c1c9a5df323e98ce1cff",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/02/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "880e1a341f7a88f261190570280e4448de70ddfcb0c3a3a9b4bf1b68d2d5bae5",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/03/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "4442cd2428ffa89bf8a762471fcec4c732283cf2745fbab6d8881cb8cbf6d1fe",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/03/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "511be8a626aeb9144f45f68e009e4333a4497844617f9a4121afa26abcf13776",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/03/reference.wav",
+      "bytes": 7680104,
+      "sha256": "20a6ff6d8da489479743ca3bd197ed69ea7fd45708aebbda4569d0ff84acc294",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/03/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "4442cd2428ffa89bf8a762471fcec4c732283cf2745fbab6d8881cb8cbf6d1fe",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/04/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "03492e9e7f9481be4039ec809d08d4c1f7c7c4329c99d530b2a5a9afae479606",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/04/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "d8713a90f6d4d7e143aef2d4f7d79268c4e42c2be4ca7e6ae370786d9b0b5e16",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/04/reference.wav",
+      "bytes": 7680104,
+      "sha256": "789bd6147dac2f7560dc2eeddc8fcd8336398b43dbaf0c828b2e887084bf1bb0",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/04/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "03492e9e7f9481be4039ec809d08d4c1f7c7c4329c99d530b2a5a9afae479606",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/05/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "9f468fbc6a352c59330832032687a3a762270bd5331c51b566eca36ac845c5d9",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/05/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "290c76389877f3f0e7e189786fd41a9d497266d7a66c389395dfbcb72d423d0e",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/05/reference.wav",
+      "bytes": 7680104,
+      "sha256": "c9e4c496db6e23d08bfc49398505fd7da8156a0430c068bd29a54bc534ca73d8",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/05/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "9f468fbc6a352c59330832032687a3a762270bd5331c51b566eca36ac845c5d9",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/06/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "2051bb84a44767a8211f383218b1e16ce8e99507f7a9053b7b9d3fe8c844e661",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/06/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "8a1c8821dd953778d637f1b3f77c35e32c70defa6573d6299585a2351b068660",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/06/reference.wav",
+      "bytes": 7680104,
+      "sha256": "bb83825e6b44397aaf5293dbc9127ed12c07a438073eed774c832ae90ee2e34a",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/06/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "2051bb84a44767a8211f383218b1e16ce8e99507f7a9053b7b9d3fe8c844e661",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/07/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "706358874de8824969ef9106235426f689a3d5d2f5196def7195832992f5bd68",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/07/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "c96a4cc0c1ed4b2bc67101dc9b372b3dfb8590ff93b572c58447091d1b96a806",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/07/reference.wav",
+      "bytes": 7680104,
+      "sha256": "8b93234fb1afbc7db82cc86a2aa0ad383e59652f7714d11f7797b9dd98f467f0",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/07/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "706358874de8824969ef9106235426f689a3d5d2f5196def7195832992f5bd68",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/08/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "157fce9b98d9ade658b97904897e6fa53f24bbb592b55e4e56dd49203b3fdd24",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/08/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "56ed6c0152962141c0e2f6d8228bf23a306933fa2014201f8a2e7c1afcf2463a",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/08/reference.wav",
+      "bytes": 7680104,
+      "sha256": "257b6a623b4486836184322644a1be191a198e131a69aa5fb48ac92067d4865d",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/08/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "157fce9b98d9ade658b97904897e6fa53f24bbb592b55e4e56dd49203b3fdd24",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/09/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "2a2303c90311a215aafacc77adac730883689345b3598f1d65617836ec3f4d9a",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/09/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "0881fe81844b5c8eea9df68dfd094c7dd2e4a5fb785045d37016138e6908292d",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/09/reference.wav",
+      "bytes": 7680104,
+      "sha256": "be678190c04e4db4a50888a0829516d09088975151013efe3cdbc4883c46502e",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/09/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "2a2303c90311a215aafacc77adac730883689345b3598f1d65617836ec3f4d9a",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/10/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "dcc0bfef88627186aef84f63c1c10d40d234a1f6ab3847efcadc2e805e269b1d",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/10/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "b72a9bd7fb39a5804170f4f8922bb67bf48b288971bb331b8091a7438b363be8",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/10/reference.wav",
+      "bytes": 7680104,
+      "sha256": "e83e9e0e500b234def0c60e64a9e1d5fdcd6668ada7e522cc1a1ff8bd697f094",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/10/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "dcc0bfef88627186aef84f63c1c10d40d234a1f6ab3847efcadc2e805e269b1d",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/11/impulse.wav",
+      "bytes": 7680104,
+      "sha256": "a36bcfacc70989191949bd3f43e69697a226e002b3e036d6c35825185288bb97",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/11/prediction.wav",
+      "bytes": 7680044,
+      "sha256": "b7fef37a946968b7152097e7fbd2db9d2e142381c7da685b37fdbc66b36d4603",
+      "stored_bytes": 7680044
+    },
+    {
+      "file": "build/bigsky-ir-verification/11/reference.wav",
+      "bytes": 7680104,
+      "sha256": "cb5cce1e15632c42415bbf2077987c59d5b5f23aaa744a1d7588e1f56bfd66b2",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/11/repeat.wav",
+      "bytes": 7680104,
+      "sha256": "a36bcfacc70989191949bd3f43e69697a226e002b3e036d6c35825185288bb97",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-ir-verification/input.wav",
+      "bytes": 7680104,
+      "sha256": "8582962612e1fd5c33a6b5f2e6006efa8bcd84c8e819daa545a8e977897cb331",
+      "stored_bytes": 7680104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/input.f32",
+      "bytes": 12288000,
+      "sha256": "0317130932f030cc9134271962f0e41def8b57d544f64b67f513eb21b1879042",
+      "stored_bytes": 12288000
+    },
+    {
+      "file": "build/bigsky-mod-calibration/input.wav",
+      "bytes": 12288044,
+      "sha256": "572a5f0cbb87fc1652a8847f3ad55503e8fa9dd07c8fd4a881b9f2779124a5c9",
+      "stored_bytes": 12288044
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t00_m0.wav",
+      "bytes": 12288104,
+      "sha256": "3b932a2a2e4a9399d0a2cd9c4bdaf87b5149488874e0b1016d94922ef2c893d7",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t00_m1.wav",
+      "bytes": 12288104,
+      "sha256": "4b4cdcf598d800ed467b437a58c087391db1a3fa0de870b93456cc4003f4e640",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t00_m2.wav",
+      "bytes": 12288104,
+      "sha256": "33f8c57b3221e0714c5c0749b76244827a1c80b9efb0b461269d4e40a2240f6e",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t01_m0.wav",
+      "bytes": 12288104,
+      "sha256": "4d29e3b11be6a247039e574b6e7f3e71d6fa0842ffc278b8351405c658aa884d",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t01_m1.wav",
+      "bytes": 12288104,
+      "sha256": "67f2af8f497b2c9e3a147541289d2dac061e5d9690d87ed7ac1b6608d165fb52",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t01_m2.wav",
+      "bytes": 12288104,
+      "sha256": "c83f91cb8ec071fe89166f1d8a550c1f3ff408bbc254f215530d06cd9f0208bf",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t02_m0.wav",
+      "bytes": 12288104,
+      "sha256": "de109661a01fe46984188325966b938fb1ec60a99bf26c9010214c77c8994a4a",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t02_m1.wav",
+      "bytes": 12288104,
+      "sha256": "cbad05a2b61db791a4e5483ee863e9f9e5549576f4e1deeb15e31ea6e392cbdd",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t02_m2.wav",
+      "bytes": 12288104,
+      "sha256": "6d68c61d76197a75270e602ab52b6cba7a4f5214035d824e6424cbbce203348a",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t03_m0.wav",
+      "bytes": 12288104,
+      "sha256": "c25774c6c7d8fb28033df75e205f96362ed4b4da10744bdc5cb99399aa19c338",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t03_m1.wav",
+      "bytes": 12288104,
+      "sha256": "99252620aadc8e2537cf534c7536dc603c15731b035beac35167482fc0b2ec50",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t03_m2.wav",
+      "bytes": 12288104,
+      "sha256": "713b97f202b6f6ee62eee7fc7601ec5c537153a1f1187d7b2adaa84d34be7ca2",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t04_m0.wav",
+      "bytes": 12288104,
+      "sha256": "23290ca29f281331b3871ec974dee9c06a2aded1a6dd6674e528cd4c37233804",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t04_m1.wav",
+      "bytes": 12288104,
+      "sha256": "309ae59c0bf8abb8e0be0099e78878eb301446c3421765074b02bfd5d60ef9d4",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t04_m2.wav",
+      "bytes": 12288104,
+      "sha256": "a03afcb6eb7f0908c404a9591e6b03aba8c48e3384f4f2d892e1736a62c8ff2c",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t05_m0.wav",
+      "bytes": 12288104,
+      "sha256": "447415a52e2419526814670324349c6ebaaf9099bd920abfaf4f1caa91f39a2b",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t05_m1.wav",
+      "bytes": 12288104,
+      "sha256": "fc70f8381ec86ef6954b4319084c6619d033c70206d1a4bfc5352cba983df20c",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t05_m2.wav",
+      "bytes": 12288104,
+      "sha256": "64fbc9e859f7e0c2f0553a74e8dcc1f4d76fae138d58f4a4ee3a0d68d4a73327",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t06_m0.wav",
+      "bytes": 12288104,
+      "sha256": "41ab72cf2ca8e26d7a3236592821559a0e4e381f6f3bafbfe0eb8475b1f7bafc",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t06_m1.wav",
+      "bytes": 12288104,
+      "sha256": "5dbdd0242d539bd58dbfa8f2ba83eaf27570d0c67283500c3cdad91d2d60bf9c",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t06_m2.wav",
+      "bytes": 12288104,
+      "sha256": "ab7a90677ed53d979e7c8c1f31571e203b1a73cc8e8047c1c861a6944e13a04f",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t07_m0.wav",
+      "bytes": 12288104,
+      "sha256": "3ebf0d888d8216ff5a2208a55f130e2fbb9d06f92f364a42e8e1eb1ef2351868",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t07_m1.wav",
+      "bytes": 12288104,
+      "sha256": "a7b41107a6bffe211e26043bfda58ce29f075710873d2b357e55f59894d8c0a1",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t07_m2.wav",
+      "bytes": 12288104,
+      "sha256": "1877525b505a313f64fee07a2afe09c1a1f76f0402ea3815027762e1f4cf4ffe",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t08_m0.wav",
+      "bytes": 12288104,
+      "sha256": "894e5ecfe2478d13c175aaf248ac7877793989eda3f1352d63f6a8f764d14c11",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t08_m1.wav",
+      "bytes": 12288104,
+      "sha256": "3c16dc1b89f0d6f75bd0bb5ccd76698baeccbeef0164780f048e608374ac4da8",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t08_m2.wav",
+      "bytes": 12288104,
+      "sha256": "283727308b59ff46fcb51ebf845c1c1eaacb4011fbbe366c184286ee37c67d95",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t09_m0.wav",
+      "bytes": 12288104,
+      "sha256": "ac1dcad1b768dac73f9d3d1ae7daab3c25c40310b9d8dfe65fe531de1dde0b33",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t09_m1.wav",
+      "bytes": 12288104,
+      "sha256": "eb680b47c2c9b7177fb515f1b3c0e7170ec0eeaf40805dacf15546280a777921",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t09_m2.wav",
+      "bytes": 12288104,
+      "sha256": "d98fcf55db8145cd8f38c0467ceed2191e76ad83683904171a336377d1e4ea65",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t10_m0.wav",
+      "bytes": 12288104,
+      "sha256": "b12431fbb9573158ea01e718ca3c4d75f4fcf19e33951a5f968cc7c704e3f2b0",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t10_m1.wav",
+      "bytes": 12288104,
+      "sha256": "41caa667ab416d5c9420bc7a14198e43822a121ff57f05ef34387aa1077045ca",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t10_m2.wav",
+      "bytes": 12288104,
+      "sha256": "6e3844abe13064056748614a958106114188593673688cb249c72ed6cce1f4ea",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t11_m0.wav",
+      "bytes": 12288104,
+      "sha256": "fd18b884150f67b2af3e510406b58c5981a0a177ceb40f9110f8751f307bcc59",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t11_m1.wav",
+      "bytes": 12288104,
+      "sha256": "ece060e76c6450fe34725c933f2b7f287248cd574a65584fb8b5e224b9d07bd4",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-calibration/source/t11_m2.wav",
+      "bytes": 12288104,
+      "sha256": "fb1d6fcc35e02acec663901b9bd206f163ea6171cd427a378e4dfff3c5f44f4f",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/input.f32",
+      "bytes": 12288000,
+      "sha256": "653e551f2f1cff98386dfba2dfede1a0d0b10282528f4da8dbb382b3d22a97d0",
+      "stored_bytes": 12288000
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/input.wav",
+      "bytes": 12288044,
+      "sha256": "16c161e43c83e3374ceb952a45304a262bce443ae50b047b7b593801c2a74991",
+      "stored_bytes": 12288044
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t01_m0.wav",
+      "bytes": 12288104,
+      "sha256": "090c60e1d8df4116a94b274c47cb0f86dcc1012320cc79cfa133df22c09f38a2",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t01_m100.wav",
+      "bytes": 12288104,
+      "sha256": "f451a7098d866055883b6f092440abd6ffb954a11b029bb177c70cfdf98ee616",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t01_m25.wav",
+      "bytes": 12288104,
+      "sha256": "3445601a447056f75556705a609581015d3d2a0924e5a57b95b399569c9841d6",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t01_m50.wav",
+      "bytes": 12288104,
+      "sha256": "620b0514933a036cf1414644c41d8a1b2787b94c78cff788e7b4765710bd023b",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t01_m75.wav",
+      "bytes": 12288104,
+      "sha256": "173a492d83f2bcc2b07c806c5af7eab3500e19831819eff985197b6476e6d9aa",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t06_m0.wav",
+      "bytes": 12288104,
+      "sha256": "b478089eb12ab6174a6feb03c284f44c08623acf9e2d4983f5dd47d5bcfdf47d",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t06_m100.wav",
+      "bytes": 12288104,
+      "sha256": "d0f3e4f0cb9d539deb323bfe6aae14ce13e6d7179e976f9a739fcd64180ce391",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t06_m25.wav",
+      "bytes": 12288104,
+      "sha256": "6e23fe0260a1ec0f725e74b6c19af239bf64ce40e71170825bd78772bd98bb23",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t06_m50.wav",
+      "bytes": 12288104,
+      "sha256": "ecac4c6f1bbe208c0f9c1cdce2b523d0ec87acae66825774c0631a9c82fcd004",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t06_m75.wav",
+      "bytes": 12288104,
+      "sha256": "384a3a8bafb0363337845de494401bb982445ecff357c2c14a887b624c161ce3",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t07_m0.wav",
+      "bytes": 12288104,
+      "sha256": "21386379c460a42b8c14e943f2657e83505c5820d1764ac397fae61b2aa241b2",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t07_m100.wav",
+      "bytes": 12288104,
+      "sha256": "60e80624f52147053e95ad106f9c74c2e0336fbedd711c857bf127697ddb84ab",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t07_m25.wav",
+      "bytes": 12288104,
+      "sha256": "f4ae9cb961bf6a9dc1d9fff726f8ef0f73a73bae42d2fdd325dd8bb7cddd3b5b",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t07_m50.wav",
+      "bytes": 12288104,
+      "sha256": "4829e07f3536bc2c712fc5e8e451f296442aa39f02962ec572e95d8bb6d270b0",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t07_m75.wav",
+      "bytes": 12288104,
+      "sha256": "2b6a38a5434316672eb407d81dd847e7765de587c53806214045f036c142d593",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t08_m0.wav",
+      "bytes": 12288104,
+      "sha256": "04926bc47a414bb7f8c7f77055a68cbc8d9cb9fff3845067b4846e84d3678948",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t08_m100.wav",
+      "bytes": 12288104,
+      "sha256": "2a5e4daff2c93e53272d44d16d2810c3c55af3aa0f913f65069152b41342f8ed",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t08_m25.wav",
+      "bytes": 12288104,
+      "sha256": "f81b22994d6fdc66c39b6ad5bc1aeca3129b8d4e3dc1be4655e27be248f4f64e",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t08_m50.wav",
+      "bytes": 12288104,
+      "sha256": "7f6100fe9997e52a86a92d6a95d50971100bc67c2c15266ed557d2ea910e8f46",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t08_m75.wav",
+      "bytes": 12288104,
+      "sha256": "75c7648fcbc275acbd2792367b0c0b6c986b097d19d714373a8b9720d8aafa0c",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t09_m0.wav",
+      "bytes": 12288104,
+      "sha256": "41755a0fbc524123a6a035c4110ae10072dae2db1f2ac8edcb860f9c882b4b9d",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t09_m100.wav",
+      "bytes": 12288104,
+      "sha256": "ec6fd1890cbfb8f26e46fd12606edce2f5c95f353b98ffa50049a0d2958df523",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t09_m25.wav",
+      "bytes": 12288104,
+      "sha256": "e5f823bd0851c982a3adc938f9ea8ab647f326435746047f98798d7c905ce78d",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t09_m50.wav",
+      "bytes": 12288104,
+      "sha256": "a7270a421edc3d9a03f4ce9c4110b46f7cfe7309e1a7e485be6a184e22884da3",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t09_m75.wav",
+      "bytes": 12288104,
+      "sha256": "0a5d547a1f393dda97eb1ba267e8a9028463bbb8e15e918b592e1de049090af8",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t10_m0.wav",
+      "bytes": 12288104,
+      "sha256": "dab0ab1c184129a7ac0c71d61dc3b72e913ad30fbcb43a313891a57e7380ea02",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t10_m100.wav",
+      "bytes": 12288104,
+      "sha256": "d30dc364db5b97ba21704defda4d13a517b484ac6d6d459e3b1b435e383bfb81",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t10_m25.wav",
+      "bytes": 12288104,
+      "sha256": "8360d879a36e5167cafcc7adaf602f7b9356cc4a4a5a21835338553c016ea3d3",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t10_m50.wav",
+      "bytes": 12288104,
+      "sha256": "b18ec35bad519c505738577c65558f969977d58f27f627862361184b652e9edd",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-mod-unseen-check/source/t10_m75.wav",
+      "bytes": 12288104,
+      "sha256": "fcd152d0ad9a5ebfc6f529fb9c9989763df9e9fc1bd3ac708600b32cbede9d83",
+      "stored_bytes": 12288104
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t00_p0.wav",
+      "bytes": 5381736,
+      "sha256": "34a661612f283e383f77be097fb8588cdc96fbdb011f71b0be692009b175cbb6",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t00_p1.wav",
+      "bytes": 5381736,
+      "sha256": "d3a7e475dc1a22e62101fcb96e51bd44edd571dae398615556522079345ce6f2",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t00_p2.wav",
+      "bytes": 5381736,
+      "sha256": "2dea42a7ce994387cefd9a7b0c3f5eea9b426bf4caa237a86db752ce5cf0ceb4",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t01_p0.wav",
+      "bytes": 6913640,
+      "sha256": "2eb8b087fae923662c62900ceb3fe5bca7dc539d714dab307e7c20283df60fe1",
+      "stored_bytes": 6913640
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t01_p1.wav",
+      "bytes": 6913640,
+      "sha256": "063b3a55e68c102f4dba5f8e9d9d52921649681a6b4258c0ad2c195630c6aec7",
+      "stored_bytes": 6913640
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t01_p2.wav",
+      "bytes": 7683688,
+      "sha256": "f08886ea4e3c2a93a87f6f57c6cebcfe686cd79d696a7bc9d635272a25705931",
+      "stored_bytes": 7683688
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t02_p0.wav",
+      "bytes": 5381736,
+      "sha256": "bdb11ae6b8505b32e3636530dac6d5e9396fe86352c4e54164b5635b6469afaa",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t02_p1.wav",
+      "bytes": 5381736,
+      "sha256": "6d10e37c6ec0a37dba046ab224ebd4e0bed5f446dc5ac033cd925038967e41e1",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t02_p2.wav",
+      "bytes": 5381736,
+      "sha256": "d142bd9df9eac4d218857ef252f590b01417de478bcb00fa84a01def19431b44",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t03_p0.wav",
+      "bytes": 5381736,
+      "sha256": "8655c9e42cff9bb4ee422493153cf3ba526301ab94c7825e3d2d32baaa43b5e8",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t03_p1.wav",
+      "bytes": 5381736,
+      "sha256": "fef67db6cf28675eb8c8cdfac58fe9e72f5cff0ab441575a2f530ea8f1be8a48",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t03_p2.wav",
+      "bytes": 5381736,
+      "sha256": "3cdc4afc75ab7fc4dde3e0326b2b3e0cc58723909bb7f06f62c97c8f7cfaab55",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t06_p0.wav",
+      "bytes": 5381736,
+      "sha256": "a79c952db1bf4551ebcac15b8eb45e871101d8428a4a8a7db22923e404413b6e",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t06_p1.wav",
+      "bytes": 5381736,
+      "sha256": "aec7cb689a219dab3f4b0691d41a0dbf0bbe7407f7ad39d146c10bc9e04c8865",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t06_p2.wav",
+      "bytes": 5381736,
+      "sha256": "f9051c01033f529d55b411d4aa1a5256edf2a00fc185bfee83ea5b46b4ed5c4b",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t07_p0.wav",
+      "bytes": 5381736,
+      "sha256": "f90cc43f729d2443c2b88b0aa06e38020ca3562dcdd90a67375969b8ba2fdba3",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t07_p1.wav",
+      "bytes": 5381736,
+      "sha256": "07ef6dcc4dea4d6d0e6d0681c34fb178dbb5c2b67a281037f43d00a14423c253",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t07_p2.wav",
+      "bytes": 5381736,
+      "sha256": "60253e46cecb2e81ec9ae96696de823363a9ddf84d45657b7c35839e42136e2e",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t08_p0.wav",
+      "bytes": 5381736,
+      "sha256": "862723049044e9d35784f5f3153f83ed495a35fdfd1f2be0619333dee578d540",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t08_p1.wav",
+      "bytes": 5381736,
+      "sha256": "20a55424247a263aa5235ee747bf17787ba20096daf5e3092cdf829b2f66108f",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t08_p2.wav",
+      "bytes": 5381736,
+      "sha256": "9a8602a2e42e4117f822cb1156da6ebf90f33661c904cdfc196667c4b33c7663",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t09_p0.wav",
+      "bytes": 5381736,
+      "sha256": "e765756e77d616a42a87640ce5ff6c7f9bb648399f1f3d516fdd48d0bb805406",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t09_p1.wav",
+      "bytes": 5381736,
+      "sha256": "1e7732098a72f8b37afd4ed9d0aa01346976bd4697aeaa32591edd57d45e4806",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t09_p2.wav",
+      "bytes": 5381736,
+      "sha256": "01d4bbd600792889ac50f6e7dea6fb30472658f40f760c1f13e769fa5552bab2",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t10_p0.wav",
+      "bytes": 5381736,
+      "sha256": "ba063e735d6d367895700af2623cbb2e4a9afae039e3b0a1463c5b6f93a215a6",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t10_p1.wav",
+      "bytes": 5381736,
+      "sha256": "1bd22cbcecfb8c8121437fb77ab8e90665b30c042d71b814dd070244a40ec48a",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t10_p2.wav",
+      "bytes": 5381736,
+      "sha256": "3acccd4fef8069c9e520824f7b9021cd5609582921ab08a1bf4acd823052f5ab",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t11_p0.wav",
+      "bytes": 5381736,
+      "sha256": "7af3dbc0bcd7e581350e182db573053c4f087f2e8c41497ce7b30a4dfb229381",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t11_p1.wav",
+      "bytes": 5381736,
+      "sha256": "0da083f1d66cb6d7e26a376e88aec3076cd976fc16aae9084e292a50ca792a9d",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-predelay-capture/cal_t11_p2.wav",
+      "bytes": 5381736,
+      "sha256": "7277bd0617baab9dce1a047d34070e230f1698bf78dade00c005f8fa1e67e6ac",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/bigsky-swell-attack-calibration/input.f32",
+      "bytes": 16896000,
+      "sha256": "5cb6728b2e4db1a69881fccf2eea58e10c7c6f50947257632b8ca1a078ed445d",
+      "stored_bytes": 16896000
+    },
+    {
+      "file": "build/bigsky-swell-attack-calibration/input.wav",
+      "bytes": 16896044,
+      "sha256": "2ace72ca8571f9ad8e16b0e4d36da0caec29d27e2dfcb4685888243568e4ea54",
+      "stored_bytes": 16896044
+    },
+    {
+      "file": "build/bigsky-swell-attack-calibration/source/swell_antiphase.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-identified/swell_open_a006.wav",
+      "bytes": 6143592,
+      "sha256": "0614d02fddb10c5ccb5bb7d8281b5c47e52e991b411b1dff402bf08feae055ec",
+      "stored_bytes": 6143592
+    },
+    {
+      "file": "build/bigsky-swell-identified/swell_open_a012.wav",
+      "bytes": 6143592,
+      "sha256": "8db23986310134c8ac6f57713e4e1bcd65a563b03b63f4c94306db181e174514",
+      "stored_bytes": 6143592
+    },
+    {
+      "file": "build/bigsky-swell-mls/swell_mls_default.wav",
+      "bytes": 16777304,
+      "sha256": "c71497b85d149f65b6507ff0932cce731b5758a9da0b9d894a495b82c7446a56",
+      "stored_bytes": 16777304
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d0_t0_s0.wav",
+      "bytes": 16777244,
+      "sha256": "4623bdc245ef08944b930e420dc3da4fd77255327301674d115a4623773cc3a0",
+      "stored_bytes": 16777244
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d0_t1_s0.wav",
+      "bytes": 16777244,
+      "sha256": "5215ff0373a41f1ae89b81c01faa598fcdb204d4b6c51eb73f255875c633da72",
+      "stored_bytes": 16777244
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d0_t2_s0.wav",
+      "bytes": 16777244,
+      "sha256": "df3efdd44a34eb9197d0ab07790708cca950707458016ba10d57391eff2b4a07",
+      "stored_bytes": 16777244
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d1_t0_s0.wav",
+      "bytes": 33554460,
+      "sha256": "e575ce98a5b3784a7501556120642baaae9f11bcc7658216ff7747ff459190a9",
+      "stored_bytes": 33554460
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d1_t1_s0.wav",
+      "bytes": 33554460,
+      "sha256": "b7ed95e300cc3de16fe2984c7c80029302af4fe74851c5a3b0a98b71fb0d3006",
+      "stored_bytes": 33554460
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d1_t2_s0.wav",
+      "bytes": 33554460,
+      "sha256": "0b3099a048fe316dcc585281c00636ab31f3b60b53d7ad2096dbbfbc212d7e5c",
+      "stored_bytes": 33554460
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d2_t0_s0.wav",
+      "bytes": 67108892,
+      "sha256": "e932fc3987dc8e32f8e9f9dfa2a920247be93f67bbebef56a4e002debd1eab39",
+      "stored_bytes": 67108892
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d2_t1_s0.wav",
+      "bytes": 67108892,
+      "sha256": "0019048794d5e26c49690515b741909951b45c0eee565394aedbbed11a24e232",
+      "stored_bytes": 67108892
+    },
+    {
+      "file": "build/bigsky-swell-mls-derived/t11_d2_t2_s0.wav",
+      "bytes": 67108892,
+      "sha256": "72b38b173799f96cb672bd69a1b073a5532215fd3f2656ac0c3035f6d3ef0ac9",
+      "stored_bytes": 67108892
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d0_t0_s0.wav",
+      "bytes": 16777304,
+      "sha256": "692615bf9f8fb13f5c66fc10176d3be3be6751292aa6fabd5e1a01fb7ffb4363",
+      "stored_bytes": 16777304
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d0_t1_s0.wav",
+      "bytes": 16777304,
+      "sha256": "d12f2edb89e880fc0b1d7a30ce02fe92894be6554f3351813a2709f8f0afea9e",
+      "stored_bytes": 16777304
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d0_t2_s0.wav",
+      "bytes": 16777304,
+      "sha256": "8bd00547a6171949f93e782e87fea67370598e9466898ba2ba52e5fb3fe72d31",
+      "stored_bytes": 16777304
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d1_t0_s0.wav",
+      "bytes": 33554520,
+      "sha256": "71ea9b5970e84e26dd0e16f46041451ca71067e336f7418f04eb0cab09471b50",
+      "stored_bytes": 33554520
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d1_t1_s0.wav",
+      "bytes": 33554520,
+      "sha256": "cd28671f7cc8fe2cdf6a4dc47751e3eaa2c29d13d4175e23c6b8be6f59785b5f",
+      "stored_bytes": 33554520
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d1_t2_s0.wav",
+      "bytes": 33554520,
+      "sha256": "40d1a0d2e607600fde6efe6200f3582bb54f2d07bf04c7f78ada75003f93d5c4",
+      "stored_bytes": 33554520
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d2_t0_s0.wav",
+      "bytes": 67108952,
+      "sha256": "372cf78969de38a85b6b9c30d90b8384a3817331187840aa28a114e8151f7544",
+      "stored_bytes": 67108952
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d2_t1_s0.wav",
+      "bytes": 67108952,
+      "sha256": "4c5a5722e1ad0b28ae7cdfbe0fb1b457fecf23f6739e2b34c1d3bd87365db1ca",
+      "stored_bytes": 67108952
+    },
+    {
+      "file": "build/bigsky-swell-mls-grid/t11_d2_t2_s0.wav",
+      "bytes": 67108952,
+      "sha256": "258a3cd38a1efb09d582fbff1da2e0c7fccaf3b415323d99dd5af97dbfa10bbe",
+      "stored_bytes": 67108952
+    },
+    {
+      "file": "build/bigsky-swell-mls-predelay/swell_predelay_0.wav",
+      "bytes": 16777304,
+      "sha256": "650554ae0b650f5ddbf4de2909c6d58ec8de406d95f273b442485a2ed71e0539",
+      "stored_bytes": 16777304
+    },
+    {
+      "file": "build/bigsky-swell-mls-predelay/swell_predelay_1.wav",
+      "bytes": 16777304,
+      "sha256": "21f0bb558a3eb3482c6460ce7ab0b4f86f065c9e0ed9288709b43a1098d19efe",
+      "stored_bytes": 16777304
+    },
+    {
+      "file": "build/bigsky-swell-mls-predelay-derived/swell_predelay_0.wav",
+      "bytes": 16777244,
+      "sha256": "134210e0395365795f9187414cf9979bc7fabfd84acc0ea5eb996ba3005dfe70",
+      "stored_bytes": 16777244
+    },
+    {
+      "file": "build/bigsky-swell-mls-predelay-derived/swell_predelay_1.wav",
+      "bytes": 16777244,
+      "sha256": "37462459d424e83c92db2b0d94dfe5aa100101de7eb031094e7c39fb668b89c7",
+      "stored_bytes": 16777244
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d0_t0_s0.wav",
+      "bytes": 353324,
+      "sha256": "e6c81467d046da7cea3f6f3b98303a38695ccfe5be6215f3fd594472c094deb8",
+      "stored_bytes": 353324
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d0_t1_s0.wav",
+      "bytes": 261164,
+      "sha256": "c8f04c49ed64a6688d10df13b7ff74a037ca9d8c41de59c62575e77996e3ff4e",
+      "stored_bytes": 261164
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d0_t2_s0.wav",
+      "bytes": 245804,
+      "sha256": "db032647875df4ab885cc64b049749736f2b05a05748d0c3b1496f1ef7296741",
+      "stored_bytes": 245804
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d1_t0_s0.wav",
+      "bytes": 1981484,
+      "sha256": "f2051a730b169854c56f09f05eb22c8edbd3b58d5caa7f09dcaa8cc9bcdc6e6c",
+      "stored_bytes": 1981484
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d1_t1_s0.wav",
+      "bytes": 1121324,
+      "sha256": "92a6c230b6326c484f5afa4e7ee746044ba75bca5b7019cfa78dd2459305b91c",
+      "stored_bytes": 1121324
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d1_t2_s0.wav",
+      "bytes": 1044524,
+      "sha256": "5b3b04a30a30315f792caaf0379735a716d8ad8278775d6276d146e43b5c258b",
+      "stored_bytes": 1044524
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d2_t0_s0.wav",
+      "bytes": 8186924,
+      "sha256": "89a7a14e5a7991a6a18a56da625f5a3931b72b08f8eeeda818d0bf4ba42d7f2a",
+      "stored_bytes": 8186924
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d2_t1_s0.wav",
+      "bytes": 6266924,
+      "sha256": "eb94389cbbfdf871aaa5ed927ce71a37aabd1bcba05efd24100f1f3c44e2db99",
+      "stored_bytes": 6266924
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed/t11_d2_t2_s0.wav",
+      "bytes": 4823084,
+      "sha256": "a0bb4228b33887b8bcca30b95fe2ed953bcce6ddeb35be4ae94e42d7963d0729",
+      "stored_bytes": 4823084
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d0_t0_s0.wav",
+      "bytes": 353324,
+      "sha256": "5167b0fae06d98faa34ee3b4caa0387549f97f39689df8b689a4264e647f8165",
+      "stored_bytes": 353324
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d0_t1_s0.wav",
+      "bytes": 261164,
+      "sha256": "344518f809c8c7ca07b2298d02a21460b20e3e8209a57c538888271c3e6ee7a1",
+      "stored_bytes": 261164
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d0_t2_s0.wav",
+      "bytes": 245804,
+      "sha256": "c8ceed4353a5ec733dbb5c8bfb242ebd5652748f6cd7de294b7e3aebd0929367",
+      "stored_bytes": 245804
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d1_t0_s0.wav",
+      "bytes": 1981484,
+      "sha256": "7954da48d49ce679a328eb56379e57cf788bef8b8f3bcb947128666bf38ba1d2",
+      "stored_bytes": 1981484
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d1_t1_s0.wav",
+      "bytes": 1121324,
+      "sha256": "a124d282667e29a7ca1d52e76c4bb8fd98294b8f558320a0fe2e078c75fc1025",
+      "stored_bytes": 1121324
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d1_t2_s0.wav",
+      "bytes": 1044524,
+      "sha256": "f9591d581508df437934bb82b7dfac6b91b65ba00b98e6db63debaf6fcdd13d1",
+      "stored_bytes": 1044524
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d2_t0_s0.wav",
+      "bytes": 8186924,
+      "sha256": "3e4cef988e8c4f1c32076019c8cab4d84f778a4ac448e1d9f4a8f2c4675d9085",
+      "stored_bytes": 8186924
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d2_t1_s0.wav",
+      "bytes": 6266924,
+      "sha256": "ce8702d14cf6ffe76ae4743f37b21c329c1647858c79ccac786abc83ca7c6c90",
+      "stored_bytes": 6266924
+    },
+    {
+      "file": "build/bigsky-swell-mls-windowed-preserved-v2/t11_d2_t2_s0.wav",
+      "bytes": 4823084,
+      "sha256": "bbce32af3cf13506eae7c57a9ea687cd65e9b06f5b7ea8c0c59814d9a58aeedf",
+      "stored_bytes": 4823084
+    },
+    {
+      "file": "build/bigsky-swell-mono-calibration/input.f32",
+      "bytes": 16896000,
+      "sha256": "261f9013be5d06a27b795bbc34889fbf929276b63f0e11d9bcc7c7681110a2f8",
+      "stored_bytes": 16896000
+    },
+    {
+      "file": "build/bigsky-swell-mono-calibration/input.wav",
+      "bytes": 16896044,
+      "sha256": "63ed1ffd578058faeb9193999e6c2c9d87e5fc3ba17c74cbe0867bf062d1cf02",
+      "stored_bytes": 16896044
+    },
+    {
+      "file": "build/bigsky-swell-mono-calibration/source/swell_mono.wav",
+      "bytes": 16896104,
+      "sha256": "639ce6c84f0ca6a1f14ac732ea8501c993c9ccb948d65cb0816ced7ab99fc7fd",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-mono-short/input.f32",
+      "bytes": 16896000,
+      "sha256": "261f9013be5d06a27b795bbc34889fbf929276b63f0e11d9bcc7c7681110a2f8",
+      "stored_bytes": 16896000
+    },
+    {
+      "file": "build/bigsky-swell-mono-short/input.wav",
+      "bytes": 16896044,
+      "sha256": "63ed1ffd578058faeb9193999e6c2c9d87e5fc3ba17c74cbe0867bf062d1cf02",
+      "stored_bytes": 16896044
+    },
+    {
+      "file": "build/bigsky-swell-mono-short/source/swell_mono.wav",
+      "bytes": 16896104,
+      "sha256": "e030e53494a5e35949b3c53c8b833b277b9ac00c06b9694893189d0aa6a49ecc",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-periodic/swell_periodic_default.wav",
+      "bytes": 16777320,
+      "sha256": "1e69cf225cc8b08ca94de2c09b6637ff927e4a2ca5f7815a59000b325a217b75",
+      "stored_bytes": 16777320
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/input.f32",
+      "bytes": 16896000,
+      "sha256": "5cb6728b2e4db1a69881fccf2eea58e10c7c6f50947257632b8ca1a078ed445d",
+      "stored_bytes": 16896000
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/input.wav",
+      "bytes": 16896044,
+      "sha256": "2ace72ca8571f9ad8e16b0e4d36da0caec29d27e2dfcb4685888243568e4ea54",
+      "stored_bytes": 16896044
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d0_t0.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d0_t1.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d0_t2.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d1_t0.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d1_t1.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d1_t2.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d2_t0.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d2_t1.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-side-grid/source/swell_antiphase_d2_t2.wav",
+      "bytes": 16896104,
+      "sha256": "55e5da96a97728d6e1e671283f57c54409b6142b419d2c52d85921eda52edf61",
+      "stored_bytes": 16896104
+    },
+    {
+      "file": "build/bigsky-swell-sine/swell_sine_a0.wav",
+      "bytes": 6143592,
+      "sha256": "349f29736616927c752dc8a702f1b367af25792d05701f4bf3ace2d347bc0890",
+      "stored_bytes": 6143592
+    },
+    {
+      "file": "build/bigsky-swell-sine/swell_sine_a1.wav",
+      "bytes": 6143592,
+      "sha256": "d1e8f6be2477179934fdafb05530dd4684979cca319b6136eb557cb0acb70cc9",
+      "stored_bytes": 6143592
+    },
+    {
+      "file": "build/bigsky-swell-sine/swell_sine_a2.wav",
+      "bytes": 6143592,
+      "sha256": "765490f19d6dc37cc59e45f704c0bf87e09d3ed6e10a33058ddef921e7c51f72",
+      "stored_bytes": 6143592
+    },
+    {
+      "file": "build/bigsky-swell-trigger-calibration/input.f32",
+      "bytes": 13824000,
+      "sha256": "d77bc900ce829a84c2374285fc0c9b01ee6d499818b01a00c2ce8e314963e400",
+      "stored_bytes": 13824000
+    },
+    {
+      "file": "build/bigsky-swell-trigger-calibration/input.wav",
+      "bytes": 13824044,
+      "sha256": "ad227c953cc6c98fab55e8ca87adcf5356c1cf2fd40abd27539f8acef6ad773a",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/bigsky-swell-trigger-calibration/measured-side-envelope.f32",
+      "bytes": 6912000,
+      "sha256": "fe217e5df7ce84e1c2d5d1bb2ad70e759da9f846a9b8b90d875a40a5cb07478a",
+      "stored_bytes": 6912000
+    },
+    {
+      "file": "build/bigsky-swell-trigger-calibration/source/swell_trigger.wav",
+      "bytes": 13824104,
+      "sha256": "a2046f3a316e43d07a2bb3a55526be095d10cae5c406d33219ac9494eeea1b99",
+      "stored_bytes": 13824104
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d0_t0_s0.wav",
+      "bytes": 5381690,
+      "sha256": "8bfad1acad31ce9222fb6e4caec7ef058d5835f44919dadadc23602d05edafe6",
+      "stored_bytes": 5381690
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d0_t1_s0.wav",
+      "bytes": 5381690,
+      "sha256": "82ac095aeee17470e647b913d8268ef42f435f0e875762b59fea1828499ea574",
+      "stored_bytes": 5381690
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d0_t2_s0.wav",
+      "bytes": 5381690,
+      "sha256": "90784bc06040dced46a188fd78fb87e19b4d1d43bf90c8e2f9e707424982d0f7",
+      "stored_bytes": 5381690
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d1_t0_s0.wav",
+      "bytes": 7683642,
+      "sha256": "cd9ad8eb2f8da5aa17239edd5ee787e91a347e3606a82b98476b8224e177835b",
+      "stored_bytes": 7683642
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d1_t1_s0.wav",
+      "bytes": 7683642,
+      "sha256": "d835a362d44ef357f17e6db3b136446fda12224b89926c23e712834b9d327f1e",
+      "stored_bytes": 7683642
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d1_t2_s0.wav",
+      "bytes": 7683642,
+      "sha256": "7ba2f3b44e4780020b7519307d111dd577f2c96f8258f1a34c898843f17154c0",
+      "stored_bytes": 7683642
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d2_t0_s0.wav",
+      "bytes": 19971642,
+      "sha256": "0a6460c73f8a09b39f366a3145d7ded4a387068908f2cf20b5013ce578f6e2e7",
+      "stored_bytes": 19971642
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d2_t1_s0.wav",
+      "bytes": 26115642,
+      "sha256": "3a3db7ca67de6fe8cd0b86633e068b36d7e8827e6a43ffef195efe794bf18a38",
+      "stored_bytes": 26115642
+    },
+    {
+      "file": "build/chorale-20261118/bank-C_calibrated/ir/matrices/t02_d2_t2_s0.wav",
+      "bytes": 32259642,
+      "sha256": "7a988d6e791a82ef5eacb8708d9347a3d5178d6ddc028b1af88d5da91410144f",
+      "stored_bytes": 32259642
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d0_t0_s0.wav",
+      "bytes": 5381690,
+      "sha256": "7e318436c8fd2a18bcd63edf288be22bab867eb6552ebf5fb86185f19140cadc",
+      "stored_bytes": 5381690
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d0_t1_s0.wav",
+      "bytes": 5381690,
+      "sha256": "bcea1dce362f74cfc6fad86d1309298631cda0597c9e89195fae58cadca51502",
+      "stored_bytes": 5381690
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d0_t2_s0.wav",
+      "bytes": 5381690,
+      "sha256": "b6c2e2ed3a10ee41a080194d009fd59673a1f897a0d3d48f667d9350f0168cd4",
+      "stored_bytes": 5381690
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d1_t0_s0.wav",
+      "bytes": 7683642,
+      "sha256": "966a32c89cea1f7cffe06a85325695e1420a53f4ce9c0ee959ac672a8c88964e",
+      "stored_bytes": 7683642
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d1_t1_s0.wav",
+      "bytes": 7683642,
+      "sha256": "e30974014ab60aa67b7409fb3880349a44f7958ded28123589311ac753b99724",
+      "stored_bytes": 7683642
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d1_t2_s0.wav",
+      "bytes": 7683642,
+      "sha256": "9436f4a9ff1fecccd73c2a68db7b520aa9d97a18bdce998ae81bce773ad8bcdf",
+      "stored_bytes": 7683642
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d2_t0_s0.wav",
+      "bytes": 19971642,
+      "sha256": "ff860f245fc4e4708122b15ec6d34df6160cbc0b2e1f45fd6decaec58ea62100",
+      "stored_bytes": 19971642
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d2_t1_s0.wav",
+      "bytes": 26885690,
+      "sha256": "29492df4bb259adbaeaebf8374d2366d04aeaf31aee5b3556764a31c708eeb75",
+      "stored_bytes": 26885690
+    },
+    {
+      "file": "build/chorale-20261118/bank-E_recaptured_calibrated/ir/matrices/t02_d2_t2_s0.wav",
+      "bytes": 32259642,
+      "sha256": "c1c412123532cb1e0f2da11fb9389469269ca4deaad050dc89acdab83aced60d",
+      "stored_bytes": 32259642
+    },
+    {
+      "file": "build/chorale-20261118/calibration/input.f32",
+      "bytes": 9216000,
+      "sha256": "f067292df79919e425d6bb32590cda44a43315332704477494a8b6c12193b2d8",
+      "stored_bytes": 9216000
+    },
+    {
+      "file": "build/chorale-20261118/calibration/input.wav",
+      "bytes": 9216044,
+      "sha256": "91246b5c9c0601ab47d8217fa4f6f7beba48cad5444119456a09161f5eff4807",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/d0_m1.wav",
+      "bytes": 9216104,
+      "sha256": "9f9ec2b531fc2981a8c3e463b854cc81a5abfcca2a5b368f2fcc43cc76e906d6",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/d1_m1.wav",
+      "bytes": 9216104,
+      "sha256": "8e727bd20a820f5b715f6c8d3aabe8bab7f22e86b5aec39dedd830c8a68b601c",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t0_m0.wav",
+      "bytes": 9216104,
+      "sha256": "92143c4cad49adb8f75f1cbfbbee6060cede7db913a3f525f698e58d635314a0",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t0_m1.wav",
+      "bytes": 9216104,
+      "sha256": "0d07bf7e8774e9bb32f835683007978d22310422fa4f0f35e5af5ff962a6a3cf",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t0_m2.wav",
+      "bytes": 9216104,
+      "sha256": "216986ce138fb4d098e9939648b96953df0653ebfd25e01613de3cbed668f74e",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t1_m0.wav",
+      "bytes": 9216104,
+      "sha256": "b02ef0edadeed31341ec41e083507534be3acb5df61b80b250bc10c7d89af72e",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t1_m1.wav",
+      "bytes": 9216104,
+      "sha256": "0b37ae5965fba2fe39bb08a90778d08dcd0676f21a4c7955f4ea6847eb088b02",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t1_m2.wav",
+      "bytes": 9216104,
+      "sha256": "5906f8d05225c500d7be4de53cdc671fe936f543801720f65147aff179cfc4a7",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t2_m0.wav",
+      "bytes": 9216104,
+      "sha256": "fc42e6244a003178a517ee5880e2775f6fbb2c6f70de2601918fcce832c2a31a",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t2_m1.wav",
+      "bytes": 9216104,
+      "sha256": "7c01072b403b7f23e818e65e157e7368184847262ece32c6ab8c369d3650a284",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/calibration/source/t2_m2.wav",
+      "bytes": 9216104,
+      "sha256": "b97a058531c5c5f7ffe769b2362eb498dcf183845c8f7f7641a7ecb4a5746610",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d0_t0_s0.wav",
+      "bytes": 5381736,
+      "sha256": "d9f2e7fc0a9ce7c9369735283fef523bccf3f936f990168952cf58207a39e8dd",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d0_t1_s0.wav",
+      "bytes": 5381736,
+      "sha256": "d951056e6a6aae615710ba4528509ac84a6192578da23b9b26970a3e4fc62068",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d0_t2_s0.wav",
+      "bytes": 5381736,
+      "sha256": "47a04bd60b35b49a4632bd090701b6308fa1356450b80c8d8ddc3e5e36837d5f",
+      "stored_bytes": 5381736
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d1_t0_s0.wav",
+      "bytes": 7683688,
+      "sha256": "fc5fb7294063b08a586beb3c6145d686f7dadbc56f3f2bdfd5c79103c5bd55c7",
+      "stored_bytes": 7683688
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d1_t1_s0.wav",
+      "bytes": 7683688,
+      "sha256": "6de42633ad93d3a11951dd1c732004b6f5e6de1ee7e68d9a0c3afdb91f397315",
+      "stored_bytes": 7683688
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d1_t2_s0.wav",
+      "bytes": 7683688,
+      "sha256": "0fa13c5a94242fa48fbbbb90514adc57bc3c36cf1d962348925532b45196f639",
+      "stored_bytes": 7683688
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d2_t0_s0.wav",
+      "bytes": 19971688,
+      "sha256": "db6455fecf1a098979723820c87702b3af451dd1da9a4bbe341f2b926f237b4e",
+      "stored_bytes": 19971688
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d2_t1_s0.wav",
+      "bytes": 26885736,
+      "sha256": "e871509dc9cb964988940fbebd1d4234faa9c47b9c9bd64a988470be5180e7f8",
+      "stored_bytes": 26885736
+    },
+    {
+      "file": "build/chorale-20261118/capture-default-mod/t02_d2_t2_s0.wav",
+      "bytes": 32259688,
+      "sha256": "f33da2c977b3701e73606773bef353bf40d54686de74336a42adcd4b0cd472b0",
+      "stored_bytes": 32259688
+    },
+    {
+      "file": "build/chorale-20261118/holdout/input.f32",
+      "bytes": 9216000,
+      "sha256": "d491b74ef928f3a1d5c0aa906a48c64a9a43612259cd0800abd6aef615ada169",
+      "stored_bytes": 9216000
+    },
+    {
+      "file": "build/chorale-20261118/holdout/input.wav",
+      "bytes": 9216044,
+      "sha256": "17cb1975e440116b95ce6d52982bf5f86a11f0ea7968aac0367b5cb905f6089d",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/holdout/source/bright_long.wav",
+      "bytes": 9216104,
+      "sha256": "c3dfc20f7e579c3d0c61700ab3a86b2ebea847bc293664bdf168d9d201f0cc53",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/holdout/source/dark_short.wav",
+      "bytes": 9216104,
+      "sha256": "160e400350e6fa8836fecf8cb4acc6e856fb2b7fc2a3c21cecfd777ee196d2b5",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/holdout/source/default.wav",
+      "bytes": 9216104,
+      "sha256": "ccb2d5d3170617a894f17596d8a0c6774cde83e103fa40141bca79669ed4ef0c",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/holdout/source/stock_zero_mod.wav",
+      "bytes": 9216104,
+      "sha256": "a262578ee8ec8e6167640bac0da151b0aa3183da96d280c1498dc05747e5105d",
+      "stored_bytes": 9216104
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/00_dry_input.wav",
+      "bytes": 9216044,
+      "sha256": "17cb1975e440116b95ce6d52982bf5f86a11f0ea7968aac0367b5cb905f6089d",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/bright_long_A_source.wav",
+      "bytes": 9216044,
+      "sha256": "0b928f3fc81337015605facbeb2fc61d223e271ff487dd45e6cefa548d54e3f1",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/bright_long_B_0_70.wav",
+      "bytes": 9216044,
+      "sha256": "1fa051c77e0643c80f18412a62b54c42f39b7c6a2088894e039e2bac9e4cd3ed",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/bright_long_E_recaptured_calibrated.wav",
+      "bytes": 9216044,
+      "sha256": "cd02993935f4859f5bbd20cfd45e28c8094fa8f3f0901e25fc3313c3d2bd04fb",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/dark_short_A_source.wav",
+      "bytes": 9216044,
+      "sha256": "fdd81f3fe7397afbb17fef647432e93d64fa6c168ee24f5aaa5eea8b2fdc4084",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/dark_short_B_0_70.wav",
+      "bytes": 9216044,
+      "sha256": "b0c8f30c8ca7ad1b435cfd82f6c7787d4204fad6661c5f8e70e44c58338b1f02",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/dark_short_E_recaptured_calibrated.wav",
+      "bytes": 9216044,
+      "sha256": "4aa90fee26edd9c7a11c9caf3f7987928a71c08522dae4ec191978359514bba3",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/default_A_source.wav",
+      "bytes": 9216044,
+      "sha256": "3b571e3213b4869ca5859c107d9b8de8f2540250f2c5fe5480622e96b336aea0",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/default_B_0_70.wav",
+      "bytes": 9216044,
+      "sha256": "74a24616ea02ab555202fe4f1202eef707a20ecc559ae950545189c96b797c32",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/default_E_recaptured_calibrated.wav",
+      "bytes": 9216044,
+      "sha256": "5cee4b18aab1c6ba335fd1bb6e07ee75485a2caea7de71ddd753180ddbc5edf5",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/stock_zero_mod_A_source.wav",
+      "bytes": 9216044,
+      "sha256": "d05e2dd78b76280f5ed5d4eaa5f9bcdad2a486ed4e5c853e00b29ccd3cb88ab7",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/stock_zero_mod_B_0_70.wav",
+      "bytes": 9216044,
+      "sha256": "7bbabcebd176e40e065315a93946700a9311e7112c8e3ffc1fc72375c09bec4b",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-new/stock_zero_mod_E_recaptured_calibrated.wav",
+      "bytes": 9216044,
+      "sha256": "ea46da9a9ef0c90e0ec9bac14434ba1c7781595df14c7246380f433e0181c633",
+      "stored_bytes": 9216044
+    },
+    {
+      "file": "build/chorale-20261118/listen-original/00_dry_input.wav",
+      "bytes": 13824044,
+      "sha256": "c9783eb552fe7581e6b5221196cb0d6eb616f1b8cb84481039b0f646aabd8cc9",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/chorale-20261118/listen-original/02_CHORALE_A_source.wav",
+      "bytes": 13824044,
+      "sha256": "404ea540fdd01d371c23de7d73ce9edba04d89c60f6fd8d3ea28c1ae455c96a7",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/chorale-20261118/listen-original/02_CHORALE_engine.wav",
+      "bytes": 13824044,
+      "sha256": "2dfad4363196d6d988f790dbbc87a15d8249359b03bff03ba515f218653b9ecb",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "build/chorale-20261118/listen-original/02_CHORALE_frozen-candidate.wav",
+      "bytes": 13824044,
+      "sha256": "8cb0a5c916c4fe0f26b645b516feff0d5ebb5bd6a6bfde11ef438ecf975f93ae",
+      "stored_bytes": 13824044
+    },
+    {
+      "file": "Pedal Pack/BigSky/BigSky.vst3",
+      "bytes": 55466496,
+      "sha256": "22691d95c85d210ba76ce97feff5077c0b8d3e15b8b9b5596251fa0e67b1118e",
+      "stored_bytes": 55466496
+    }
+  ],
+  "removed_stored_bytes": 4357205368
+}

@@ -1,0 +1,83 @@
+{
+  "gain_db": {
+    "median": 0.03952398751724977,
+    "worst": 0.18230469333373378,
+    "case": 8,
+    "hz": 3701,
+    "count": 108,
+    "limit": 2,
+    "passed": true
+  },
+  "phase_deg": {
+    "median": 0.9247614463629587,
+    "worst": 7.00082995956901,
+    "case": 13,
+    "hz": 3701,
+    "count": 108,
+    "limit": 18,
+    "passed": true
+  },
+  "rms_db": {
+    "median": 0.03530819048948692,
+    "worst": 0.17039953902740684,
+    "case": 15,
+    "hz": 1637,
+    "count": 18,
+    "limit": 2,
+    "passed": true
+  },
+  "fund_db": {
+    "median": 0.03331104996752306,
+    "worst": 0.2096357729375101,
+    "case": 16,
+    "hz": 137,
+    "count": 18,
+    "limit": 2,
+    "passed": true
+  },
+  "h2_db": {
+    "median": 0.1399047749624372,
+    "worst": 1.1432483633458839,
+    "case": 12,
+    "hz": 541,
+    "count": 14,
+    "limit": 6,
+    "passed": true
+  },
+  "h3_db": {
+    "median": 0.06698958587563228,
+    "worst": 0.2909407380938235,
+    "case": 15,
+    "hz": 1637,
+    "count": 17,
+    "limit": 6,
+    "passed": true
+  },
+  "h4_db": {
+    "median": 0.1875422120451621,
+    "worst": 1.1646156946094242,
+    "case": 6,
+    "hz": 293,
+    "count": 12,
+    "limit": 6,
+    "passed": true
+  },
+  "h5_db": {
+    "median": 0.19993640786703643,
+    "worst": 0.8456170911461179,
+    "case": 5,
+    "hz": 1637,
+    "count": 17,
+    "limit": 6,
+    "passed": true
+  },
+  "wave_pct": {
+    "median": 2.6166959663378115,
+    "worst": 6.082932169804677,
+    "case": 15,
+    "hz": 1637,
+    "count": 18,
+    "limit": 18,
+    "passed": true
+  }
+}

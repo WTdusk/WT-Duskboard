@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.1",
+  "id": "pedallab-nam-loader",
+  "name": "NAM Loader",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "NAM Loader",
+    "Amp",
+    "Drive"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "license": "LICENSE",
+  "description": "Description.txt",
+  "asset_rights": {
+    "engine": "Built-in Pedal Lab Factory Neural Amp Modeler loader powered by NeuralAmpModelerCore (MIT)",
+    "panel": "Original Pedal Lab Factory enclosure and outlined vector silkscreen"
+  },
+  "loader": {
+    "version": 1,
+    "kind": "nam",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Input",
+        "type": "knob",
+        "min": -24,
+        "max": 24,
+        "default": 0,
+        "unit": "dB"
+      },
+      {
+        "id": "param1",
+        "name": "Gate",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 0,
+        "unit": "%"
+      },
+      {
+        "id": "level",
+        "name": "Output",
+        "type": "post_level_db",
+        "min": -24,
+        "max": 12,
+        "default": 0
+      },
+      {
+        "id": "aux1",
+        "name": "Bass",
+        "type": "knob",
+        "min": -12,
+        "max": 12,
+        "default": 0,
+        "unit": "dB"
+      },
+      {
+        "id": "tone",
+        "name": "Mid",
+        "type": "knob",
+        "min": -12,
+        "max": 12,
+        "default": 0,
+        "unit": "dB"
+      },
+      {
+        "id": "aux2",
+        "name": "Treble",
+        "type": "knob",
+        "min": -12,
+        "max": 12,
+        "default": 0,
+        "unit": "dB"
+      },
+      {
+        "id": "sw1",
+        "name": "EQ",
+        "type": "switch",
+        "choices": [
+          "Off",
+          "On"
+        ],
+        "default": 1
+      }
+    ]
+  }
+}

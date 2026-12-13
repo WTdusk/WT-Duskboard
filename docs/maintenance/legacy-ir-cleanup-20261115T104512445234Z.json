@@ -1,0 +1,725 @@
+{
+  "deleted": [
+    {
+      "file": "build/bigsky-ir-capture/00/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "f16b9ebf5ca4d5fd8ce36575e61e00eb7814104c2f56325b882ddd06adde02c5"
+    },
+    {
+      "file": "build/bigsky-ir-capture/00/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "315075482ec86c5abd5d392617de56832dba2386d3c78e86d6c28083537b63c4"
+    },
+    {
+      "file": "build/bigsky-ir-capture/00/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "6cd8b142c5abec9b8781884b0aad302d7307fd2874c134dd8c496e6a705760c8"
+    },
+    {
+      "file": "build/bigsky-ir-capture/00/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "b469404b6cd87c1dfb5c0bfea205e547768166805d509c240b8ac915656d9386"
+    },
+    {
+      "file": "build/bigsky-ir-capture/00/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "a3babf5ddc07a86de8330ec07417887c5d9168880245d553c408e7731dfc75a8"
+    },
+    {
+      "file": "build/bigsky-ir-capture/00/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "10a74f1ba2b349023208e22dd7bfcd4b93594838ffc2f783bc0db942abad1e9f"
+    },
+    {
+      "file": "build/bigsky-ir-capture/01/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "bf70e13a43a517aa2bb00fcc75c331d01b7308edbe62b78a548140cfe3c1d660"
+    },
+    {
+      "file": "build/bigsky-ir-capture/01/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "6124fd42fdbea8edafe5d35b574d82a83c68db07e677c9290b9e68c3d495da64"
+    },
+    {
+      "file": "build/bigsky-ir-capture/01/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "b183106da94ba476396a2c641cc4fe14629948394067b1bc88fb3be5b45de6a6"
+    },
+    {
+      "file": "build/bigsky-ir-capture/01/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "598f7fb9f9e5e6974a33d50cf580de38f48f7593c17a3bbd5311669282d2f346"
+    },
+    {
+      "file": "build/bigsky-ir-capture/01/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "5f86375d4f4f744697146e8f617898a50e455bcfb175d4b28e9b1e55120118cb"
+    },
+    {
+      "file": "build/bigsky-ir-capture/01/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "c7405de543a81c632772c4f9f458207b7f8cd5709447fd0aafaabe5707645430"
+    },
+    {
+      "file": "build/bigsky-ir-capture/02/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "d7ea35bfe88361ff7ab01c089b422d93022b52dcd1e19d5763d4e08874cac55b"
+    },
+    {
+      "file": "build/bigsky-ir-capture/02/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "a6900601f50d9c078418996f35b19271b8a689f24041a3df4aa083b5e6eef79e"
+    },
+    {
+      "file": "build/bigsky-ir-capture/02/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "270a455c91f99cd93c0e8aff2307fb2c5c341a3fefea532c6f2ec82264937f82"
+    },
+    {
+      "file": "build/bigsky-ir-capture/02/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "4e13a5af364ab2bdd1fcaff3be57f2a382826b305da553104216d6ccf4ed2a27"
+    },
+    {
+      "file": "build/bigsky-ir-capture/02/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "64ff3788771df38e5650052b7a26448137d47e2c1a2c69d4e30112aa4adf4e41"
+    },
+    {
+      "file": "build/bigsky-ir-capture/02/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "7e0c531dce69113de56be519897c55c9b3e9963433ac78ef3559adf4102b45be"
+    },
+    {
+      "file": "build/bigsky-ir-capture/03/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "65b1b9b5d6ded1683d8079a1ea4262271ae7b27d676f5129f3067b7a7b554e8f"
+    },
+    {
+      "file": "build/bigsky-ir-capture/03/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "9cbff5308cfe0c1c9ce6c8699087aee428e653ceefc851ac1bb5a6ba540f1077"
+    },
+    {
+      "file": "build/bigsky-ir-capture/03/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "7b9d9bb6a434bb286fc585993119603609ccd8f24a971415966f16edc3d0db77"
+    },
+    {
+      "file": "build/bigsky-ir-capture/03/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "245f1afda83b9c42e8536505608be4cb3cbfd875ed358e977e940f377d0811d4"
+    },
+    {
+      "file": "build/bigsky-ir-capture/03/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "736411bc3b157e093bc03abb4cbb8e0203c68a2a1bc64b989f9651a92e7b9c2e"
+    },
+    {
+      "file": "build/bigsky-ir-capture/03/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "9acb0a45feb9af50d9f5da2b3bf6c39861442b1c50b7264f3d0aed01265ae627"
+    },
+    {
+      "file": "build/bigsky-ir-capture/04/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "f6cef77538287fbcb521f7874d2eddc0c2613b417af186671491419cf21636e9"
+    },
+    {
+      "file": "build/bigsky-ir-capture/04/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "5933f5d9a264bbbc662d25f186d2e8e7acc11602bd03c51d2c952f280484dfc7"
+    },
+    {
+      "file": "build/bigsky-ir-capture/04/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "ef61b30098dd890f095a2207540f8e08a95ac64994fca85db9fe9193f92cfe6c"
+    },
+    {
+      "file": "build/bigsky-ir-capture/04/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "9530f86a31d1e471ba170fa3a4975a412cbe04fd11b7c2f12b5b2ff3bc3cf785"
+    },
+    {
+      "file": "build/bigsky-ir-capture/04/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "a6b0fee0d0728f86819d264b9d6190dd50ed6de0655128615dec9da16261d826"
+    },
+    {
+      "file": "build/bigsky-ir-capture/04/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "4506a1cfcf026f4420821bf71a6431e33859b66d6317bb1a1698f4870cf4ccbe"
+    },
+    {
+      "file": "build/bigsky-ir-capture/05/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "b51689063130a78da128e9effdffe3a460b87cebcb4ce6b154e435e1ddedc395"
+    },
+    {
+      "file": "build/bigsky-ir-capture/05/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "fdebbd71dad8b65f05013f0266a9035cbbc746e735b3cef822a0749ba061fdce"
+    },
+    {
+      "file": "build/bigsky-ir-capture/05/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "fd35ab41137f7e85b09430163d6a3a7e08c1375fbcb1db177970eb2307b7ac1d"
+    },
+    {
+      "file": "build/bigsky-ir-capture/05/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "26e945be751f7c5da175e60540f034ecdf71495b109b4d8fbe6700393e258942"
+    },
+    {
+      "file": "build/bigsky-ir-capture/05/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "a3c4a181e8cbcfe1eece27afc8c71d5170c673c055efc8edb5ebacb821dc335f"
+    },
+    {
+      "file": "build/bigsky-ir-capture/05/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "a4ff860a34892f8d5f326326243f6c2a74ad314d4f7ac2db1461e90cca90ee38"
+    },
+    {
+      "file": "build/bigsky-ir-capture/06/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "bd75cf7436d2531c6240e1ab477c17f849793f55e32194e628c1ad2be401c55a"
+    },
+    {
+      "file": "build/bigsky-ir-capture/06/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "190c6ed1405de84fa2c2970bad9866d90a37996d832d16e20cb5d2bedc98b359"
+    },
+    {
+      "file": "build/bigsky-ir-capture/06/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "da8a38ca3fd137c2e08cd16fffa1c9649b7e584b3db65880a38fae9bed8fdd1a"
+    },
+    {
+      "file": "build/bigsky-ir-capture/06/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "e111ac49aab1f0a52948c62e2349e56a18ab63434499f09e89d4d4d667fea94f"
+    },
+    {
+      "file": "build/bigsky-ir-capture/06/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "d6dc47dd9e8514b899629f39e4c77d4a3b5c0e7d8b4acbe56cf21644732785f1"
+    },
+    {
+      "file": "build/bigsky-ir-capture/06/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "50e0922921378c8e419622ef7dccf1be7dbb10882198d284f4e8896a1d216c3d"
+    },
+    {
+      "file": "build/bigsky-ir-capture/07/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "dae81cafb54d6477371ced532ba1c414852e349cf7228e9faa3e682b7b5ff81b"
+    },
+    {
+      "file": "build/bigsky-ir-capture/07/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "8730ff1de5140fb501a24d722f0bd24cb2bd1e6de63abb80b4e2beb323314461"
+    },
+    {
+      "file": "build/bigsky-ir-capture/07/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "985e75b765c0255cc43bf7e2b08bbdf431e990aa51686cc5f6d09c3da65ac435"
+    },
+    {
+      "file": "build/bigsky-ir-capture/07/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "0f86ac344d9c17e445b6bedc5dafde5eed2149e8e1a9647474f736326f01c421"
+    },
+    {
+      "file": "build/bigsky-ir-capture/07/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "1ed098d11ade7e61f4b2837594d23840e3ee942d2b99dfe88e89caf774894e09"
+    },
+    {
+      "file": "build/bigsky-ir-capture/07/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "5414065dea96194f74d561f477dd876b9160dd267d4ed10cca762175db4b03f7"
+    },
+    {
+      "file": "build/bigsky-ir-capture/08/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "4d91a3e26aac81f5ab4bd2c73f4a4a448adaa42f28e870980ae93c5fa2ad7a3c"
+    },
+    {
+      "file": "build/bigsky-ir-capture/08/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "8439bb114ea77ea79429a45d46b3d8190dd79113a504843fb4db083004b09e46"
+    },
+    {
+      "file": "build/bigsky-ir-capture/08/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "1419094712ecde8301254dacfa9312e1f971ebf78236bcc63540c5f0df120581"
+    },
+    {
+      "file": "build/bigsky-ir-capture/08/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "3ff351aa96eb4201d883d4c563cde66a82ca70a46fc4c106fd7af7db7e8b1543"
+    },
+    {
+      "file": "build/bigsky-ir-capture/08/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "54c8ff4d152d0bb0d04bef837474fa79542761f2c3a2191bd31334bf26e70710"
+    },
+    {
+      "file": "build/bigsky-ir-capture/08/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "7813b244db51147a0e57f02bf3741edc8af964ad387ab67bc7ede9389bc7e35b"
+    },
+    {
+      "file": "build/bigsky-ir-capture/09/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "ecfe5547124c4abb2452ac7a1025de82af559315034a7aabd4831a1e7e77ec97"
+    },
+    {
+      "file": "build/bigsky-ir-capture/09/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "412b13ceb37f565a1f71b841510827c610a1744cd66ed3c5ac4e925329c863ab"
+    },
+    {
+      "file": "build/bigsky-ir-capture/09/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "ab01d51a8d85aa99e6f71818a09446a01f29bd3c80ad30aba73b332fc05c42fb"
+    },
+    {
+      "file": "build/bigsky-ir-capture/09/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "24253377e7f7498b0c0c66cf3cae9021a81fcd66d798d993e2a529440b750d45"
+    },
+    {
+      "file": "build/bigsky-ir-capture/09/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "e34f1e52f1ecec500dd8922cb64240ec075845c3f31f7d49c9936cff820cc6da"
+    },
+    {
+      "file": "build/bigsky-ir-capture/09/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "03e2443f520fd0303bd6ee6f746d058e2d15f2331c0e0b917227802810474419"
+    },
+    {
+      "file": "build/bigsky-ir-capture/10/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "cf67cec84fc32ba6d56b12b64ccdf3a930163a4da59478a4cd45a720fcb6170d"
+    },
+    {
+      "file": "build/bigsky-ir-capture/10/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "f87cf62b5352522cde089b30331360db8810bdb9fc8387abfe2c2dc298761dc3"
+    },
+    {
+      "file": "build/bigsky-ir-capture/10/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "5b46ca8ad4a4a2e6571020e7868fcf70e033e95d2c62e81859fe90c58a6d7eb0"
+    },
+    {
+      "file": "build/bigsky-ir-capture/10/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "e2ef2cf4aecfe37e9ed8faad8b4c9534c5a8b485b63751b75179c1c720671bc4"
+    },
+    {
+      "file": "build/bigsky-ir-capture/10/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "91be3822d62d0f18300fbb08c0f7ce74e8c00ef400cebff66960ac803b0926ae"
+    },
+    {
+      "file": "build/bigsky-ir-capture/10/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "616dec9b52896fe481fc0a1e7e088313085492fcaf9bc95598883044049d5989"
+    },
+    {
+      "file": "build/bigsky-ir-capture/11/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "a33dbf1fead44583649b4f6e683724aa8b3eb81251511e87f9d96d8526bf4999"
+    },
+    {
+      "file": "build/bigsky-ir-capture/11/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "c0a2f796419b5ca0eea69bb201835b1a83ae162af224a64bcf8891e13eec75ce"
+    },
+    {
+      "file": "build/bigsky-ir-capture/11/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "037f3a395d07b41af6ec4eee8f0087cb623924774e8d023fb2cbce8da8a9493c"
+    },
+    {
+      "file": "build/bigsky-ir-capture/11/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "6ee292a36e4e5a99f0991b255c3c9ecccf05f30997d97b9aece3e3eaedb3e5c4"
+    },
+    {
+      "file": "build/bigsky-ir-capture/11/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "efad9f985fd42ef60e631961bb9574d5306a174356f9fd4431886704b917f457"
+    },
+    {
+      "file": "build/bigsky-ir-capture/11/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "5b3ec4a44c846bd93f1bec4cc8f8b3be0a0c8116005a01cb182442863bf7da57"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/00/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "f16b9ebf5ca4d5fd8ce36575e61e00eb7814104c2f56325b882ddd06adde02c5"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/00/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "315075482ec86c5abd5d392617de56832dba2386d3c78e86d6c28083537b63c4"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/00/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "6cd8b142c5abec9b8781884b0aad302d7307fd2874c134dd8c496e6a705760c8"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/00/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "b469404b6cd87c1dfb5c0bfea205e547768166805d509c240b8ac915656d9386"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/00/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "a3babf5ddc07a86de8330ec07417887c5d9168880245d553c408e7731dfc75a8"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/00/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "10a74f1ba2b349023208e22dd7bfcd4b93594838ffc2f783bc0db942abad1e9f"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/01/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "bf70e13a43a517aa2bb00fcc75c331d01b7308edbe62b78a548140cfe3c1d660"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/01/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "6124fd42fdbea8edafe5d35b574d82a83c68db07e677c9290b9e68c3d495da64"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/01/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "b183106da94ba476396a2c641cc4fe14629948394067b1bc88fb3be5b45de6a6"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/01/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "598f7fb9f9e5e6974a33d50cf580de38f48f7593c17a3bbd5311669282d2f346"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/01/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "5f86375d4f4f744697146e8f617898a50e455bcfb175d4b28e9b1e55120118cb"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/01/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "c7405de543a81c632772c4f9f458207b7f8cd5709447fd0aafaabe5707645430"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/02/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "d7ea35bfe88361ff7ab01c089b422d93022b52dcd1e19d5763d4e08874cac55b"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/02/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "a6900601f50d9c078418996f35b19271b8a689f24041a3df4aa083b5e6eef79e"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/02/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "270a455c91f99cd93c0e8aff2307fb2c5c341a3fefea532c6f2ec82264937f82"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/02/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "4e13a5af364ab2bdd1fcaff3be57f2a382826b305da553104216d6ccf4ed2a27"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/02/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "64ff3788771df38e5650052b7a26448137d47e2c1a2c69d4e30112aa4adf4e41"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/02/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "7e0c531dce69113de56be519897c55c9b3e9963433ac78ef3559adf4102b45be"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/03/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "65b1b9b5d6ded1683d8079a1ea4262271ae7b27d676f5129f3067b7a7b554e8f"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/03/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "9cbff5308cfe0c1c9ce6c8699087aee428e653ceefc851ac1bb5a6ba540f1077"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/03/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "7b9d9bb6a434bb286fc585993119603609ccd8f24a971415966f16edc3d0db77"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/03/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "245f1afda83b9c42e8536505608be4cb3cbfd875ed358e977e940f377d0811d4"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/03/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "736411bc3b157e093bc03abb4cbb8e0203c68a2a1bc64b989f9651a92e7b9c2e"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/03/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "9acb0a45feb9af50d9f5da2b3bf6c39861442b1c50b7264f3d0aed01265ae627"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/04/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "f6cef77538287fbcb521f7874d2eddc0c2613b417af186671491419cf21636e9"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/04/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "5933f5d9a264bbbc662d25f186d2e8e7acc11602bd03c51d2c952f280484dfc7"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/04/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "ef61b30098dd890f095a2207540f8e08a95ac64994fca85db9fe9193f92cfe6c"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/04/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "9530f86a31d1e471ba170fa3a4975a412cbe04fd11b7c2f12b5b2ff3bc3cf785"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/04/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "a6b0fee0d0728f86819d264b9d6190dd50ed6de0655128615dec9da16261d826"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/04/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "4506a1cfcf026f4420821bf71a6431e33859b66d6317bb1a1698f4870cf4ccbe"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/05/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "b51689063130a78da128e9effdffe3a460b87cebcb4ce6b154e435e1ddedc395"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/05/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "fdebbd71dad8b65f05013f0266a9035cbbc746e735b3cef822a0749ba061fdce"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/05/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "fd35ab41137f7e85b09430163d6a3a7e08c1375fbcb1db177970eb2307b7ac1d"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/05/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "26e945be751f7c5da175e60540f034ecdf71495b109b4d8fbe6700393e258942"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/05/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "a3c4a181e8cbcfe1eece27afc8c71d5170c673c055efc8edb5ebacb821dc335f"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/05/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "a4ff860a34892f8d5f326326243f6c2a74ad314d4f7ac2db1461e90cca90ee38"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/06/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "bd75cf7436d2531c6240e1ab477c17f849793f55e32194e628c1ad2be401c55a"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/06/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "190c6ed1405de84fa2c2970bad9866d90a37996d832d16e20cb5d2bedc98b359"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/06/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "da8a38ca3fd137c2e08cd16fffa1c9649b7e584b3db65880a38fae9bed8fdd1a"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/06/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "e111ac49aab1f0a52948c62e2349e56a18ab63434499f09e89d4d4d667fea94f"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/06/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "d6dc47dd9e8514b899629f39e4c77d4a3b5c0e7d8b4acbe56cf21644732785f1"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/06/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "50e0922921378c8e419622ef7dccf1be7dbb10882198d284f4e8896a1d216c3d"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/07/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "dae81cafb54d6477371ced532ba1c414852e349cf7228e9faa3e682b7b5ff81b"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/07/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "8730ff1de5140fb501a24d722f0bd24cb2bd1e6de63abb80b4e2beb323314461"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/07/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "985e75b765c0255cc43bf7e2b08bbdf431e990aa51686cc5f6d09c3da65ac435"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/07/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "0f86ac344d9c17e445b6bedc5dafde5eed2149e8e1a9647474f736326f01c421"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/07/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "1ed098d11ade7e61f4b2837594d23840e3ee942d2b99dfe88e89caf774894e09"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/07/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "5414065dea96194f74d561f477dd876b9160dd267d4ed10cca762175db4b03f7"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/08/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "4d91a3e26aac81f5ab4bd2c73f4a4a448adaa42f28e870980ae93c5fa2ad7a3c"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/08/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "8439bb114ea77ea79429a45d46b3d8190dd79113a504843fb4db083004b09e46"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/08/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "1419094712ecde8301254dacfa9312e1f971ebf78236bcc63540c5f0df120581"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/08/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "3ff351aa96eb4201d883d4c563cde66a82ca70a46fc4c106fd7af7db7e8b1543"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/08/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "54c8ff4d152d0bb0d04bef837474fa79542761f2c3a2191bd31334bf26e70710"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/08/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "7813b244db51147a0e57f02bf3741edc8af964ad387ab67bc7ede9389bc7e35b"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/09/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "ecfe5547124c4abb2452ac7a1025de82af559315034a7aabd4831a1e7e77ec97"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/09/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "412b13ceb37f565a1f71b841510827c610a1744cd66ed3c5ac4e925329c863ab"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/09/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "ab01d51a8d85aa99e6f71818a09446a01f29bd3c80ad30aba73b332fc05c42fb"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/09/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "24253377e7f7498b0c0c66cf3cae9021a81fcd66d798d993e2a529440b750d45"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/09/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "e34f1e52f1ecec500dd8922cb64240ec075845c3f31f7d49c9936cff820cc6da"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/09/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "03e2443f520fd0303bd6ee6f746d058e2d15f2331c0e0b917227802810474419"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/10/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "cf67cec84fc32ba6d56b12b64ccdf3a930163a4da59478a4cd45a720fcb6170d"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/10/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "f87cf62b5352522cde089b30331360db8810bdb9fc8387abfe2c2dc298761dc3"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/10/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "5b46ca8ad4a4a2e6571020e7868fcf70e033e95d2c62e81859fe90c58a6d7eb0"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/10/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "e2ef2cf4aecfe37e9ed8faad8b4c9534c5a8b485b63751b75179c1c720671bc4"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/10/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "91be3822d62d0f18300fbb08c0f7ce74e8c00ef400cebff66960ac803b0926ae"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/10/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "616dec9b52896fe481fc0a1e7e088313085492fcaf9bc95598883044049d5989"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/11/d000_m000.wav",
+      "bytes": 1920104,
+      "sha256": "a33dbf1fead44583649b4f6e683724aa8b3eb81251511e87f9d96d8526bf4999"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/11/d000_m100.wav",
+      "bytes": 1920104,
+      "sha256": "c0a2f796419b5ca0eea69bb201835b1a83ae162af224a64bcf8891e13eec75ce"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/11/d050_m000.wav",
+      "bytes": 1920104,
+      "sha256": "037f3a395d07b41af6ec4eee8f0087cb623924774e8d023fb2cbce8da8a9493c"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/11/d050_m100.wav",
+      "bytes": 1920104,
+      "sha256": "6ee292a36e4e5a99f0991b255c3c9ecccf05f30997d97b9aece3e3eaedb3e5c4"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/11/d100_m000.wav",
+      "bytes": 1920104,
+      "sha256": "efad9f985fd42ef60e631961bb9574d5306a174356f9fd4431886704b917f457"
+    },
+    {
+      "file": "Pedal Pack/BigSky/ir/11/d100_m100.wav",
+      "bytes": 1920104,
+      "sha256": "5b3ec4a44c846bd93f1bec4cc8f8b3be0a0c8116005a01cb182442863bf7da57"
+    }
+  ],
+  "deleted_bytes": 276494976
+}

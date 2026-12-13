@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.1.4",
+  "id": "walrus-slo-dsp",
+  "name": "Luna Reverb",
+  "manufacturer": "Pedal Lab Factory",
+  "effect_types": [
+    "Reverb"
+  ],
+  "visual": "visual/visual.json",
+  "image": "thumbnail.png",
+  "description": "Description.txt",
+  "license": "LICENSE",
+  "asset_rights": {
+    "engine": "Independent C++17 DSP implementation by Pedal Lab Factory; stereo ambient tank topology informed by Jon Dattorro (JAES 1997) and Faust reverbs.lib jpverb (MIT License, Julian Parker & Till Bovermann).",
+    "panel": "Original Luna Reverb Lunar Phase Astrolabe cast-enclosure vector artwork by Pedal Lab Factory; no third-party trademarks or artwork."
+  },
+  "native": {
+    "version": 1,
+    "platform": "windows-x64",
+    "module": "runtime/windows-x64/SloDSP.dll",
+    "controls": [
+      {
+        "id": "gain",
+        "name": "Decay",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 55,
+        "unit": "%"
+      },
+      {
+        "id": "tone",
+        "name": "Filter",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 45,
+        "unit": "%"
+      },
+      {
+        "id": "aux1",
+        "name": "X",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 50,
+        "unit": "%"
+      },
+      {
+        "id": "aux2",
+        "name": "Depth",
+        "type": "knob",
+        "min": 0,
+        "max": 100,
+        "default": 40,
+        "unit": "%"
+      },
+      {
+        "id": "mode",
+        "name": "Mode",
+        "type": "switch",
+        "choices": [
+          "Dark",
+          "Rise",
+          "Dream"
+        ],
+        "default": 0
+      },
+      {
+        "id": "param1",
+        "name": "Sustain",
+        "type": "switch",
+        "choices": [
+          "Off",
+          "Sustain"
+        ],
+        "default": 0
+      },
+      {
+        "id": "param2",
+        "name": "Mod Shape",
+        "type": "knob",
+        "min": 0,
+        "max": 2,
+        "default": 0,
+        "unit": ""
+      }
+    ]
+  }
+}

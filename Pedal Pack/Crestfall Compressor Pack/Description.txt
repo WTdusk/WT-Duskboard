@@ -1,0 +1,5 @@
+Crestfall is an OTA-inspired compressor with linked stereo detection.
+Sensitivity sets compression intensity. Output sets post-compression gain.
+Attack selects Slow (down) or Fast (up). Defaults: both knobs 50%, Slow.
+Original enclosure and dynamics prototype. Hardware calibration is pending.
+Requires Pedal Lab 0.76 or later for Windows x64 with native Pack ABI 1.

@@ -1,0 +1,89 @@
+{
+  "note": "Existing frozen runtime bank, no signal or grid changes",
+  "types": [
+    {
+      "type": "BLOOM",
+      "states": 9,
+      "min_seconds": 7.007,
+      "max_seconds": 63.999,
+      "GiB": 0.1645
+    },
+    {
+      "type": "CLOUD",
+      "states": 9,
+      "min_seconds": 9.002,
+      "max_seconds": 119.999,
+      "GiB": 0.2961
+    },
+    {
+      "type": "CHORALE",
+      "states": 9,
+      "min_seconds": 7.007,
+      "max_seconds": 42.005,
+      "GiB": 0.1095
+    },
+    {
+      "type": "SHIMMER",
+      "states": 9,
+      "min_seconds": 7.007,
+      "max_seconds": 21.002,
+      "GiB": 0.0773
+    },
+    {
+      "type": "MAGNETO",
+      "states": 27,
+      "min_seconds": 7.007,
+      "max_seconds": 119.999,
+      "GiB": 0.8748
+    },
+    {
+      "type": "NONLINEAR",
+      "states": 27,
+      "min_seconds": 7.007,
+      "max_seconds": 142.005,
+      "GiB": 0.7246
+    },
+    {
+      "type": "REFLECTIONS",
+      "states": 9,
+      "min_seconds": 7.007,
+      "max_seconds": 7.007,
+      "GiB": 0.0451
+    },
+    {
+      "type": "ROOM",
+      "states": 9,
+      "min_seconds": 7.007,
+      "max_seconds": 102.005,
+      "GiB": 0.151
+    },
+    {
+      "type": "HALL",
+      "states": 9,
+      "min_seconds": 7.007,
+      "max_seconds": 83.007,
+      "GiB": 0.1631
+    },
+    {
+      "type": "PLATE",
+      "states": 9,
+      "min_seconds": 7.007,
+      "max_seconds": 127.999,
+      "GiB": 0.2518
+    },
+    {
+      "type": "SPRING",
+      "states": 9,
+      "min_seconds": 7.007,
+      "max_seconds": 25.002,
+      "GiB": 0.0802
+    },
+    {
+      "type": "SWELL",
+      "states": 9,
+      "min_seconds": 0.32,
+      "max_seconds": 10.66,
+      "GiB": 0.0226
+    }
+  ]
+}
