@@ -1,10 +1,10 @@
 {
-  "Description.txt": "9ce15a77f807bbbafe42571ef4fa559090d006cb00dcada75d5b611de5b3cb93",
+  "Description.txt": "60ffc1ba46399375ccff4ec9fde2482975e69d30cc882249d3d2fb4c95f3740f",
   "LICENSE": "930aac3c1263f0a5f1a05fe9eabcc85ed558f33455f25cb418c09c75bfcf6187",
-  "pack.json": "69670c3ece27686a8d358de48cc1be9dff8df62db65d99cd04a024c3e216e1fb",
+  "pack.json": "2d56481c8ce9bec8fc61bb4e2e6e15ccf9d7fce143e2d99323249ef1d86817ca",
   "runtime/windows-x64/NoiseGateDSP.dll": "c99bf467b8a32e4f2e1447b5613e5db93fb5754a851c95a5b6c695a1673d7467",
   "thumbnail.png": "ae43758ae7a3ebe39d425ef4c11fbb00b60a1b970a452da5ce73154bcfa5040b",
   "visual/artwork.svg": "c24608b9b9eefd765d2367c5fd36767b56171c17846d26dc064e0bbde4cb3bc7",
   "visual/bezel.svg": "67ccf7ffce79c2857678336123f1d6eca87e23651eccce389d637ab490bb5671",
-  "visual/visual.json": "685af2674e0ecd2d4334bab119adb6494b722767bf30ab072a87cebf9840f7d7"
+  "visual/visual.json": "d185803c71a5b93c0c0582440809752e890268aaef2d12c3a60d32098c5c0d33"
 }

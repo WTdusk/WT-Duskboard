@@ -1,4 +1,4 @@
-Luna Reverb — Independent Multi-Texture Ambient Reverb by Pedal Lab Factory (0.1.4)
+Luna Reverb — Independent Multi-Texture Ambient Reverb by Pedal Lab Factory
 
 Modeled after / inspired by the ambient reverb architecture and sonic character of the Walrus Audio Slö.
 This pack is an independent, non-official software implementation with original artwork and DSP code.
@@ -9,8 +9,7 @@ Stereo figure-8 modulated ambient reverb tank featuring three signature texture 
 - Rise: Envelope-following auto-swell reverb for cinematic bowed pads (X = swell attack time).
 - Dream: Lush ambient pad with Sustain Latch freeze and stereo vibrato (X = vibrato depth).
 Includes Filter damping, Mix (dry to 100% wet), Depth, momentary Sustain/Latch, and Bypass Trails.
-Secondary hardware layer parameter Mod Shape (Sine / Warp / Sink) is exposed as a host-automatable
-control without adding non-hardware front-panel knobs. Supports 8-768 kHz.
+Automate Mod Shape in your DAW to select Sine, Warp or Sink. Supports 8-768 kHz.
 
 Independent C++17 DSP by Pedal Lab Factory; tank topology informed by Jon Dattorro (JAES 1997)
 and Faust reverbs.lib jpverb (MIT License, Julian Parker & Till Bovermann).

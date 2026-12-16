@@ -1,9 +1,9 @@
 {
-  "Description.txt": "6367e0c9a33fc4500af1e0b5af25e87896be1f67881b292f402e00b3c91c1e05",
+  "Description.txt": "58063c7ee309df306873733d5e58305dc9c6da9d5e574be69679681100e57055",
   "LICENSE": "1cc27d1f4924ccab6f83e882ddd55e103deb3cf931634b9b8915e01b16967e11",
   "pack.json": "f84cf955b73f2a585dcab429802494ebb1c0133588a0ade186ba71485cfadc29",
-  "runtime\\windows-x64\\ContourDSP.dll": "c49ca4a3b510cd811ed1a202d76ddd5468d123407ec4f8b052444bbf3daa1c3b",
+  "runtime/windows-x64/ContourDSP.dll": "c49ca4a3b510cd811ed1a202d76ddd5468d123407ec4f8b052444bbf3daa1c3b",
   "thumbnail.png": "96398418ec0fae33c846188faf7a5f9a7323eafd1cbfbc918d222b2904d9af57",
-  "visual\\artwork.svg": "bd1f9005ca24a16b3acdb7099d511857c491f1aa6768ac94f1914c64b6577235",
-  "visual\\visual.json": "2f531c3b8f0b922139b8fb41524a15f578852b6108afc2890624b7cb4690dea1"
+  "visual/artwork.svg": "bd1f9005ca24a16b3acdb7099d511857c491f1aa6768ac94f1914c64b6577235",
+  "visual/visual.json": "2f531c3b8f0b922139b8fb41524a15f578852b6108afc2890624b7cb4690dea1"
 }

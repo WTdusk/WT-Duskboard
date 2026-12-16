@@ -23,6 +23,11 @@ public:
     bool readDisplay(PedalDisplayState &out) const;
 
 private:
+    bool suspendDryBypass = false;
+    bool suspendSilence = false;
+    int quietFrames = 0;
+    std::array<float, PEDAL_NATIVE_MAX_CONTROLS> quietControls{};
+    int dryFrames = 0, wakeFrames = 0;
     int latency = 0;
     void *module = nullptr;
     const PedalNativeApiV1 *api = nullptr;

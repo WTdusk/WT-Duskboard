@@ -263,12 +263,14 @@ void PedalProcessor::processFreeRouting(juce::AudioBuffer<float> &buffer) {
     for (int c = 0; c < 8; ++c)
         pointers[c] = output[c].data();
     float inMax = 0, outMax = 0;
+    const bool stereoInput = getTotalNumInputChannels() > 1;
+    auto dest = getBusBuffer(buffer, false, 0);
     for (int offset = 0; offset < count; offset += 128) {
         const int n = std::min(128, count - offset);
         for (int i = 0; i < n; ++i) {
             const float gain = inputGain.getNextValue();
             l[i] = buffer.getSample(0, offset + i) * gain;
-            r[i] = (getTotalNumInputChannels() > 1 ? buffer.getSample(1, offset + i)
+            r[i] = (stereoInput ? buffer.getSample(1, offset + i)
                                                    : buffer.getSample(0, offset + i)) *
                    gain;
             l[i] = std::isfinite(l[i]) ? l[i] : 0;
@@ -297,11 +299,8 @@ void PedalProcessor::processFreeRouting(juce::AudioBuffer<float> &buffer) {
             float dl, dr;
             rateAdapter.delayDryStereo(l[i], r[i], dl, dr);
             const float gain = masterGain.getNextValue(), fade = chainFade.getNextValue();
-            for (int bus = 0; bus < getBusCount(false); ++bus) {
-                auto dest = getBusBuffer(buffer, false, bus);
-                if (!dest.getNumChannels())
-                    continue;
-                float a = fade * output[bus * 2][i] * gain, b = fade * output[bus * 2 + 1][i] * gain;
+            if (dest.getNumChannels()) {
+                float a = fade * output[0][i] * gain, b = fade * output[1][i] * gain;
                 a = std::isfinite(a) ? std::clamp(a, -4.f, 4.f) : 0;
                 b = std::isfinite(b) ? std::clamp(b, -4.f, 4.f) : 0;
                 outMax = std::max({outMax, std::abs(a), std::abs(b)});

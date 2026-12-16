@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "pack_version": "0.1.7",
+  "pack_version": "0.1.8",
   "id": "eqd-arrows",
   "name": "Ares Boost",
   "manufacturer": "Pedal Lab Factory",
@@ -14,7 +14,7 @@
   "description": "Description.txt",
   "asset_rights": {
     "engine": "Independent DSP implementation by WTdusk",
-    "panel": "Ares Boost spot-color design with engraving traced from a user-supplied local reference. Public redistribution rights for the reference artwork have not been verified."
+    "panel": "Original two-color helmet and crossed arrows artwork by Pedal Lab Factory."
   },
   "native": {
     "version": 1,

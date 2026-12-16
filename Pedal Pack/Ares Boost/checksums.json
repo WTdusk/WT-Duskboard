@@ -1,8 +1,8 @@
 {
-  "Description.txt": "4209a1bdb1b55bf9d36e3a3af66aef35fcfa385b17edccbf740c249a71473cf3",
-  "LICENSE": "d3b02b5ca3978049efaa7bc9c9fe99ad352bb0e7cb12910876ae8bc26fe25763",
-  "pack.json": "2df035df2e7cf9c1d174a7355b1d8d252c2865c6aaa92df65342c8851eeff09a",
-  "runtime/windows-x64/ArrowsDSP.dll": "f87dc6ab6b03f2d7e3feb0361b205b324a2ae14f1009e3a8cc37a8b1f52c4b31",
+  "Description.txt": "ecfaeb19e13e2645adfa2c6d1fb8ed12fd265e8c1edda96cbe09e81630e5c0ef",
+  "LICENSE": "d1df2059072e4b56301dc91a52355bf99b288a2a0c6e54ad312af67c07fea77f",
+  "pack.json": "a71a2295d517b0eadb1e0816d724c78af8fbb7d21a726005bd43eecf9377036f",
+  "runtime/windows-x64/ArrowsDSP.dll": "19162c01baa7cecae41a637a04a9b461dbfb9cb026e3c5d4bb16219b6a0e7996",
   "thumbnail.png": "3752299f16b9a58598f65fb6d3e0a8268127f8debd55116a2b1656e42a1b18a7",
   "visual/artwork.svg": "7400abd1db46686bfe78e6a694f21290a4c5bb914c2e104bef76097895771426",
   "visual/visual.json": "421aa20f1ddf1eedf6fe53dfef96b82479936e468685e9d90a8e29a9f3fed0fb"

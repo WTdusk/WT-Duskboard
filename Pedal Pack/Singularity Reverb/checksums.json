@@ -1,10 +1,10 @@
 {
-  "Description.txt": "9f13a98d06ea5694b00b2a3e55b4ea6aea56768e176fe8eda56e0dc832d89463",
-  "LICENSE": "c7f24d40921169bf78918496e8c00b2fe521b6971a1f537c60f5931d478be6c4",
-  "pack.json": "00c57c87b5323837dcb85ea9ff15c2f9fccdf47e959219341aec4cfcb01fb897",
+  "Description.txt": "684041e68c4151e9e4e2a2acd862e95aad598454d02151e50243a00eed7ab6ab",
+  "LICENSE": "31e735565b81e5a98e62dc2e0aa24894050dc87195b6efb839db17c4db28a350",
+  "pack.json": "d72b9d08fc447b4ed8acf60434a680d726a4ddf5a7f64307f5f6b4dffc543ffc",
   "runtime/windows-x64/BlackholeDSP.dll": "feb0db63cb2de90c7ad707be3378da46728e966f32d443be41859401203f499d",
   "thumbnail.png": "905c03bcda0e5d424e2fac6af081a90ac63881157dcbc364b5c8951521be96fe",
   "visual/artwork.svg": "7aaf5389c2417710bf1d2d13bbdb5c3ff277538b374b5a208132f6232f2f711d",
   "visual/bezel.svg": "ada4cd60aa5c8e4209f66f3710e7ac7d773e59a0633acd5610d5b8316233f204",
-  "visual/visual.json": "7650c87bb50ebc0e13ae60c07f3455edd1e15f5f43d4a9c8c7b98a1c5ada8328"
+  "visual/visual.json": "f275234f7854b50d6e5741ce49f2fd884480ecd35d9480f02e8eb27341ebfa8f"
 }

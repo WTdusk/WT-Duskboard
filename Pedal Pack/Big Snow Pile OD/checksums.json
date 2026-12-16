@@ -1,10 +1,10 @@
 {
-  "Description.txt": "b72022f22d9b6f54788f76d12c1e4d3b94e74b21cb7cb83cf64d57b3ec412627",
+  "Description.txt": "a90cd5c6a9200dc98783f90f26ffd8855a95835f5b466c1770c100af1835ce4a",
   "LICENSE": "27c664b89dfc1a3b99ccf77d43d65293afc649539e0885d78a581b8725748610",
-  "pack.json": "50a6f7d73f748ae8d4f747b3356a0f8a3a5f7c86b6822a146d0f104b5149c885",
+  "pack.json": "add63de65e5c703454be719ccb3e0e1d6323e57ce8bbad0bb0bb8a3a98572aa2",
   "runtime/windows-x64/PalisadesDSP.dll": "b9f1764fe7ad8728fcc61e9f36834493bd2dedb4296c532549e39f00cbb202ca",
   "thumbnail.png": "028c7e9e6c84587ac5aa468e4fca217015a34ae9e3d0766db3b17b59630cedd0",
   "visual/artwork.svg": "073d72f7651144cdfc0473b2898f6c6d2182754ea65505e46f2fdd5d192457cd",
   "visual/bezel.svg": "cf6a70725a53f33239bae81ae31384a75f4603bcfb97f66bca18df6999beaab8",
-  "visual/visual.json": "f0a9faf3a79ce647567dd230dd3a1427fa46ce16b6b4b17d6b5d94da70e3a63a"
+  "visual/visual.json": "063913dee23531d58a8626c523728e04876dcbd514d42fbfd4ea7c914f378ac3"
 }

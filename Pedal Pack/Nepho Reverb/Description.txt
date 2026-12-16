@@ -8,7 +8,7 @@ It is not affiliated with, endorsed by, or sponsored by the original hardware ma
 
 Twelve algorithms: Bloom, Cloud, Chorale, Shimmer, Magneto, Nonlinear, Reflections,
 Room, Hall, Plate, Spring, and Swell. The six native controls are Decay, Pre-Delay,
-Tone, Mod, Mix, and the twelve-position Type selector. The stereo C++17 engine
+Tone, Mod, Mix, and the twelve-position Type selector. The stereo effect
 supports 8–768 kHz, bypass trails, and host automation.
 
 The reverb topologies draw on Jon Dattorro’s JAES 1997 figure-eight tank and on

@@ -1,6 +1,7 @@
 #include "NativePedal.h"
 #include "PackLibrary.h"
 
+#include <algorithm>
 #include <cmath>
 #include <cstring>
 #include <stdexcept>
@@ -46,6 +47,13 @@ NativePedal::NativePedal(const PackInfo &pack, int maxFrames) {
             latency = static_cast<int>(delay);
         }
 
+        // V1 has no general suspend contract. Only verified dry-through circuits
+        // can freeze their internal state after their own bypass fade completes.
+        suspendDryBypass = !apiV2 && !latency && api->tail_seconds == 0.0 &&
+            (pack.id == "eqd-arrows" || pack.id == "ibanez-ts808-circuit" ||
+             pack.id == "nobels-odr1-circuit" || pack.id == "proco-rat2-circuit");
+        suspendSilence = suspendDryBypass || (!apiV2 && !latency && api->tail_seconds == 0.0 &&
+                                               pack.id == "eqd-dunes-circuit");
         instance = api->create(48000.0, static_cast<uint32_t>(maxFrames));
         if (!instance)
             throw std::runtime_error("Native DSP could not create an instance");
@@ -86,7 +94,45 @@ void NativePedal::process(const float *left, const float *right, float *outLeft,
                           enabled ? 1u : 0u, hostContext);
         return;
     }
+    constexpr int settle = 960, fade = 480; // 20 ms dry, 10 ms wake at 48 kHz
+    // Never gate a quiet guitar signal. Only digital zero on BOTH inputs is idle.
+    constexpr int hold = 12000;
+    const auto zero = [](float v) { return v == 0.f; };
+    const bool silent = suspendSilence && enabled && !wakeFrames &&
+                        std::all_of(left, left + count, zero) && std::all_of(right, right + count, zero);
+    if (!silent || controls != quietControls)
+        quietFrames = 0;
+    if (quietFrames >= hold) {
+        std::fill_n(outLeft, count, 0.f);
+        std::fill_n(outRight, count, 0.f);
+        return;
+    }
+    if (suspendDryBypass && !enabled && dryFrames >= settle) {
+        std::copy_n(left, count, outLeft);
+        std::copy_n(right, count, outRight);
+        wakeFrames = fade;
+        return;
+    }
     api->process(instance, input, output, static_cast<uint32_t>(count), controls.data(), enabled ? 1u : 0u);
+    if (silent) {
+        quietControls = controls;
+        const auto settled = [](float v) { return std::abs(v) <= 1.e-9f; };
+        quietFrames = std::all_of(outLeft, outLeft + count, settled) &&
+                      std::all_of(outRight, outRight + count, settled) ? quietFrames + count : 0;
+    }
+    if (!suspendDryBypass)
+        return;
+    // Keep fading even if automation toggles again during wake-up.
+    for (int i = 0; i < count && wakeFrames; ++i, --wakeFrames) {
+        const float wet = float(fade - wakeFrames) / fade;
+        outLeft[i] = left[i] + wet * (outLeft[i] - left[i]);
+        outRight[i] = right[i] + wet * (outRight[i] - right[i]);
+    }
+    if (!enabled && !wakeFrames && std::equal(left, left + count, outLeft) &&
+        std::equal(right, right + count, outRight))
+        dryFrames += count;
+    else
+        dryFrames = 0;
 }
 
 bool NativePedal::readDisplay(PedalDisplayState &out) const {

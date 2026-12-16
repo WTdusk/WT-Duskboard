@@ -1,5 +1,3 @@
-Contour EQ is an original three-band equalizer with an interacting tone response.
-BASS, MIDDLE and TREBLE cut or boost around their midpoint. Middle also shifts the shelf shoulders.
-LEVEL is after EQ: mute at minimum, unity at 32%, and up to 5x gain.
-Frequency-response prototype informed by published Tone Job documentation. Hardware A/B is pending.
-Requires Windows x64 Pedal Lab 0.76 with native Pack ABI 1.
+Contour EQ — Pedal Lab Factory
+
+Bass, Middle and Treble cut or boost around their midpoints. Level sets the output after EQ. Set it to 32% for unity gain.

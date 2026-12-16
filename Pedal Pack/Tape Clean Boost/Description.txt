@@ -1,11 +1,8 @@
-Tape Clean Boost — Independent DSP Model by Pedal Lab Factory
+Tape Clean Boost — Pedal Lab Factory
+
+Turn Boost clockwise to raise the signal level. Select Flat or Bass in the host parameters.
 
 Modeled after / inspired by the circuit topology and sonic character of the Xotic EP Booster.
 This pack is an independent, non-official software implementation with original artwork and DSP code.
 It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
-
-A tape-preamp-inspired boost with one front-panel Boost knob.
-The Flat/Bass voicing remains an internal setting exposed through the existing host parameter.
-This visual revision retains the previous circuit-model preview DSP and calibration limits.
-
 说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Xotic EP Booster，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。

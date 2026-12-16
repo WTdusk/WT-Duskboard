@@ -1,5 +1,3 @@
-Glasswake is a circuit-informed analog-style flanger with a filtered, modulated delay.
-Manual sets delay position; Depth sets sweep width; Rate sets speed; Resonance adds feedback.
-At minimum Depth, Manual sets a static comb filter. Stereo processing shares a modulation clock.
-Delay span: 1 to 13 ms. Modulation rate: 0.0625 to 10 Hz. Hardware A/B pending.
-Windows x64 native Pack for Pedal Lab 0.76.
+Glasswake Flanger — Pedal Lab Factory
+
+Manual sets the base delay. Depth and Rate control the sweep. Increase Resonance to emphasize the effect.

@@ -1,15 +1,8 @@
-Blue Phone — Independent DSP Model by Pedal Lab Factory
+Blue Phone — Pedal Lab Factory
+
+Time sets the delay interval. Repeats controls feedback. Use Reverb to send the echoes into a wider space and Mix to blend them with the dry signal.
 
 Modeled after / inspired by the circuit topology and sonic character of the EarthQuaker Devices Dispatch Master.
 This pack is an independent, non-official software implementation with original artwork and DSP code.
 It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
-
-Controls:
-- Mix: Blends SPICE-informed analog dry path (-0.22 dB) with 10.72 kHz DAC-filtered wet signal.
-- Time: Delay line time.
-- Repeats: Delay feedback regeneration.
-- Reverb: Delay-into-reverb coupling and modulated stereo figure-eight diffusion tank depth.
-
-Factory FV-1 code, measured knob curves and hardware calibration are not included.
-
 说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 EarthQuaker Devices Dispatch Master，采用原创名称与天蓝色白字调度电话丝印面板设计，与原硬件厂商无任何官方关联或授权关系。

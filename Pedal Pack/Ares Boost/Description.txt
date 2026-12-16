@@ -1,12 +1,8 @@
-Ares Boost — Independent DSP Model by Pedal Lab Factory
+Ares Boost — Pedal Lab Factory
+
+Turn Level clockwise to raise the output. The default is 20%. At minimum, the active pedal is silent. Latency is 24 samples at 48 kHz.
 
 Modeled after / inspired by the circuit topology and sonic character of the EarthQuaker Devices Arrows.
 This pack is an independent, non-official software implementation with original artwork and DSP code.
 It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
-
-Level adjusts the output tap. Default 20%; fully counterclockwise mutes the active signal.
-The model solves the 2N5089 common-emitter stage with 4x half-band oversampling on stereo channels.
-Calibrated against offline ngspice 47 (9 V nominal, 10 kOhm source, 1 MOhm load, 1 FS = 1 Vpk).
-Hardware audition remains pending. Requires Pedal Lab 0.76 or later for Windows x64 with native Pack ABI 1.
-
 说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 EarthQuaker Devices Arrows，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。

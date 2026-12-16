@@ -1,8 +1,8 @@
-BBD-60 Chorus — Independent DSP Model by Pedal Lab Factory
+BBD-60 Chorus — Pedal Lab Factory
+
+Use switches I and II to select the chorus sound.
 
 Modeled after / inspired by the circuit topology and sonic character of the Roland Juno-60 Chorus.
 This pack is an independent, non-official software implementation with original artwork and DSP code.
 It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
-
 说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Roland Juno-60 Chorus，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。
-Offline SPICE calibration summary retained from the original preview. Analog filtering and reduced BBD timing were calibrated against SPICE, with the independent holdout set reserved for acceptance.

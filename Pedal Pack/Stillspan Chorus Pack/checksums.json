@@ -1,9 +1,9 @@
 {
   "Description.txt": "55ea0e47cdc48a8102ec67a3bd203596ce7d6225e869e1ea0c6427f0d874e12b",
-  "LICENSE": "dd139c514b2c03d0f91a3050ccd08fa1a7ff71b5e68fd508ef705b0ce56e611e",
+  "LICENSE": "1cc27d1f4924ccab6f83e882ddd55e103deb3cf931634b9b8915e01b16967e11",
   "pack.json": "54f6b44315a26653f8a8624c2f8cfb9907bb95836a8c56f3a444f584a8f5fe63",
-  "runtime\\windows-x64\\StillspanDSP.dll": "7c0a32355119221ddf5e6a253034faa632e4521f856c88a8f9daa88e12930ae1",
+  "runtime/windows-x64/StillspanDSP.dll": "7c0a32355119221ddf5e6a253034faa632e4521f856c88a8f9daa88e12930ae1",
   "thumbnail.png": "7774772b869fcda77bb135f59951ace839acfd7383ccab2e90234b4570eab2cd",
-  "visual\\artwork.svg": "894aee9cee9b1c8c0ddbfa9fd2d70acf2dd97bd9eae7e68363cb8ee139c0a9c7",
-  "visual\\visual.json": "f357e0190169f65f3e586c2b6cf41b4f30e716de17b059945eaebbb458f0681f"
+  "visual/artwork.svg": "894aee9cee9b1c8c0ddbfa9fd2d70acf2dd97bd9eae7e68363cb8ee139c0a9c7",
+  "visual/visual.json": "f357e0190169f65f3e586c2b6cf41b4f30e716de17b059945eaebbb458f0681f"
 }

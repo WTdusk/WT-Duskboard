@@ -1,10 +1,10 @@
 {
-  "Description.txt": "14ca08858cafa9f438e0f11d5b6a8811a81c3f7e54f3f38d01ddc0d0395e6905",
+  "Description.txt": "d4e48f89f05cb5b4abbc4a2a0ccaf1c9d9e48fb2d97ef0c7d2bb98d913fca2a5",
   "LICENSE": "c29856d569877ec23c3c199f97363d7ff6ddaea35245a3e6eaa288a6140d3081",
-  "pack.json": "49e0b70c8711229ffdfe60253624b889cc10bbaef7ccdbaffa26d3504104c54c",
+  "pack.json": "b86b0f3c614b4d5a5b6abe748f6249cd4dfba6bf1af283b7826379e83a7bcd35",
   "runtime/windows-x64/WardenDSP.dll": "0f06848ac5e2705b09bfb968c9a9d05ada190b30abc9d848f50f1197c6f8ec5a",
   "thumbnail.png": "cf676492d7e1643ba8e9672f33ef609d139f20607015a587da79bf7db687991c",
   "visual/artwork.svg": "ab6be1089a3de163657066f35677f7863202a16d5ae43790c1359f202fa34a7f",
   "visual/bezel.svg": "b64aecb43b0de00f2e3668a658ab0c54724cd38bbf6a7813436a399f8e6a2620",
-  "visual/visual.json": "f80d3331010c3eaafe0e993d81ce2f92da21c305dd1582fccaca349d53bb7ac7"
+  "visual/visual.json": "8e15a5676edc001bfd853ac66ab8325ae4ad58e9bc8ce48ea49e5e3dbfbde6a0"
 }

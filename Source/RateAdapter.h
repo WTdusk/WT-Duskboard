@@ -5,6 +5,10 @@
 #include <cmath>
 #include <cstdint>
 #include <numbers>
+#include <memory>
+#if defined(_M_X64) || defined(__SSE2__)
+#include <emmintrin.h>
+#endif
 #include <vector>
 
 namespace pedal {
@@ -19,7 +23,8 @@ class SincResampler {
         fraction = 0;
         received = 0;
         history.fill(0);
-        coefficients.resize((phases + 1) * taps);
+        auto table = std::make_shared<std::vector<float>>((phases + 1) * taps);
+        auto &coefficients = *table;
         const double cutoff = 0.94 * std::min(1.0, outputRate / inputRate);
         for (int p = 0; p <= phases; ++p) {
             double sum = 0;
@@ -36,22 +41,39 @@ class SincResampler {
             for (int k = 0; k < taps; ++k)
                 coefficients[p * taps + k] /= static_cast<float>(sum);
         }
+        kernel = std::move(table);
     }
     template <class Emit> void push(float sample, Emit &&emit) {
-        history[static_cast<size_t>(received++) & (history.size() - 1)] = sample;
+        // Mirror the ring so the full convolution window is contiguous even at wrap.
+        const auto write = static_cast<size_t>(received++) & (taps - 1);
+        history[write] = history[write + taps] = sample;
         while (position + radius < received) {
             const double phase = fraction * phases;
             const int p = std::min(phases - 1, static_cast<int>(phase));
             const float blend = static_cast<float>(phase - p);
+            const float *data = history.data() + (static_cast<size_t>(position - (radius - 1)) & (taps - 1));
+            const float *row = kernel->data() + p * taps;
+#if defined(_M_X64) || defined(__SSE2__)
+            const auto weight = _mm_set1_ps(blend);
+            auto a = _mm_setzero_ps(), b = _mm_setzero_ps();
+            auto product = [&](int k) {
+                const auto base = _mm_loadu_ps(row + k);
+                const auto diff = _mm_sub_ps(_mm_loadu_ps(row + taps + k), base);
+                return _mm_mul_ps(_mm_loadu_ps(data + k), _mm_add_ps(base, _mm_mul_ps(weight, diff)));
+            };
+            for (int k = 0; k < taps; k += 8) {
+                a = _mm_add_ps(a, product(k));
+                b = _mm_add_ps(b, product(k + 4));
+            }
+            const auto sum = _mm_add_ps(a, b);
+            const auto pair = _mm_add_ps(sum, _mm_movehl_ps(sum, sum));
+            const float result = _mm_cvtss_f32(_mm_add_ss(pair, _mm_shuffle_ps(pair, pair, 0x55)));
+#else
             float result = 0;
             for (int k = 0; k < taps; ++k) {
-                const auto index = position + k - (radius - 1);
-                const float value =
-                    index < 0 ? 0.f : history[static_cast<size_t>(index) & (history.size() - 1)];
-                const auto offset = p * taps + k;
-                result += value * (coefficients[offset] +
-                                   blend * (coefficients[offset + taps] - coefficients[offset]));
+                result += data[k] * (row[k] + blend * (row[k + taps] - row[k]));
             }
+#endif
             emit(result);
             fraction += step;
             const auto advance = static_cast<std::int64_t>(fraction);
@@ -62,8 +84,9 @@ class SincResampler {
 
   private:
     static constexpr int phases = 1024, taps = 2 * radius;
-    std::vector<float> coefficients;
-    std::array<float, 256> history{};
+    static_assert((taps & (taps - 1)) == 0 && taps % 8 == 0);
+    std::shared_ptr<const std::vector<float>> kernel;
+    std::array<float, 2 * taps> history{};
     std::int64_t position = 0, received = 0;
     double step = 1, fraction = 0;
 };
@@ -76,12 +99,17 @@ class RateAdapter {
                       ? static_cast<int>(std::ceil(SincResampler::radius * (1.0 + hostRate / 48000.0))) + 2
                       : 0;
         assert(latency < static_cast<int>(dry.size()));
-        inputConverter.prepare(hostRate, 48000);
-        inputConverterR.prepare(hostRate, 48000);
-        outputConverter.prepare(48000, hostRate);
-        outputConverterR.prepare(48000, hostRate);
+        inputConverter = {};
+        outputConverter = {};
+        if (converting) {
+            inputConverter.prepare(hostRate, 48000);
+            outputConverter.prepare(48000, hostRate);
+        }
+        // Copy only freshly reset states. Each channel owns its sample history.
+        inputConverterR = inputConverter;
+        outputConverterR = outputConverter;
         for (auto &c : extraConverters)
-            c.prepare(48000, hostRate);
+            c = outputConverter;
         extraQueues.resize(6);
         for (auto &q : extraQueues)
             q.fill(0);

@@ -12,7 +12,7 @@
   "description": "Description.txt",
   "license": "LICENSE",
   "asset_rights": {
-    "engine": "Independent SPICE-calibrated C++17 circuit-level real-time DSP by Pedal Lab Factory.",
+    "engine": "Independent circuit DSP by Pedal Lab Factory.",
     "panel": "Original MOFU MOFU Fuzz (2color) chibi fluffy sheep mascot vector silkscreen panel artwork by Pedal Lab Factory."
   },
   "native": {

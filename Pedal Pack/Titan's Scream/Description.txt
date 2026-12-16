@@ -1,12 +1,8 @@
-Titan's Scream — Independent DSP Model by Pedal Lab Factory
+Titan's Scream — Pedal Lab Factory
+
+Overdrive controls breakup. Tone adjusts brightness. Use Level to match the bypassed sound or push the next pedal harder.
 
 Modeled after / inspired by the circuit topology and sonic character of the Ibanez TS808.
 This pack is an independent, non-official software implementation with original artwork and DSP code.
 It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
-
-Pack 0.1.4. Original two-ink mountain engraving with a moss-green powder coat.
-Overdrive, Tone and Level are continuous hardware controls.
-16x linear-phase oversampled TS808 circuit solver (2SC1815 buffers, JRC4558D, 2x 1N914 soft clipping, active Tone).
-Model calibrated offline against ngspice 47 simulation. Windows x64.
-
 说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Ibanez TS808，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。

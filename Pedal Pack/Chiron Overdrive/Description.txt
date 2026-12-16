@@ -1,11 +1,8 @@
-Chiron Overdrive — Independent DSP Model by Pedal Lab Factory
+Chiron Overdrive — Pedal Lab Factory
+
+Raise Gain for more drive. Use Treble to adjust brightness and Output to match your bypass level.
 
 Modeled after / inspired by the circuit topology and sonic character of the Klon Centaur / Behringer Centaur Overdrive.
 This pack is an independent, non-official software implementation with original artwork and DSP code.
 It is not affiliated with, endorsed by, or sponsored by the original hardware manufacturer.
-
-Pack 0.1.2. Three-control Klon/Centaur-family circuit model with Gain, Treble and Output.
-The circuit model was calibrated and holdout-verified against offline ngspice 47 simulations in Pack 0.1.1 (8x linear-phase FIR oversampling).
-Windows x64, Pedal Lab 0.84 verified. The faceplate uses a 168 x 127 x 51 mm wide enclosure with two-color engraved-style graphics.
-
 说明：本单块为 Pedal Lab Factory 独立实现的开源建模单块，音色与拓扑参考自 Klon Centaur / Behringer Centaur Overdrive，采用原创名称与面板设计，与原硬件厂商无任何官方关联或授权关系。

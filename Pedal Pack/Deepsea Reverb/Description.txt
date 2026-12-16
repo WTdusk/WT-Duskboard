@@ -1,4 +1,4 @@
-Deepsea Reverb — Independent DSP Model by Pedal Lab Factory (0.1.4)
+Deepsea Reverb — Independent DSP Model by Pedal Lab Factory
 
 Modeled after / inspired by the reverb topology and sonic character of the Walrus Audio Fathom.
 This pack is an independent, non-official software implementation with original artwork and DSP code.

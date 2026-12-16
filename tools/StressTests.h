@@ -1,5 +1,6 @@
 #pragma once
 #include <numeric>
+#include "NativePedal.h"
 static void stressTests(const juce::File &root, const juce::File &report, bool quick) {
     juce::var results(new juce::DynamicObject());
     results.getDynamicObject()->setProperty("scope",
@@ -10,6 +11,74 @@ static void stressTests(const juce::File &root, const juce::File &report, bool q
     const auto packs = baselineNamPacks(
         pedal::discoverPacks(std::filesystem::path(root.getFullPathName().toWideCharPointer())));
     juce::MidiBuffer midi;
+    juce::Array<juce::var> bypassRows;
+    for (const auto &pack : packs) {
+        if (!pack.hasNativeModule())
+            continue;
+        pedal::NativePedal unit(pack, 128);
+        auto referencePack = pack;
+        referencePack.id = "unsuspended-reference";
+        pedal::NativePedal reference(referencePack, 128);
+        std::array<float, 128> l{}, r{}, a{}, b{}, x{}, y{};
+        std::array<float, PEDAL_NATIVE_MAX_CONTROLS> controls{};
+        controls.fill(.5f);
+        double raw = 0, optimized = 0;
+        for (int block = 0; block < 100; ++block) {
+            const bool on = block < 4 || block >= 90;
+            controls[0] = block / 100.f;
+            for (int i = 0; i < 128; ++i) {
+                l[i] = signal(block * 128 + i, 48000);
+                r[i] = -.35f * l[i];
+            }
+            auto t = juce::Time::getHighResolutionTicks();
+            reference.process(l.data(), r.data(), x.data(), y.data(), 128, controls, on);
+            auto u = juce::Time::getHighResolutionTicks();
+            unit.process(l.data(), r.data(), a.data(), b.data(), 128, controls, on);
+            auto v = juce::Time::getHighResolutionTicks();
+            if (block < 90)
+                check(a == x && b == y, "Active or bypass audio differs from reference");
+            if (block >= 26 && block < 90) {
+                raw += juce::Time::highResolutionTicksToSeconds(u - t);
+                optimized += juce::Time::highResolutionTicksToSeconds(v - u);
+            }
+            if (block >= 90)
+                for (int i = 0; i < 128; ++i)
+                    check(std::isfinite(a[i]) && std::isfinite(b[i]) && std::abs(a[i]) < 8 && std::abs(b[i]) < 8,
+                          "Invalid output on re-enable");
+        }
+        check(a != l || b != r, "Pedal remained bypassed");
+        juce::var stats(new juce::DynamicObject());
+        stats.getDynamicObject()->setProperty("id", juce::String(pack.id));
+        stats.getDynamicObject()->setProperty("referenceUs", raw * 1e6 / 64);
+        stats.getDynamicObject()->setProperty("bypassUs", optimized * 1e6 / 64);
+        pedal::NativePedal idle(pack, 128), continuous(referencePack, 128);
+        l.fill(0); r.fill(0);
+        double idleTime = 0, continuousTime = 0;
+        for (int block = 0; block < 205; ++block) {
+            if (block == 192)
+                r[0] = .05f;
+            if (block == 193)
+                r[0] = 0.f;
+            if (block == 201)
+                controls[0] = .25f;
+            auto start = juce::Time::getHighResolutionTicks();
+            continuous.process(l.data(), r.data(), x.data(), y.data(), 128, controls, true);
+            auto mid = juce::Time::getHighResolutionTicks();
+            idle.process(l.data(), r.data(), a.data(), b.data(), 128, controls, true);
+            auto end = juce::Time::getHighResolutionTicks();
+            if (block >= 128 && block < 192) {
+                continuousTime += juce::Time::highResolutionTicksToSeconds(mid - start);
+                idleTime += juce::Time::highResolutionTicksToSeconds(end - mid);
+            }
+            for (int i = 0; i < 128; ++i)
+                check(std::abs(a[i] - x[i]) < 1.e-6f && std::abs(b[i] - y[i]) < 1.e-6f,
+                      "Idle or right-only wake mismatch");
+        }
+        stats.getDynamicObject()->setProperty("continuousSilenceUs", continuousTime * 1e6 / 64);
+        stats.getDynamicObject()->setProperty("idleUs", idleTime * 1e6 / 64);
+        bypassRows.add(stats);
+    }
+    results.getDynamicObject()->setProperty("bypass48k128", bypassRows);
     const std::vector<double> rates =
         quick ? std::vector<double>{44100, 96000} : std::vector<double>{44100, 48000, 96000};
     for (bool lite : {true, false}) {
@@ -74,9 +143,15 @@ static void stressTests(const juce::File &root, const juce::File &report, bool q
                 r->setProperty("p95Ms", elapsed[size_t(elapsed.size() * .95)]);
                 r->setProperty("maxMs", elapsed.back());
                 r->setProperty("meanBudgetPercent", average / (1000 * size / rate) * 100);
+                const double budget = 1000.0 * size / rate;
+                const int misses = int(elapsed.end() - std::upper_bound(elapsed.begin(), elapsed.end(), budget));
+                r->setProperty("deadlineMs", budget);
+                r->setProperty("missedBlocks", misses);
+                r->setProperty("measuredBlocks", iterations);
+                r->setProperty("withinDeadline", misses == 0);
                 r->setProperty("cppAllocations", allocations);
                 rows.add(row);
-                std::cout << "PASS stress " << (lite ? "Lite " : "Full ") << rate << " Hz / " << size
+                std::cout << "Stress misses=" << misses << "/" << iterations << " " << (lite ? "Lite " : "Full ") << rate << " Hz / " << size
                           << ": eight models, automation, mean=" << average << "ms, C++ allocations=0"
                           << std::endl;
             }

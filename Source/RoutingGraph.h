@@ -309,14 +309,29 @@ class Executor {
         for (size_t i = 0; i < plan.ops.size(); ++i) {
             const auto &op = plan.ops[i];
             auto &dest = buffers[i];
-            dest.l.fill(0);
-            dest.r.fill(0);
             if (op.node.kind == Kind::Input) {
                 std::copy_n(inL, n, dest.l.data());
                 std::copy_n(inR, n, dest.r.data());
                 continue;
             }
-            for (int port = 0; port < inputs(op.node.kind); ++port) {
+            // A single unity connection needs neither accumulation nor smoothing.
+            const bool direct = inputs(op.node.kind) == 1 && op.sources[0] >= 0 &&
+                                lines[i][0].samples.empty() && op.node.kind != Kind::Mixer;
+            if (direct) {
+                const auto &src = buffers[op.sources[0]];
+                if constexpr (std::is_invocable_v<PedalRender,int,const float*,const float*,float*,float*,int>) {
+                    if (op.node.kind == Kind::Pedal) {
+                        render(op.node.slot, src.l.data(), src.r.data(), dest.l.data(), dest.r.data(), n);
+                        continue;
+                    }
+                }
+                std::copy_n(src.l.data(), n, dest.l.data());
+                std::copy_n(src.r.data(), n, dest.r.data());
+            } else {
+                std::fill_n(dest.l.data(), n, 0.f);
+                std::fill_n(dest.r.data(), n, 0.f);
+            }
+            for (int port = 0; !direct && port < inputs(op.node.kind); ++port) {
                 if (op.sources[port] < 0)
                     continue;
                 const auto &src = buffers[op.sources[port]];
